@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "OpenAI Codex 0.171.0 公開、GPT-6.2 Solを既定モデルにしTUIワークスペースを標準有効化",
+      "summary": "11月20日公開のCodex CLI 0.171.0では、モデルカタログにGPT-6.2 SolとAstraが追加され、Solが既定の選択肢になった。TUIワークスペースが標準で有効になり、ドキュメントや画像のプレビュー、サブエージェントの会話記録を表示できる。`codex exec --remote <ADDR>`で既存のappサーバー上の非対話セッションを開始・再開できるようになり、リモート操作とデバイスのペアリングコードを扱う`/rc`・`/remote`、`/statusline`でのカスタムMCPステータスライン選択も加わった。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Gemini CLI v0.70.0 公開、安全でないコマンド権限を持つシステムMCPサーバーをスキップ",
+      "summary": "11月19日公開のv0.70.0では、安全でないコマンド権限を持つシステムMCPサーバーを読み込まないようになり、ポリシーの引数マッチングが線形時間のエンジンに置き換わった。認証による再起動をまたいで選択中のワークツリーが保持され、モデル一覧の出力トークン上限表示の誤りと重複表示も修正された。21日公開のnightlyではWindowsでチルダやバックスラッシュを使ったホームディレクトリのパス展開が正しく動くようになり、セッション再開が「最後に起動したもの」ではなく「最後に使ったもの」を選ぶよう変更された。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Zed v1.29.3 公開、GPT-6.2以降のOpenAIシステム命令のプロンプトキャッシュを修正",
+      "summary": "11月20日公開のZed v1.29.3では、GPT-6.2以降で再利用可能なOpenAIシステム命令のプロンプトキャッシュが効かない問題と、検索が0件だったときにText Finderが前のクエリの結果を表示する問題が修正された。同日公開のプレリリースv1.30.2-preにも同じ2件の修正が入っている。",
+      "url": "https://github.com/zed-industries/zed/releases/tag/v1.29.3",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Kiro for VS Code 1.5.0 公開、VS Code拡張として全プランに同梱",
+      "summary": "11月19日、VS Code拡張「Kiro for VS Code 1.5.0」が公開され、すべてのKiroプランに含まれる形で提供される。チャットとspecセッション、ワークスペースの`.kiro`設定、specからのタスク生成、変更レビューに対応する。動作にはVS Code 1.145以降が必要。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Kiroのエンタープライズ管理プレビューが欧州（フランクフルト）へ拡大",
+      "summary": "11月20日、Kiroの Enterprise Management プレビューが欧州リージョンに拡大し、管理者は`eu-central-1`のKiroプロファイルで利用できるようになった。既存プロファイルの同リージョンへの移行は一方向で、元に戻せない点に注意が必要。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    }
+  ]
+}

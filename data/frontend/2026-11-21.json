@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js v16.5.0-canary.59 公開、Turbopackのdistディレクトリのメタデータ書き出しをRust側へ移行",
+      "summary": "11月20日公開のcanary.59では、TurbopackがdistディレクトリのメタデータをRust側から書き出すようになり、NODE_ENVの評価に関する不具合も修正された。メンテナンスが止まったライブラリに依存していたサンプルも削除されている。直前のcanary.58ではjest-workerを独自ワーカープールに置き換える変更が入っていた。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Svelte 5.59.1 公開、hydrateとmountの型パラメータを揃えてユニオン型でも呼び出せるように修正",
+      "summary": "11月20日に公開されたパッチリリースで、`hydrate`と`mount`の型パラメータが一致していなかったために両者のユニオン型が呼び出せなかった問題が修正された。同日公開の5.59.0ではカスタムレンダラーAPIが追加されている。",
+      "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.59.1",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Wrangler 4.166.0 公開、triggers deployのドライラン要約と差分表示を追加",
+      "summary": "11月20日公開のCloudflare Wrangler 4.166.0では、`wrangler triggers deploy --dry-run`がルート・カスタムドメイン・cronスケジュール・Queues・Workflowsなどデプロイ内容の要約を表示するようになり、ローカル設定とデプロイ済み設定を比較する`--show-diff`フラグも加わった。imagesの設定ブロックには`/cdn-cgi/image/`リクエスト向けの`url_transformations`が追加され、外部Workflow設定の不正値をトリガーAPI呼び出し前に弾くようになったほか、undiciを7.30.2へ更新して6件の上流セキュリティ修正を取り込んでいる。",
+      "url": "https://github.com/cloudflare/workers-sdk/releases",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Bun v1.4.5 公開、HTTP/3・TLS・DNSのセキュリティ修正を含む緊急リリース",
+      "summary": "11月19日公開のBun v1.4.5はセキュリティリリースで、lsquic・c-ares・SQLite・llhttp・BoringSSLを更新しHTTP/3、TLS、DNSの脆弱性に対処した。fetchやnode:https、node:zlibなど複数のAPIが影響を受ける。SQLiteが3.54系になったことでALTER TABLEによるrowid/oid/_rowid_という名前の列の追加・改名・削除ができなくなる挙動変更があり、node:quicの安定性やnode:cryptoのRSA署名エラーも修正されている。",
+      "url": "https://bun.com/blog/release-notes/bun-v1.4.5",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "TanStack Start 1.172.0 公開、HTTP越しに機能しないサーバー関数IDをビルドエラーに",
+      "summary": "11月19日公開の@tanstack/start-plugin-core 1.172.0では、HTTP経由で元々動作しなかったサーバー関数IDがビルド失敗扱いとなり、URL許容文字のIDは非推奨警告付きでビルドは通るが次のメジャーで拒否されるようになった。devtools側ではTrusted Typesを強制するページでも動くよう`trustedTypesPolicy`オプションが追加され、gooberを静的スタイルシートに置き換えて厳しいCSP下でも動作する。Rsbuildのマニフェスト処理は約40%高速化され、Viteはセキュリティ勧告（GHSA-p4f5-76q4-ffq7）対応で8.3.8へ更新された。",
+      "url": "https://github.com/TanStack/router/releases",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    }
+  ]
+}

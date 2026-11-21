@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、モデルの思考過程を盗む「敵対的蒸留」への対策を公開 抽出成功率を54.0%から0.2%へ",
+      "summary": "OpenAIは11月20日、フロンティアモデルの出力を無許可で使って安全対策のないモデルを学習させる「敵対的蒸留」の検知・妨害手法を公開した。敵対的学習、入出力分類器、保護された推論の再利用をAPIレベルで制限する仕組みなどを導入し、適応型レッドチームによる過去リクエストの推論抽出成功率はGPT-6 Astraの54.0%からGPT-6.2 Astraでは0.2%に低下したという。蒸留キャンペーンに対する週次の措置は数千〜数万アカウント規模に達していると報告している。",
+      "url": "https://openai.com/index/combatting-adversarial-distillation/",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "ChatGPTの「Space」がPlusに展開 ページ・スライド・ファイルの新しい置き場に",
+      "summary": "OpenAIは11月20日、インタラクティブなページやプレゼンテーションを作れる「ChatGPT Space」を18歳以上のPlusユーザーに展開した。共同編集者を招待でき、連携アプリからコンテンツを自動更新する設定も可能で、従来のLibraryを置き換えてページ・スライド・画像・アップロードファイルの新しい置き場となる。無料ユーザーは共有ページを開けず、公開リンクも提供されない。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "Claude、モバイルUIを刷新しcomputer useをTeam・Enterpriseでベータ提供",
+      "summary": "Anthropicは11月20日のリリースノートで、Claudeのモバイルアプリの外観刷新をiOSから段階的に展開すると発表した（iOS 26以降が必要）。あわせてcomputer useがTeamプランとEnterpriseプランでベータ提供となり、Claudeがユーザーの画面を見て許可されたデスクトップアプリ内で作業できるようになった。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "OpenAI API、音声モデル「GPT-Live-1.1」とスタンバイモードを追加",
+      "summary": "OpenAIは11月19日、多言語の音声対話で発音・アクセントの一貫性と文字起こし精度を改善した新モデル`gpt-live-1.1`を公開した。既存のLiveセッション設定から切り替えられる。あわせてGPT-Live-1および1.1のWebRTCセッションでスタンバイモードが利用可能になり、無音時には推論を一時停止して発話が始まると再開する。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    },
+    {
+      "title": "OpenAI、コーディングエージェントが自社研究をどう変えたかを報告 2〜4時間タスクの無介入成功率は46%に",
+      "summary": "OpenAIは11月18日、社内のAI研究がコーディングエージェントによってどう変わったかを投入・プロセス・成果の3側面から分析した報告「Research acceleration: The jagged frontier」を公開した。人間で2〜4時間を要するタスクの無介入成功率は3月の23%から10月に46%へ、4〜8時間タスクも13%から35%へ上昇し、研究者1人あたりのエージェント稼働日数は0.5日から5.7日へと11倍に増えたという。一方で向上は「ジャギー（不均一）」であり人間が研究ループの中心に残るとし、AI研究機関は再帰的自己改善の指標を追跡・公開すべきだと主張している。",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "collectedAt": "2026-11-21T23:15:22Z"
+    }
+  ]
+}
