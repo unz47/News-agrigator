@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-22",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "pnpm 12.23.0 公開、`pnpm edit`・`catalog migrate`・`link --hard` を追加しプラットフォームバリアントを削除",
+      "summary": "pnpm 12.23.0 が公開され、依存パッケージを直接編集する `pnpm edit`、カタログへ移行する `pnpm catalog migrate`、ハードリンクで繋ぐ `pnpm link --hard` が追加された。プラットフォームバリアントの仕組みは削除され、対象パッケージは `optionalDependencies` への移行が必要になる。セキュリティ面では設定ファイルからの `otp` の読み取りをやめ、レジストリ認証情報をHTTPS接続のみで送るようになった。同日には保守版の 11.29.0 も公開され、`--minimum-release-age` オプションの追加などが入っている。",
+      "url": "https://github.com/pnpm/pnpm/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "TanStack Query v5.108.3 公開、楽観的更新によるレンダーループなどを修正",
+      "summary": "TanStack Query v5.108.3（@tanstack/query-core も同バージョン）が公開された。`partialMatchKey` で配列がプレーンオブジェクトに一致してしまう問題、`QueriesObserver.setQueries` で置き換えられたクエリが解放されない問題、楽観的なクエリ結果が引き起こすレンダーループなどが修正された。`select` が `undefined` を返す場合にプレースホルダーを保持する修正も含む。",
+      "url": "https://github.com/TanStack/query/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Hono v4.13.20 公開、JSXの非同期Provider分離やHEADレスポンスの圧縮を修正",
+      "summary": "Hono v4.13.20 が公開され、クライアントの初期化オプション、HEADレスポンスの圧縮、Cookieのパース、WebSocketヘルパーの型、JSX（非同期Providerの分離や `useActionState`）、Lambdaのテキストボディに含まれるUTF-8 BOMの扱いなどが修正された。アダプタ側では @hono/aws-lambda 1.0.2 と @hono/lambda-edge 1.0.2 も同日に公開されている。",
+      "url": "https://github.com/honojs/hono/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Rollup v4.68.8 公開、名前空間オブジェクトを巻き上げて壊れた出力を回避",
+      "summary": "Rollup v4.68.8 が公開され、名前空間オブジェクトを巻き上げることで出力が壊れる問題を回避するようになった。あわせて source-map-support の自動インストールが削除された。直前の v4.68.7 では、ネストの深い式でネイティブのスタックオーバーフローではなくパースエラーを出す修正が、バンドルを壊すケースがあったため取り消されている。",
+      "url": "https://github.com/rollup/rollup/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Next.js v16.5.0-canary.60 公開、Switchyardにアプリのroute.goパスとワーカーを渡すように",
+      "summary": "Next.js の v16.5.0-canary.60 が公開され、`next start` 向けの実験的なGo製フロントサーバー「Switchyard」が、アプリの route.go のパスとワーカーを受け取るようになった（#102101）。Switchyard は canary.56 で実験的に導入され、canary.57 で現在の名称に改称されたもので、canary 系列で段階的に実装が進んでいる。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    }
+  ]
+}

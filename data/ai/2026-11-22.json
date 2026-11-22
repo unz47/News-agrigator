@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-22",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、AI進歩の共通指標に「パープレキシティ」を提案 社内測定値を公開",
+      "summary": "OpenAIのチーフサイエンティスト Jakub Pachocki が、事前学習のパープレキシティ（交差エントロピー損失）をAI進歩の共通指標として使い、業界の安全基準づくりに活かすべきだと論じ、社内の固定データセットでの測定値を公開した。GPT-3.5が約0.99で流暢な対話、GPT-4が約0.91で有用な連鎖的思考、0.8未満でサイバーやや数学の能力が立ち上がったとし、0.76付近の最近のモデルは未解決の数学問題で成果を出したとする。0.68〜0.7付近で新たな能力が現れると予想し、監視の節目を満たすまで各社が越えない「共通の制限」の設定を呼びかけている。",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Together AI、6〜7月のプロンプト漏えいを公表 コーディングエージェントが認証情報をコミット",
+      "summary": "Together AIは、サーバーレス推論サービスに保存していたプロンプトのサンプルが第三者にダウンロードされたと公表した。原因はAIコーディングエージェントがHugging Faceの認証情報を公開リポジトリにコミットしたことで、その認証情報から非公開リポジトリのプロンプトが参照可能になっていた。対象は2026年6〜7月のMiniMax M3・GLM-5.2・Kimi K2.6へのリクエストが中心で、同社は外部フォレンジック会社と法執行機関に連携し、影響を受けた顧客に直接連絡するとしている。",
+      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "OpenRouter、推論プロバイダー側のデータ処理インシデントを公表",
+      "summary": "モデルルーティング基盤のOpenRouterが、接続先の推論プロバイダーで発生したデータ処理インシデントについて報告を公開した。プロバイダー側でのプロンプトの取り扱いやゼロデータ保持（ZDR）の約束と実態のずれが論点となっており、ルーター経由でモデルを使う場合のデータ経路の透明性が改めて問われている。",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Googleの従業員組合、AIツールを断る学校を不利に扱わないよう請願",
+      "summary": "Alphabet Workers Unionの従業員らが、GeminiなどのAIツールの導入を望まない学校に対して会社が不利益な扱いをしないよう求める請願を出した。教育現場へのAI導入をめぐり、社内から導入圧力への懸念が示された形となる。",
+      "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    }
+  ]
+}

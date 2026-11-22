@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-22",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code v0.28.4 公開、Web Shellにワークスペースのアーティファクトライブラリを追加",
+      "summary": "Qwen Code v0.28.4 が公開され、Web Shell にワークスペース単位のアーティファクトライブラリ、共有チャット画面、「Continue」バッジ、サジェストチップが追加された。コア側ではGemini 4向けの推論デフォルトが組み込まれ、ローカルランタイムは状態ディレクトリを所有者のみアクセス可能な権限で作成するようになった。拡張機能はUTF-8 BOM付きのマニフェストも読めるようになっている。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Qwen Code Desktop v0.28.4 公開、GitHub・WeComのマネージドチャネルアダプタと繁体字UIに対応",
+      "summary": "デスクトップ版の Qwen Code Desktop v0.28.4 も同日に公開された。GitHubのマネージドチャネルアダプタ、WeComアダプタ、繁体字中国語UI、Web UIのアーティファクトライブラリ、スクリーンリーダー向けの読み上げ対応などが入っている。前日の v0.28.3 では汎用Webhookチャネルやホスト型ハーネスのアイドルサスペンド、Microsoft Teams連携拡張が追加されていた。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "GitHub Copilot CLI v1.0.115-7 公開、--ui-server で再開セッションに接続できるように",
+      "summary": "GitHub Copilot CLI の v1.0.115-7 が公開された。`--ui-server` を使うクライアントが、サーバーが待ち受けを開始した後に再開済みセッションへ接続できるようになった。あわせて、npmでインストールしたCLIを起動中に停止した場合にバックグラウンドで動き続けてしまう問題も修正されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "GitHub Copilot CLI v1.0.115-6 公開、Unixでシェルコマンド中断時に孤立した子プロセスも停止",
+      "summary": "GitHub Copilot CLI の v1.0.115-6 では、Unix系でシェルコマンドをキャンセルした際にプロセスグループ内の孤立した子プロセスも停止するようになった。組織で必須指定されたプラグインは、一時的なポリシー変更で導入が中断しても次回の試行でインストールできる。未サインイン時の `/delegate` は何も起きない代わりにサインインが必要だと説明し、SessionsサイドバーはCopilot Fusionのセッションをモデル選択中も稼働中として表示する。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    },
+    {
+      "title": "Gemini CLI v0.71.0-nightly.20261122 公開、`gemini models` に gemini-3.8-flash が表示されるよう修正",
+      "summary": "Gemini CLI の nightly ビルド v0.71.0-nightly.20261122 が公開され、`gemini models` の一覧に gemini-3.8-flash が表示されない問題が修正された。内部のクリーンアップも含まれる。安定版は11月19日公開の v0.70.0 で、v0.71.0-preview.0 ではPowerShellコマンドの非同期パースによるUIスピナーのフリーズ解消が入っている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-11-22T23:20:08Z"
+    }
+  ]
+}
