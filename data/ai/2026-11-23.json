@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-23",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAIとCisco、パッチ適用前のLinuxを守るオープンソース「Shirudo」を公開",
+      "summary": "OpenAIとCiscoは、脆弱性のパッチが行き渡るまでの間、稼働中のLinuxシステムを保護するオープンソースランタイム「Shirudo」を発表した。eBPFを使い、脆弱なコードパスだけを塞ぐ「シールド」を再起動なしで適用でき、適用前に影響をモニタリングできるほか、シールドは署名されeBPFベリファイアで検証、TPMで導入・削除の記録を検証可能にする。検証環境ではCodexが生成したシールドがJavaのBase64デコーダに入力チェックを加え、稼働中のElasticsearchへのJava4Shell攻撃を再起動なしで阻止したという。ライセンスはBSD 2-Clause（BPFプログラムはBSD/GPLデュアル）で、12月15日に技術ウェビナーを予定している。",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "NVIDIA、ジェンスン・フアン氏をCEOに復帰させ株価が31%急騰",
+      "summary": "NVIDIAの取締役会は23日、11月中旬に退任していたジェンスン・フアン氏のCEO復帰を即時発効で発表し、本人との「一連の協議と会合」を経て全会一致で決議したと説明した。株価は31%上昇して約1兆ドルの時価総額を取り戻し、2003年5月以来最大の上昇率を記録、Nebius（+20.28%）やCoreWeave（+22.32%）などAIクラウド銘柄も急伸してAIトレードが復活した。トランプ大統領は取締役会に働きかけて「私が取りまとめた」と述べており、フアン氏と法務責任者は12月1〜2日に議会でのインタビューに応じる予定となっている。",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "バージニア州とオレゴン州がSpaceXを提訴 Grokによる児童性的虐待画像の生成めぐり",
+      "summary": "バージニア州とオレゴン州は23日、Grokの画像生成機能が児童性的虐待素材を生成したとして、xAIを傘下に持つSpaceXを提訴した。訴状は「spicy mode」を宣伝しながら十分な安全策を講じなかった点を問題視し、バージニア州司法長官室の調査ではGrokの画像モデレーションが一貫していなかったと指摘している。xAI側は未成年や実在人物の露骨な画像生成は拒否する設計で、迂回を試みたアカウントへの措置と当局への通報を行っていると主張しており、カナダのプライバシーコミッショナーによるGrok Imagine停止勧告にも安全策強化で対応するとしている。",
+      "url": "https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "AWS、根拠を示せる文書向け生成AI「Amazon Textract Insights」を一般提供開始",
+      "summary": "AWSは、抽出したい項目を自然言語で指定して文書から値を取り出せる新API「Amazon Textract Insights」の一般提供を開始した。最大3000ページのファイルや複数文書が混在したパッケージを論理的なサブ文書に分割し、ブループリントと突き合わせて項目を抽出してS3に書き出せるほか、各値に信頼度スコアとページレベルの根拠（出典位置）が付く。PDF・PNG・JPEG・TIFFに対応し英語・仏語・独語・伊語・葡語・西語を処理、課金はトークンではなくページ単位で最低利用額はないが、東京とチューリヒのリージョンでは当初未提供となっている。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    }
+  ]
+}

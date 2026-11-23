@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-23",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Hono v4.13.21 公開、JWT署名の正規Base64URL検証とクライアントのホスト書き換え防止",
+      "summary": "Honoがセキュリティ強化リリースのv4.13.21を公開した。hono/jwtでは署名が正規のBase64URL形式であることを必須とし、「=」パディングや末尾文字の未使用ビットが0でない署名を拒否するようになった。またhono/clientでは、ベースURLが相対の場合にパスパラメータでリクエストURLのホストを書き換えられてしまう問題を修正している（PR #5669、#5672、#5673）。",
+      "url": "https://github.com/honojs/hono/releases/tag/v4.13.21",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "TanStack Query 5.108.4 公開、削除済みキャッシュエントリのGCタイマーを解放",
+      "summary": "TanStack Queryが11月23日付のリリースで、query-coreにおいて削除されたキャッシュエントリのガベージコレクションタイマーをクリアする修正（#12683）を入れた。react-query・angular-query・preact-query・solid-query・vue-queryなど主要パッケージが5.108.4へ、lit-queryは0.2.44、svelte-queryとvue-query-devtoolsは6.4.7に更新されている。前日の5.108.3に続く小刻みなメモリリーク系の修正で、長時間稼働するSPAでの影響が大きい。",
+      "url": "https://github.com/TanStack/query/releases/tag/release-2026-11-23-1318",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "Next.js v16.5.0-canary.61 公開、画像最適化に@next/safe-image-optimizationの実験サポート",
+      "summary": "Next.jsのカナリア版v16.5.0-canary.61が公開され、画像オプティマイザで@next/safe-image-optimizationを実験的にサポートするようになった（#101254）。あわせてturbo-tasks-backendがタスク欠落時のパニックで呼び出し元の位置を報告するようになり、Turbopackは起動時に読み取れない永続キャッシュから回復できるよう改善された。Goエンドポイントの出力はハンドラ削除後に公開されないよう修正されている。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.61",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "CSS-Tricks、堅牢なフロントエンドのためのフォールバック活用記事を公開",
+      "summary": "CSS-TricksがSteve Frenzelによる記事「Using Fallbacks for a Robust Front-End」を公開した。フロントエンドのコードにフォールバックを用意することで堅牢性を高められると論じ、フォールバックはエラーを静かに回避する方向にも、UIでユーザーに状況を伝える方向にも設計できると整理している。クロスブラウザ対応とUXの両面からフォールバック設計を捉え直す内容になっている。",
+      "url": "https://css-tricks.com/using-frontend-fallbacks/",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "CSS-Tricks、失われたWeb開発記事を復元する「Dev Material Archive」を紹介",
+      "summary": "CSS-TricksがGeoff Grahamの手による新リソース「Dev Material Archive」を紹介した。消えてしまったWeb開発関連の記事や投稿を復元・保存するアーカイブで、Web開発について書かれた文章を集めたものと説明されている。リンク切れで参照できなくなった古い技術記事を追いたい場合の手がかりになる。",
+      "url": "https://css-tricks.com/dev-material-archive/",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    }
+  ]
+}

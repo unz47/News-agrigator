@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-23",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "GitHub、Issueのステータスとリポジトリ単位のボードをパブリックプレビューで提供",
+      "summary": "GitHubはIssueに「Backlog／Todo／In progress／In review／Done／Not planned／Duplicate」のステータスを付与できる機能をパブリックプレビューで公開した。ドラフトPRを紐づけると自動でIn progressに移るなど複数の自動化が用意され、ステータスはGraphQL・REST・MCPサーバー経由でも扱える。リポジトリの保存ビューにはステータスでグループ化したボードレイアウトが加わり、ドラッグで更新できるほか、Issueフィールドはissue typeに関係なく追加できるようになった。",
+      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "GitHub、12月1日から利用状況レポートにuser_id列を追加 列位置依存のスクリプトは要修正",
+      "summary": "GitHubは2026年12月1日から、詳細・AI・プレミアムリクエストの各利用状況レポート（RESTのエクスポート含む）にuser_id列を追加すると告知した。user_id列はusernameの直後に挿入されるため、以降の列が右にずれる。列の位置を前提に解析しているスクリプトは、それまでにヘッダー名で参照する方式へ切り替える必要がある。サマリー版レポートは変更されない。",
+      "url": "https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "GitHub、コードカバレッジのアップロードで不正な形式を明示的にエラー化",
+      "summary": "GitHubのCode Qualityのupload-code-coverageアクションが、Cobertura XML形式のレポートを必須とするよう変更された。それ以外の形式を渡すとアップロードのステップが「This file is not a Cobertura XML report.」で失敗し、問題の切り分けがしやすくなる。一方で正しいCoberturaレポートについてはパースがより寛容になった。対象はGitHub Enterprise CloudとGitHub Teamで、GitHub Enterprise Serverは対象外となる。",
+      "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI v1.0.115-8 公開、サブエージェントの使用量集計とAssisted Permissionsを改善",
+      "summary": "GitHub Copilot CLIのプレリリースv1.0.115-8が公開された。--usage-output-fileがサブエージェントの使用量を設定名ごとにまとめ、起動回数もカウントするようになり、Assisted Permissionsは最初のレビューモデルが応答しない場合に別モデルで再試行でき、同一セッション内の同一リクエストには一度の承認を再利用できる。さらにセッション再開時のフッターのモデル／推論強度表示、/worktree newの確認、リンクされたワークツリーが多いリポジトリでのサンドボックス内git add/commitなど、約30件の修正が含まれる。",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.115-8",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    },
+    {
+      "title": "GitHubのシークレットスキャン、Slack関連の誤検知を低減",
+      "summary": "GitHubのシークレットスキャンが、slack_incoming_webhook_url型の検出においてSlackのIncoming Webhook URL形式に合致しないURLを除外するようになった。これによりSlackのシークレットに関する誤検知が減り、アラートのノイズが下がる。Webhook URLらしき文字列を多く含むリポジトリで効果が大きい改善となる。",
+      "url": "https://github.blog/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack",
+      "collectedAt": "2026-11-23T23:30:00Z"
+    }
+  ]
+}
