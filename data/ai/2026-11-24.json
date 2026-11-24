@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、GPT-6がタンパク質設計を「内在的に」できると発表 設計した322個のうち35個が標的に結合",
+      "summary": "OpenAIは、GPT-6ファミリーが専用の生物学モデルを呼ばずに推論と汎用コードだけでタンパク質の構造・アミノ酸配列を設計できるとする研究を公開した。ウェットラボ検証では、設計したミニバインダー322個のうち35個（10.9%）が狙った標的に結合し、既知構造に新しい配列を与えた実験ではMDM2で88個中75個（85%）が結合した。モチーフscaffoldingではRFdiffusionの27.8%に対し43.7%の成功率を出す一方、配列からの構造予測は平均TM-score 0.38でESMFold2の0.93に大きく劣り、候補の絞り込みには今も専用モデルを使っている。",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "OpenAI、アマチュア天文家がCodexとAstraで系外惑星候補を発見したと報告",
+      "summary": "OpenAIは、2人のアマチュア天文家がAIツールで公開望遠鏡データから系外惑星の兆候を探した事例を公開した。OpenAIエンジニアのKevin Bond氏はCodexでKeplerの約10万星を探索し、200以上のシグナル（既知惑星10個を含む）を検出。13.8日周期で減光するKIC 5689121は地球の約2.4倍の惑星の可能性があり、SETI研究所の独立探索でも同じシグナルが確認された。Ethan Byrd氏はAstraでTESSなど約1900万星を探索し49個の候補を得て、うち1個をTESS研究者に提出している。",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Claude、月次振り返り「Reflect」がベータを卒業 Claude Codeやクラウドのタスクも対象に",
+      "summary": "11月24日のClaudeリリースノートで、月次の振り返り機能（Reflect）がFree・Pro・Max・Ultraプランでベータでなくなったことがアナウンスされた。Claude Codeのセッションやクラウドで実行したCoworkのタスクも振り返りに含められるようになり、保存済みの振り返りを削除することもできる。あわせてベータ機能として、アーティファクトをMac/Windowsのスタンドアロンアプリとしてインストールできる機能と、連携アプリへのファイル送信・取得が段階的に提供される。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "OpenAI API、Responses APIに医療向け設定を追加 chat-latestはChatGPT最新モデルを指すように",
+      "summary": "OpenAIのAPIチェンジログに11月24日付で2件の更新が入った。Responses APIの「healthcare configurations」は、選定したモデルを臨床質問向けのハーネスと組み合わせるもので、この設定下でのWeb検索は医療情報に特化したインデックスを使う。また chat-latest スナップショットがChatGPTで使われている最新モデルを指すようになったが、本番のAPI利用にはGPT-6.2ファミリーを明示的に指定することが推奨されている。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Amazon、イスラエルのAIスタートアップDecartの技術買収で合意 報道では約75億ドル",
+      "summary": "Amazonは11月23日、イスラエルのAIスタートアップDecartの中核技術「DOS」と創業チーム・研究者/エンジニアを買収する契約を結んだと自社ブログで発表した。買収額は非公表だが、BloombergやCNBC、FTは約75億ドルと報じている。買収は半導体部門Annapurna経由で行われ、TrainiumやInferentiaといった自社AIチップの性能改善に技術を統合する狙いで、Decartが自社開発したAIモデル群は対象外。規制当局の承認を含む通常のクロージング条件が残っている。",
+      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    }
+  ]
+}

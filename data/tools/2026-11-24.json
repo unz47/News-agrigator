@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Kiro CLI 3.6.0 公開、SubagentStopフックと「ガイド付きcompaction」を追加",
+      "summary": "Kiro CLI 3.6.0 が公開された。新しい SubagentStop フックは、サブエージェントの結果が親に返る直前にもう一度指示を差し込めるようになっている。フック出力が3,000文字を超える場合はファイルに保存され、エージェントには冒頭部分とそのファイルパスが渡される。さらに /compact が指示を受け取れるようになり、その回の要約だけを狙った形に整えられる。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Kiro、iPhone向け「Kiro Enterprise」アプリをApp Storeで公開",
+      "summary": "組織アカウント向けのiPhoneアプリ「Kiro Enterprise」がApp Storeで公開された。iOS 26以降が必要で、クラウドセッションの開始、エージェントの進行の追跡、変更のレビュー、返信ができ、セッションはKiro Webと同期する。認証はIAM Identity CenterとOkta・Microsoft Entra IDなどの外部プロバイダーに対応するが、ソーシャルログインとAWS Builder IDは非対応となっている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Kiro、Claude Fable 5.2 プレビューをEnterprise組織向けに提供開始",
+      "summary": "Kiro が Claude Fable 5.2 のプレビューをEnterprise組織向けに段階的に展開し始めた。コンテキストウィンドウは100万トークン、クレジット倍率は6倍で、推論は米国内のみで実行される。アクセスは限定的で、不正利用検知のためトラフィックは最大30日間保持される。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "GitHub、12月1日から通知の購読ルールを刷新 手動の購読解除が維持されるように",
+      "summary": "GitHub.comの通知が12月1日から約1週間かけて移行され、購読の挙動がより予測しやすくなる。手動で購読解除したスレッドは、コメント・PRレビュー・状態変更・マージキューの活動では再購読されなくなる（メンション・アサイン・レビュー依頼では再購読される）。Subscriptionsページには手動購読のみが表示され、通知理由はmention→team mention→assign→review requested→comment→manual→author→state change→subscribedの優先度順で決まるようになるため、理由でフィルタや自動処理をしている場合は見直しが必要になる。",
+      "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Claude Code 2.1.331 公開、Bedrock・Google Cloud・Microsoft FoundryでCode Modeに対応",
+      "summary": "Claude Code 2.1.331 では、Amazon Bedrock・Google CloudのAgent Platform・Microsoft Foundry・AWS上のClaude Platformのターミナルセッションで Code Mode が使えるようになった。claude doctor にAPI到達性を報告するセクションが追加され、プラグインマニフェストには optionalDependencies（単独で無効化・アンインストールできる依存プラグイン）が入った。不正な応答でMCPツール呼び出しが最大30分ハングする問題、/compactが特定のXMLタグを含む要約で会話の一部を失う問題、rewindが復元失敗後にファイルを削除する問題なども修正されている。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    }
+  ]
+}

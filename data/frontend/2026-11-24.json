@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Nuxt v4.7.0 公開、Nitro v3の実験的サポートとブラウザ内AIエージェント向け「WebMCP」を追加",
+      "summary": "Nuxtがマイナーリリースのv4.7.0を公開した。依存に nitro を追加すると Nitro v3 でビルドできる実験的サポート、関数に @tool を付けるだけでブラウザ内AIエージェントに公開できる実験的な WebMCP、Standard Schema（Zod等）によるruntimeConfigのバリデーション、サーバーレンダリング中のエラーも捕捉する <NuxtErrorBoundary> などが入った。スターターアプリのサーバー出力が43%小さくなる性能改善と、route rules が _payload.json のキャッシュに影響する問題を含む3件のセキュリティ修正も含まれるため、CDN/エッジキャッシュのパージが推奨されている。",
+      "url": "https://github.com/nuxt/nuxt/releases/tag/v4.7.0",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "React Router v8.5.3 公開、<RouterProvider> がmaskやflushSyncなどのナビゲーションオプションを転送",
+      "summary": "React Router が v8.5.3 を公開した。<RouterProvider> が全ナビゲーションオプションを router.navigate() に転送するようになり、<Link>・useNavigate()・useSearchParams() で mask や flushSync が使えるようになった。あわせて遅延ルート探索中のfetcher再検証で古いマッチが残る問題、検索パラメータ変更時に useBlocker が二重にブロックする問題、download属性付きリンクをブラウザに任せる修正、二重スラッシュURLでSSRが「TypeError: Invalid URL」になる問題など多数のバグ修正が入っている。",
+      "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.3",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Storybook v11.0.0-rc.0 公開、MCPアドオンのtoolsetsオプションを削除しフレームワーク表を単一レジストリ化",
+      "summary": "Storybook 11 の最初のRCが公開された。addon-MCP から toolsets オプションと X-MCP-Toolsets ヘッダーが削除され、テストコマンドは AGENTS.md に移り、エージェントによるレビューは明示的に要求したときだけ走るようになった。CI環境ではエージェントのアップグレード時にスキルをインストールし、ロックファイルの更新も許可する。フレームワーク対応表は単一のレジストリから生成されるようになり、React のサーバーdocgenでは配列propsに配列コントロールが使われる。",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0-rc.0",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "Next.js v16.5.0-canary.62 公開、SwitchyardのGoコードを4スレッドに制限しEarly Hints後の推測Content-Typeを廃止",
+      "summary": "Next.js の canary.62 では、実験的な next start フロントサーバー「Switchyard」周りの更新が中心となった。Goコードのスレッド数を4に制限し、103 Early Hints の後に推測した Content-Type ヘッダーを送らないように変更している。あわせて setImmediate の実行順序のバグ、webpack の CSS 順序の問題を修正し、proxy.go を App Router アプリに限定するようになった。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.62",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    },
+    {
+      "title": "miniflare 5.20261123.1-beta 公開、listDurableObjectIds() がWorkerのエクスポートするクラス指定に変更（破壊的変更）",
+      "summary": "Cloudflare の workers-sdk から miniflare@5.20261123.1-beta が公開された。listDurableObjectIds() の引数が、Durable Object のクラス名とそれをエクスポートする Worker 名の組に変わり、mf.listDurableObjectIds(\"Counter\", \"my-worker\") のように呼び出す形になった。v5ベータにおける破壊的変更で、従来のようにバインディング名を渡すと、同名のクラスをWorkerがエクスポートしていない限り「No Durable Object class named …」エラーになる。",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/miniflare%405.20261123.1-beta",
+      "collectedAt": "2026-11-24T23:20:00Z"
+    }
+  ]
+}
