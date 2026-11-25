@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-25",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Angular 22.3.1 公開、サニタイズ済みHTMLリンクからの window.opener 露出を防止",
+      "summary": "Angular 22.3.1が11月25日に公開された。coreではサニタイズしたHTML内のリンクから window.opener が露出しないよう修正され、commonでは同一パス遷移時にテキストフラグメントが保持されるようになった。httpはインジェクタ破棄時にFetchBackendの進行中リクエストを中断し、routerはdispose時にアクティブなナビゲーションをキャンセルする。",
+      "url": "https://github.com/angular/angular/releases/tag/22.3.1",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Vite v8.4.0-beta.2 公開、フックのエラーにプラグイン名を付与しterser未使用時のビルドを高速化",
+      "summary": "Vite v8.4.0-beta.2が11月25日にプレリリースされた。フックエラー・モジュールフックエラーにプラグイン名が付くようになり、原因のプラグインを特定しやすくなった。起動失敗後のサーバークローズ、cssCodeSplit: false 時にインライン化された共通チャンクのCSS重複排除、Windowsのドライブレター大文字小文字の扱いが修正され、terserを使わない場合はterserプラグインをスキップしてビルドを高速化している。",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Hono v4.13.22 公開、basicAuth() が非文字列の資格情報を起動時にエラーにする堅牢化リリース",
+      "summary": "Honoのハードニングリリース v4.13.22 が11月25日に公開された。basicAuth() はユーザー名やパスワードが文字列でない場合にセットアップ時点で例外を投げるようになり、環境変数の設定漏れを早期に検知できる。あわせて mount() のパスガード、継承プロパティ名に対するMIME判定、JSXのプレーンオブジェクト子要素、改行を含むSSEのretry値、ストリーミング中の同期 onError、parseBody() の constructor.prototype を含むキーの扱いが修正された。",
+      "url": "https://github.com/honojs/hono/releases/tag/v4.13.22",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "@cloudflare/vite-plugin 1.70.2 公開、リクエスト終了後の遅延importでハングする問題を修正",
+      "summary": "Cloudflareのvite-plugin 1.70.2が11月25日に公開された。遅延importの発行元リクエストが終了しても生存させるようにして、後続リクエストがハングする問題を解消している。vite.config.ts でプラグインのimport後に WRANGLER_LOG_PATH を設定した場合も尊重されるようになった（Wrangler 4.168.0以降が必要）。ローカルランタイムと既定の互換性日付も更新され、単一Workerスコープのトークンでのリモートバインディング認証も修正された。",
+      "url": "https://github.com/cloudflare/workers-sdk/releases",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "CSS-Tricks、スタイルクエリを「条件付き修飾子」として使う記事を公開",
+      "summary": "CSS-Tricksが11月25日に「Style Queries as Conditional Modifiers」を公開した。カスタムプロパティの値に応じてスタイルを切り替えるCSSのスタイルクエリを、BEMのような修飾子クラスの代わりに使う設計を解説している。コンポーネントのバリアントをクラス名の増殖なしに表現する手法として参考になる。",
+      "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    }
+  ]
+}

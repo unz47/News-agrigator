@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-25",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Anthropic、Messages APIをPythonからRustへ全面移行 CPU70％・メモリ80％削減",
+      "summary": "Anthropicは11月25日、Claudeへの主要な入口であるMessages APIをPythonからRustへ全面的に書き換えたと公表した。2024年初頭から2026年秋までにトラフィックが約1800倍に増えたため部分的な書き換えでは不十分と判断し、リクエストパス全体を移行した結果、リクエストあたりCPUは約70％減、メモリは80％以上減、最初のトークンまでの中央値レイテンシは約20％改善した。移行はClaudeを使ったエージェント群が本番トラフィックをシャドー再生して差分を突き合わせる方式で進め、サービス停止や機能開発の凍結なしに完了させたという。",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Claude、アーティファクトをMac/Windowsの単体アプリとしてインストールできるベータ機能",
+      "summary": "Claudeのリリースノートに11月24日付で、Claudeが生成したアーティファクトをMacまたはWindows上の単体アプリとしてインストールできるベータ機能が追加された。独立したウィンドウとアイコンを持つため、作ったツールをブラウザのタブから切り離して常用アプリのように扱える。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Claude、連携アプリへのファイル送信がベータ提供開始 Pro/Max/Ultraから順次",
+      "summary": "同じく11月24日付のリリースノートで、Claudeが接続済みのアプリへファイルを送信し、アプリ側が提示したファイルを保存できるベータ機能が公開された。Pro・Max・Ultraで段階的に展開され、TeamとEnterpriseでは組織のオーナーが有効化した場合に利用できる。コネクタ経由の成果物の受け渡しがチャット内で完結するようになる。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Anthropic、IPOの完了を発表 引受団のオプションも全量行使",
+      "summary": "Anthropicは11月20日、新規株式公開（IPO）の完了を発表した。引受団によるオプションの全量行使を含む内容で、10月26日のSECへの登録届出書提出、11月10日のロードショー開始、11月18日の価格決定を経て上場手続きが終了した。大規模言語モデルを手がける主要企業の資本調達構造が大きく変わる節目となる。",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "OpenAI、創薬化学向けベンチマーク「MedChemBench」を公開",
+      "summary": "OpenAIは11月20日、医薬品化学（メディシナルケミストリー）領域でAIの能力を測るベンチマーク「MedChemBench」を公開した。化学構造の最適化や合成経路の判断といった創薬の実務に近いタスクでモデルを評価する狙いで、同社が続けている科学分野の評価系整備の一環にあたる。",
+      "url": "https://openai.com/index/introducing-medchembench/",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    }
+  ]
+}

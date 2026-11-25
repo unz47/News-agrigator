@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-25",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "VS Code 1.148 公開、エージェントをウィンドウを閉じても走らせ続ける「Keep agents going」をプレビュー",
+      "summary": "Visual Studio Code 1.148が11月25日に公開された。対応ホストではウィンドウを閉じた後もエージェントの作業中はホストをスリープさせない「Keep agents going」がプレビュー提供され、リモートホスト上の非アクティブなエージェントworktreeを掃除してディスクを回収できるようになった。サンドボックスのルールを名前付きプロファイルとして保存しリモートのエージェントホストごとに割り当てる機能、コンテナ設定なしでエージェント用のLinuxワークスペースを作るDev Containers作成機能も実験的に追加され、Agent Hostのチャット応答開始は平均で約30％高速になった。",
+      "url": "https://code.visualstudio.com/updates",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "GitHub、Copilotコードレビューの課金を既定で組織負担に変更",
+      "summary": "GitHubは11月25日、Copilotコードレビューの課金について、既定で個人ではなく組織に請求されるよう変更すると発表した。組織のリポジトリでレビューを使った場合の費用負担が明確になり、個人のプレミアムリクエスト枠を消費しなくなる。",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.116 公開、起動プロセス全体に適用される env 設定とタイムラインの「Jump to latest」を追加",
+      "summary": "GitHub Copilot CLI 1.0.116が11月25日に公開された。Copilotが起動するすべてのプロセスに適用される env 設定、フルスクリーンのタイムラインで最新位置へ飛ぶ「Jump to latest」ボタン、プラグインとスタンドアロンのMCPサーバーが同じエンドポイントに接続した際の警告が追加された。プラン承認からfleetオプションは削除されている。",
+      "url": "https://github.com/github/copilot-cli/releases/tag/1.0.116",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Claude Code 2.1.332 公開、MCPサーバー提供のスキルをベータ対応し PreSkillShellCommand フックを追加",
+      "summary": "Claude Codeの最新版 2.1.332 が公開された。MCPサーバーが提供するスキルを `/` メニューに `server:skill` として表示するベータ対応、スキルやコマンドの読み込み時にインラインのシェルコマンドを拒否できる `PreSkillShellCommand` フック、他セッションからの保留メッセージを常に届ける「Always deliver」オプションが追加された。あわせて「Prompt is too long」のループやコンパクション失敗、長いコマンドやフック出力によるハング、Bedrock・Google Cloud・Foundryでのモデルフォールバックとサブエージェントのリージョン指定など多数の修正が入っている。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    },
+    {
+      "title": "Gemini CLI v0.71.1 公開、a2a-serverにベアラトークン認証と入力検証を強制",
+      "summary": "Gemini CLI v0.71.1が11月24日に公開され、a2a-serverでベアラトークン認証と入力検証を強制するセキュリティ修正が v0.71.0 系へチェリーピックされた。同日の v0.71.0 では PowerShell のコマンド解析を非同期化してUIのスピナーが固まる問題を解消しており、プレビュー版 v0.72.0-preview.0 ではネストした .gitignore の否定パターンやWindowsのホーム相対パス展開、セッション再開時に直近のセッションを選ぶ挙動が修正されている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
+      "collectedAt": "2026-11-25T23:30:00Z"
+    }
+  ]
+}
