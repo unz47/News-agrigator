@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-26",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "GitHub Copilot CLI 1.0.117 プレリリース群、MCP承認とAssisted Permissionsの挙動を改善",
+      "summary": "GitHub Copilot CLI は 1.0.117-0 から -4 までのプレリリースを相次いで公開した。カスタムエージェントがツールを明示的に opt-in できる仕組み、/model ピッカーでのサービス通知と廃止予定モデルの表示を追加。-3 では MCP の承認が同名の組み込みリクエストにまで及ばないよう修正され、autopilot が拡張機能の起動前に確認するようになり、/exit がキュー済みプロンプトを破棄、MCPサーバー名の大文字小文字差を無視する変更も入った。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Kiro、GPT 6.2 Astra Preview を Enterprise 組織向けに提供開始",
+      "summary": "Kiro は GPT 6.2 Astra Preview を Kiro Enterprise 組織へ順次提供し始めた。コンテキストウィンドウは100万トークンで、クレジット倍率は7.2倍、272Kトークンを超えるリクエストでは14.4倍になる。推論は米国内のみで実行され、プレビュー期間中はアクセスが制限される。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Kiro が AWS の SOC 2 Type II レポートの対象範囲に",
+      "summary": "Kiro は AWS の SOC 2 Type II レポートのスコープに含まれるようになった。これにより、セキュリティ部門や調達部門が監査済みの証跡をもとに Kiro の導入を審査できるようになる。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Kiro Enterprise、クレジットプールの利用上限と超過の制御をプレビュー提供",
+      "summary": "Kiro Enterprise の管理者が、課金サイクルごとのユーザー単位のプールクレジット上限を credit_pool.usage_limit で設定でき、Controls から超過利用の可否を切り替えられるようになった。プレビューは us-east-1 と eu-central-1 で利用できる。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "OpenAI Codex 0.172.0 公開、検索結果からのスレッドリンク開封とスラッシュコマンド引数の補完に対応",
+      "summary": "OpenAI Codex 0.172.0 が安定版として公開された。検索結果やトランスクリプトからターミナルでスレッドリンクを開けるようになり、対応するスラッシュコマンドの引数でTab補完が利用できる。任意のstdio MCPサーバーの遅延起動、連携アプリ向けのツール単位の承認レビュワー、セットアップ時のAmazon Bedrock Runtime選択も追加。codex exec resume がサンドボックス権限と作業ディレクトリを復元するよう修正され、Code Modeは全ホスト接続でgRPCを使うようになった。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    }
+  ]
+}

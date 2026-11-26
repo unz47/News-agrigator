@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-26",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Vite 8.4.0 が正式公開、safe modules と server.fs.strict: 'extended' を追加",
+      "summary": "Vite 8.4.0 が公開され、environment.addSafeModule と環境単位の safeModulePaths による「safe modules」や、ファイルシステムアクセスの server.fs.strict: 'extended' オプションが加わった。ビルドではワーカーチャンクがマニフェストに含まれ、CSSプリロード失敗の再試行に対応。--configLoader が安定化し、css.devSourcemap は dev.sourcemap.css へ移行、optimizeDeps.rollupOptions は削除された。",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Hono v4.13.23 公開、TrieRouter のプロトタイプ汚染など3件のセキュリティ修正",
+      "summary": "Hono v4.13.23 はセキュリティ修正3件のリリース。TrieRouter で __proto__ などのメソッド名が Object.prototype にプロパティを追加し再起動まで以降のリクエストを壊す問題（GHSA-656w-x92q-369m）、hono/combine の except() が選択肢付き制約パラメータで前方・後方一致でもマッチしてミドルウェアを飛ばす問題（GHSA-586x-c76g-h528）、Bun で Host ヘッダーがない場合に getPath() がパス先頭セグメントを落としリバースプロキシのパス制御を迂回しうる問題（GHSA-mhwf-w6q6-q58w）を修正した。",
+      "url": "https://github.com/honojs/hono/releases",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Next.js v16.5.0-canary.68 公開、next/go SDK の追加と Go プロキシの認可バイパス修正",
+      "summary": "Next.js の 16.5.0-canary.68 では next/go SDK が追加され、Go Proxy のヘルパー群がそこへ移された。あわせて Go プロキシの RSC でドットセグメントによる認可バイパスが修正され（#102444）、Go のルートディレクトリは package main ではなくインポート可能なパッケージとしてコンパイルされるようになった。@next/mcp は private 扱いとなり、静的エクスポート時の Cache Components のエラーメッセージも明確化された。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Storybook 11.0.0-rc.1 公開、Vitestアドオンでストーリーファイル単位の実行に対応",
+      "summary": "Storybook 11.0.0-rc.1 では Addon Vitest が選択したストーリーファイルを Vitest のテストファイルと同じ要領で実行できるようになり、Angular ではホストディレクティブ経由の input／output がバインドおよびドキュメント化される。CLI では nextjs-vite の自動マイグレーションが既定で有効になり、Windows 11 25H2 でのバージョン検出とテストのタイムアウトも修正。@storybook/global は非推奨となった。",
+      "url": "https://github.com/storybookjs/storybook/releases",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    },
+    {
+      "title": "Firefox 163 Nightly が CSS の line-clamp を試験導入 CSS-Tricksが報じる",
+      "summary": "CSS-Tricks の Byte #211 が、Firefox 163 の Nightly ビルドで要素のテキストを指定行数に制限する CSS の line-clamp プロパティの試験導入が始まったと報じた。同サイトは24日のByte #210で Firefox 161 が random() を搭載して Baseline 入りしたことも伝えており、Firefoxの新CSS機能の実装が立て続けに進んでいる。",
+      "url": "https://css-tricks.com/byte-211/",
+      "collectedAt": "2026-11-27T08:17:20+09:00"
+    }
+  ]
+}
