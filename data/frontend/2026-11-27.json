@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-27",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "ESLint 10.16.0 公開、eqeqeq が null と undefined 両方との比較を提案するなど suggestion を拡充",
+      "summary": "ESLint 10.16.0 が11月27日にリリースされた。`eqeqeq` が `null` と `undefined` の両方と比較する修正案を提示できるようになり、`no-new-native-nonconstructor` と `no-eq-null` にも suggestion が追加された。TypeScript 対応では `no-shadow` が `TSImportEqualsDeclaration` の型インポートを扱えるようになり、`no-use-before-define` の継承・修飾型の扱いや `no-invalid-this` のTS型アサーション周りの不具合も修正されている。",
+      "url": "https://github.com/eslint/eslint/releases/tag/v10.16.0",
+      "collectedAt": "2026-11-28T08:19:15+00:00"
+    },
+    {
+      "title": "Vue 3.6.0-rc.17 公開、Vapor Mode のハイドレーションとリアクティビティのリーク修正が中心",
+      "summary": "Vue 3.6.0 の17本目のRCが11月27日に公開された。runtime-vapor ではvdomスロットのハイドレーションや `useId` の境界判定、v-if を含む teleport 後のスロット終端の扱いなど、Vapor Mode のSSRハイドレーション周りの修正が多数入っている。加えてスコープ外で読まれた computed の解放漏れや、長寿命スコープ内の watcher がアンマウント済みオーナーを保持し続ける問題といったリアクティビティのメモリリークも修正された。",
+      "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
+      "collectedAt": "2026-11-28T08:19:15+00:00"
+    },
+    {
+      "title": "Wrangler 4.169.0 公開、Workers自身のIDで短命なOIDCトークンを発行する `oidc_tokens` バインディングを追加",
+      "summary": "Cloudflare の Wrangler 4.169.0 が11月27日に公開され、`oidc_tokens` バインディングが追加された。Worker 自身のIDに紐づく短命なOpenID Connectトークンを特定のaudience向けに発行でき、長命な資格情報をSecretsに置かずにクラウド認証やAPIのBearerトークンに交換できる（既定のアルゴリズムはES256、ローカル開発は未対応）。あわせて `wrangler containers push`/`build` が `linux/arm64` イメージを受け付けるようになり、RealtimeKit のバインディングも追加された。",
+      "url": "https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.169.0",
+      "collectedAt": "2026-11-28T08:19:15+00:00"
+    },
+    {
+      "title": "Rollup 4.68.9 公開、パストラッカーの遅延生成でビルド性能を改善",
+      "summary": "Rollup 4.68.9 が11月27日にリリースされた。パストラッカーのルートを遅延生成することで不要なメモリ確保を避け、ビルド時の性能が体感できる水準で改善している。ほかにハッシュのみが異なるインポートを切り替えた際にファイルハッシュが変わるよう修正し、`--forceExit` 使用時の標準出力・標準エラーのフラッシュ漏れや、ソースマップ未対応行での位置情報のフォールバックも直された。",
+      "url": "https://github.com/rollup/rollup/releases/tag/v4.68.9",
+      "collectedAt": "2026-11-28T08:19:15+00:00"
+    },
+    {
+      "title": "CSS-Tricks、`light-dark()` を安全に使うためのフォールバック設計を解説",
+      "summary": "CSS-Tricks は11月27日、`prefers-color-scheme` のメディアクエリから `light-dark()` へ移行する際の注意点をまとめた記事を公開した。未対応ブラウザでは既定色に落ちてしまうため、まず素の色を宣言してから `light-dark()` を重ねる書き方を推奨している。毎回2値を書く冗長さはグレースケールとライト／ダーク2方向のトークンに抽象化して解消でき、同サイトでの計測では最小化後7%・gzip後4%・Brotli後1.4%のサイズ増にとどまったと報告している。",
+      "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "collectedAt": "2026-11-28T08:19:15+00:00"
+    }
+  ]
+}

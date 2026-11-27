@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-27",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAIとCisco、Linuxの脆弱性を一時的に封じ込めるOSS「Shirudo」を公開",
+      "summary": "OpenAIとCiscoは11月23日、恒久的なパッチの検証・展開が終わるまで稼働中のLinuxシステムを守るオープンソースのランタイム「Shirudo」を公開した。eBPFを使って「シールド」と呼ぶ一時的な防御をカーネル内で適用し、正常なトラフィックを通したまま攻撃経路だけを遮断できるかを事前に検証してから運用者が承認・適用する仕組み。検証ではCodexが生成したシールドが稼働中のElasticsearchに対するJava4Shell攻撃を再起動なしでブロックしたという。ライセンスはBSD 2-Clause（BPFプログラムはBSDとGPLのデュアル）。",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "collectedAt": "2026-11-28T08:18:29+00:00"
+    },
+    {
+      "title": "OpenAIチーフサイエンティスト、perplexityを業界共通の進捗指標にと提案 社内の事前学習値を公開",
+      "summary": "OpenAIのチーフサイエンティストJakub Pachocki氏は11月22日、モデルの予測性能を測るperplexity（交差エントロピー損失）を開発各社が比較できる共通指標とし、安全基準づくりに活用すべきだと論じた記事を公開した。GPT-3.5が約0.99、GPT-4が約0.91、0.8を下回るとサイバーや数学の能力が大きく変質するなど、損失の低下と能力の出現を対応づけた社内値も示した。AIが自らの事前学習研究に貢献し2027年にも進展が加速しうるとして、監視のマイルストーンを満たすまで越えない「共通の上限」を業界で合意すべきだと提案している。",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "collectedAt": "2026-11-28T08:18:29+00:00"
+    },
+    {
+      "title": "NVIDIA、拡散モデルを使わない自己回帰型の画像生成モデル「Nemotron-Labs-Image-30B-A3B」の重みを公開",
+      "summary": "NVIDIAは画像生成モデル「Nemotron-Labs-Image-30B-A3B」のオープンウェイトを公開した。拡散モデルではなく自社LLM「Nemotron 3 Nano」を土台にした自己回帰方式で、テキスト用の語彙に19万6560個の視覚トークンを追加している。総パラメータ30BのMoE構成で生成時のアクティブパラメータは3Bにとどまる。視覚コンテンツ生成システム「Nemotron-Labs-VisualCreation」のラスター画像生成部品として開発され、ハーネスと組み合わせたシステム全体でGPT-Image-2やNano Banana Proを上回るスコアが報告されたが、ライセンスは研究・評価用途に限られ商用利用は不可となっている。",
+      "url": "https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/",
+      "collectedAt": "2026-11-28T08:18:29+00:00"
+    },
+    {
+      "title": "Tencent Hunyuan、ターゲットモデルのスパースKVキャッシュを再利用する投機的デコーディング「DFly2」をOSS公開",
+      "summary": "Tencent Hunyuanは11月26日、投機的デコーディング用のドラフトモデル「DFly2」を重み・学習コード・技術レポートとともにAngelSpecフレームワーク経由で公開した。ドラフト側が独自のキャッシュを持たず、ターゲットモデルのスパースAttentionのKVキャッシュを層ごとに共有する設計が特徴で、出力はターゲットモデルと同一に保たれる。DeepSeek-V4.1-FlashやGLM-5.3-Flash、自社Hy4 flashを対象に、64Kコンテキストでスループット最大81%向上、エージェント系タスクで最大4.2倍の高速化が社内計測として報告されている（AngelSpecはApache-2.0）。",
+      "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+      "collectedAt": "2026-11-28T08:18:29+00:00"
+    }
+  ]
+}
