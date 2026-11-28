@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-28",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js 16.5.0-rc.0 公開、Turbopackのチャンク前minifyを既定で有効化し `next upgrade --ci` を追加",
+      "summary": "Next.js 16.5 の最初のリリース候補が公開された。`turbopackMinifyBeforeChunking` が既定で有効になり、チャンク分割前にminifyすることで出力サイズの削減が期待できる。`next upgrade --ci` でCI上のバージョンアップ運用をセットアップできるようになり、CI実行用の引き継ぎファイル生成やモデル・effortレベルの指定、シークレット登録まで対応した。あわせて `@next/mcp` が private 扱いに変更されている。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "Mantine 9.8.3 公開、ColorPickerのドラッグ中の値ずれや readOnly でドロップダウンが開く問題を修正",
+      "summary": "Mantine 9.8.3 はバグ修正のみのパッチリリース。ColorPicker でドラッグ中に onChange が古い値を返す問題、Select/MultiSelect/TagsInput/Autocomplete/TreeSelect で `readOnly` 指定時にもドロップダウンが開いてしまう問題を修正した。さらに use-clipboard・use-queue・use-fetch・use-local-storage・use-move の各フック、フォームの配列ルートバリデーションの重複実行、`forceColorScheme` 削除後のタブ間カラースキーム同期も直っている。",
+      "url": "https://github.com/mantinedev/mantine/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "tRPC 11.32.0〜11.32.2 公開、`useLoadHandles()` 追加と Set-Cookie / Vary ヘッダーの消失を修正",
+      "summary": "tRPC 11.32.0 では `@trpc/tanstack-react-query` に `useLoadHandles()` が加わり、loader を持たないページでもハンドルを読み込めるようになった。続く 11.32.1 では responseMeta より前に設定した Set-Cookie ヘッダーやミドルウェアが付与した Vary ヘッダーが保持されるよう修正し、11.32.2 では `@trpc/openapi` で data が undefined になり得るレスポンスを必須扱いしないよう直している。",
+      "url": "https://github.com/trpc/trpc/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "Lucide 1.83.0 公開、`mail-send` や `boxing-glove` などアイコンを追加しlab版から5件を本体へ移管",
+      "summary": "アイコンライブラリ Lucide の 1.83.0 が公開され、`mail-send`・`boxing-glove`・`balcony` や square-text-align 系・chevron 系のバリアントなど新規アイコンが中心の10件のPRが取り込まれた。`list-clock` の時計モディファイアの不具合修正や `party-popper` の変更も含む。同日公開の @lucide/lab 0.19.0 では `elk` を追加し、`basketball`・`football-helmet`・`soccer-ball` など16個が本体セットへ移管されて lab から削除された。",
+      "url": "https://github.com/lucide-icons/lucide/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "Knip 6.49.0 公開、git-hooks・oxc-node・Remotion・Rspress のプラグインを追加",
+      "summary": "未使用コード検出ツール Knip の 6.49.0 が公開され、git-hooks・oxc-node・Remotion・Rspress の4つのプラグインが新たに加わった。既存プラグインでは Next.js、Nuxt 5 のサーバーインポート、Wrangler と Netlify のビルドコマンド、GitHub Actions の並列ステップ、Jest プリセット、Jiti の tsconfig 探索、Sass の `meta.load-css` の扱いを修正。解析面では `for...in` で参照される enum メンバーを使用済みと判定し、`import.meta.glob` のサブパスインポートを追跡するようになった。",
+      "url": "https://github.com/webpro-nl/knip/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    }
+  ]
+}

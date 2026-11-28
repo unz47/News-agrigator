@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-28",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code 0.29.0 公開、Broker障害後のターン再開とワークツリーをまたぐメモリ永続化に対応",
+      "summary": "Qwen Code 0.29.0 が公開された。Hosted Harness では Broker のフェイルオーバー後、結果とチェックポイントの検証が済めば中断されたターンを再開できるようになった。Web Shell のアーカイブ画面には即時ローカル検索・種類別/並び替えドロップダウン・ワークスペースフィルタ・ワークスペース単位のページングが加わり、`/auth` は OpenAI・Anthropic 互換エンドポイントのモデル候補を自動取得できる。タスクのワークツリーをまたいでメモリが永続化され、`/memory migrate-worktree` コマンドも追加された。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.118 系プレリリース公開、MCPの同時有効化の競合と Ctrl+R 履歴検索を修正",
+      "summary": "GitHub Copilot CLI が 1.0.118-0 から 1.0.118-2 まで立て続けにプレリリースされた。1.0.118-0 ではサンドボックスポリシーが管理設定由来を含む追加の信頼済みCA証明書を列挙するようになり、`/tasks` のサブエージェントのフッターに推論effortとコンテキストティアが表示される。1.0.118-1 は `copilot mcp enable`/`disable` の同時実行が互いの変更を上書きする不具合を、1.0.118-2 は Ctrl+R の履歴検索で上下キーが隠れた補完を適用してしまう問題を修正した。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.117 が正式公開、カスタムエージェントのツールを明示的なopt-in方式に",
+      "summary": "27日に正式公開された GitHub Copilot CLI 1.0.117 では、カスタムエージェントが使うツールを明示的にopt-inする方式に変更された。TLSを傍受するプロキシ環境向けに `sandbox.userPolicy.network.extraCaCertificates` 設定が追加され、MCPツールの承認が名前の重複によってシェルコマンドなどの組み込み要求まで承認してしまう問題も解消。Autopilot は拡張機能の起動を拒否せず確認するようになり、`/model` ではサービス通知と廃止予定モデルが表示される。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "Kiro、GPT 6 Luna Preview を Enterprise 組織向けに提供開始",
+      "summary": "Kiro の変更履歴によると、27日に GPT 6 Luna Preview が Enterprise 組織向けに提供開始された。コンテキストウィンドウは100万トークンで、クレジット倍率は0.2倍（272Kトークンを超える場合は0.4倍）と低コストに設定されている。推論は米国内のみで実行され、プレビュー期間中はアクセスが制限される。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    },
+    {
+      "title": "OpenAI Codex CLI 0.174.0-alpha.9 公開、各プラットフォーム向けバイナリを同時配布",
+      "summary": "OpenAI Codex CLI の 0.174.0-alpha.9 が27日に公開され、linux-x64/arm64・darwin-arm64/x64・win32-arm64/x64 の各プラットフォーム向けパッケージが同時に npm へ配布された。0.174.0 系は alpha.7・alpha.8 が26日に出た流れを引き継ぐプレリリースで、リリースページには個別の変更点の記載がない。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-11-28T23:18:47Z"
+    }
+  ]
+}
