@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-29",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code 0.29.1 公開、worktree.root 設定とPR自動修正の多段監査に対応",
+      "summary": "Qwen Code 0.29.1 が公開され、CLIとWeb Shellのセッション worktree を作る場所を指定する `worktree.root` 設定（既定は .qwen/worktrees）が追加された。`/autofix-pr` にはワンクリック操作と複数ラウンドの監査、ローカル検証、`--audit` フラグが入り、`/verify-pr` は書き込み権限を持つ作者のPRへのpushで自動実行されるようになった。ホスト型ハーネスがワークポーリングでセッションを引き取る方式（既定はオフ）や共有ワークスペースの再利用にも対応し、35件のPRを含む。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.118-0 公開、サンドボックスの追加CA証明書表示とサブエージェントの情報開示",
+      "summary": "GitHub Copilot CLI のプレリリース 1.0.118-0 が公開され、`/sandbox policy` がマネージド設定由来を含むサンドボックスの信頼する追加CA証明書を表示するようになった。readwritePaths を持つサンドボックス下のリポジトリではGit設定とフックが読み取り専用に固定され、Linux の Bubblewrap 0.11 以降では拒否パスが未作成でもコマンドを起動できる。`/tasks` は入れ子のサブエージェントの推論強度とコンテキスト階層を表示し、組織のカスタムエージェントはモデル未指定時に設定済みモデルを使うようになった。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Gemini CLI v0.72.0-preview.0 公開、入れ子 .gitignore の否定パターンとセッション再開を修正",
+      "summary": "Gemini CLI の v0.72.0-preview.0 が公開され、入れ子になった .gitignore の否定パターン（!）の扱いと Windows でのホームパス展開が修正された。セッション再開は最後にアクティブだったセッションを選ぶようになり、a2a-server のベアラトークン認証と入力検証も取り込まれている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Kiro Enterprise の iPhone アプリが App Store で提供開始",
+      "summary": "組織アカウント向けの Kiro Mobile アプリが App Store で公開された。クラウドセッションの開始、エージェントの作業の追跡、変更のレビュー、Kiro Web との同期がiPhoneから行える。利用には iOS 26 以降が必要。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Kiro、紹介コードで個人向け有料プランを12請求サイクル20%割引にする機能を追加",
+      "summary": "Kiro の Enterprise 利用者が紹介コードを発行できるようになった。コード経由で登録すると個人向け有料プランが12請求サイクルにわたり20%割引になる。この機能は既定でオフで、管理者がControlsで有効化する必要がある。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    }
+  ]
+}

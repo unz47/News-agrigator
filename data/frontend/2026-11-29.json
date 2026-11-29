@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-29",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Rollup 4.69.0 公開、設定ファイル読み込み時に --environment オプションを尊重",
+      "summary": "Rollup 4.69.0 が公開された。設定ファイルをロードする際に --environment オプションが反映されるようになり、プログラムから設定を読み込む場合にも環境オプションが適用される。あわせてCIのOpenBSDターゲットが7.8から8.0に更新された。",
+      "url": "https://github.com/rollup/rollup/releases/tag/v4.69.0",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Wrangler 4.169.1 公開、autoconfig が cloudflare.config.ts と併せて manifest / tsconfig を生成",
+      "summary": "Cloudflare の Wrangler 4.169.1 が公開され、autoconfig が cloudflare.config.ts を生成する際にローカルの manifest と TypeScript 設定も必要に応じて作成し、`cf dev` / `cf build` スクリプトが無ければ追加するようになった。対話実行時は作成前に確認し、CIなどの非対話実行ではそのまま追加される。静的サイトの .assetsignore には node_modules や .cloudflare などの既定エントリが加わり、壊れたアセットのシンボリックリンクはビルドを失敗させるようになった。",
+      "url": "https://github.com/cloudflare/workers-sdk/releases",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Nuxt 4.7.0 公開、Nitro v3 ビルドとブラウザ内AIエージェント向け WebMCP を実験導入",
+      "summary": "Nuxt 4.7.0 が公開され、依存に nitro を追加すると Nitro v3 でビルドされる実験機能（nitroLegacy 互換レイヤー付き）や、`@tool` を付けた関数をブラウザ内のAIエージェントに公開する experimental.webmcp が入った。存在しないページを指す <NuxtLink> を検知するテンプレート診断、SSR中のエラーも捕捉する experimental.ssrErrorBoundary、Zod などの Standard Schema でランタイム設定を検証する仕組みも追加された。スターターのサーバー出力は2.17MBから1.23MBに削減され、`_payload.json` のキャッシュで他ユーザーのページデータが混ざり得る脆弱性など3件のセキュリティ修正も含む。",
+      "url": "https://github.com/nuxt/nuxt/releases/tag/v4.7.0",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Svelte 5.59.2 公開、遅延 await ブランチのエラーをエラーバウンダリで捕捉",
+      "summary": "Svelte 5.59.2 が公開され、遅延実行される await ブロックの分岐で起きたエラーがエラーバウンダリに捕まるようになった。別バッチ処理中に derived が切り離された際に古い値が残る不具合の修正や、エフェクトのフラッシュとバッチ処理の効率化も入っている。コンパイラ・パーサー側では {@const} やテンプレート式のコメント処理、lang=\"ts\" なしでTypeScript構文を書いた場合のエラーメッセージ改善などが含まれる。",
+      "url": "https://github.com/sveltejs/svelte/releases",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Lucide 1.84.0 公開、football など4アイコンを追加しPNPM catalogs を導入",
+      "summary": "アイコンライブラリ Lucide の 1.84.0 が公開され、football・ice-skate・shuttlecock の3アイコンが追加、elk が lab セクションに加わった。あわせて依存管理に PNPM catalogs を導入する内部変更が入っている。",
+      "url": "https://github.com/lucide-icons/lucide/releases/tag/1.84.0",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    }
+  ]
+}

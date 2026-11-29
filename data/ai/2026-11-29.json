@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、GPT-6がタンパク質設計を汎用能力でこなせると報告 実験で結合を確認",
+      "summary": "OpenAIは11月24日、GPT-6シリーズが生物学専用モデルに頼らず、推論と汎用のコーディングツールだけでタンパク質の立体構造とアミノ酸配列を設計できるとする研究（プレプリント「GPT-6 as a Universal Foundation Model for Protein Biology」）を公開した。14のタンパク質タスクの多くで専用モデルと同等以上だった一方、配列から完全な構造を予測する能力は明確な弱点として残る。Onavaとの実験では設計したミニバインダー322個のうち35個（10.9%）が標的に結合し、再設計した抗体ループ182個では128個（70%）が結合したという。",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "OpenAI、CodexとAstraでアマチュア天文家が系外惑星候補を発見した事例を公開",
+      "summary": "OpenAIは11月24日、2人のアマチュア天文家がAIツールで公開望遠鏡データを解析し、系外惑星の候補を見つけた事例を紹介した。Codexを使った解析ではケプラーの約10万個の恒星から200超のシグナルを検出し、13.8日周期のKIC 5689121など新たな候補2つを特定。Astraを使った解析ではTESSの約1900万個の恒星から49件の候補を絞り込み、有力な1件はNASAのTESSチームに提出された。いずれも確認には追加観測と査読が必要で、数か月から数年かかる見込み。",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "Claude、月次リキャップがベータを終了 Claude Codeやクラウドのタスクも対象に",
+      "summary": "Anthropicは11月24日のリリースノートで、Claudeの「月次リキャップ」機能がベータを終了し、Free/Pro/Max/Ultraの各プランでWeb・デスクトップ・モバイルから使えるようになったと発表した。リキャップにはClaude Codeのセッションやクラウドで実行したClaude Cowork のタスクも含められる。保存済みのリキャップを削除することも可能になった。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    },
+    {
+      "title": "OpenAI、Responses API にヘルスケア向けモデル設定を追加 医療情報に特化した検索インデックスを利用",
+      "summary": "OpenAIは11月24日のAPIチェンジログで、Responses API 向けのヘルスケア用モデル設定を公開した。この設定でWeb検索を使うと、汎用のWebではなく医療情報に特化した専用インデックスを検索する。同日には chat-latest スナップショットがChatGPT搭載の最新モデルに更新され、本番用途にはGPT-6.2系の利用が推奨されると案内された。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-11-29T23:30:00Z"
+    }
+  ]
+}
