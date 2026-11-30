@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、「人間が未来を制御し続けなければならない」と題した方針文書を公開",
+      "summary": "OpenAIは30日、サム・アルトマンCEOらの連名で、AI開発の目的は人間のエンパワーメントであり、人間が未来の制御を保つべきだと論じる文書を公開した。超知能の能力は人間との相対で制限し、安全性・セキュリティ・アラインメントへの確信が高まるにつれて引き上げるべきだという原則と、各能力のしきい値を越える前に十分な安全策を示すことを求める原則の2点を提示。しきい値の共通指標として自社の「perplexity」指標の活用を提案し、9月に最上位モデルの訓練と評価を安全対策のため一時停止したことも明らかにした上で、全フロンティア研究機関に同様の約束を呼びかけている。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "Anthropic、フロンティアモデルの一般公開を一時停止 次モデルの事前学習も6週間延期",
+      "summary": "AnthropicのDario Amodei CEOは30日、論考「We Must Pace the Frontier, Part 2」を公開し、安全性とセキュリティの対策が開発速度に追いつくまで先進モデルの一般公開を止める方針を示した。次期モデルの事前学習は11月から2027年1月以降へ少なくとも6週間延期し、1月時点で進捗に満足できなければさらに延ばすとしている。論考ではAI法制の5原則として、リスク評価の義務化、第三者や政府機関による強制的なテスト・監査、評価者の組み込み、再帰的自己改善への速度制限などを挙げた。",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "Claude、TeamとEnterpriseプラン向けに新しいProjects（ベータ）を提供開始",
+      "summary": "Anthropicは11月30日のリリースノートで、TeamおよびEnterpriseプラン向けに新バージョンのProjects（ベータ）を公開した。組織のオーナーが組織設定から有効化できる。対象のTeam組織では12月9日に既定で有効化される予定で、オーナーが「Keep disabled」を選べば無効のまま維持できる。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "OpenAI API、chat-latestスナップショットを最新ChatGPTモデルに更新 本番はGPT-6.2系を推奨",
+      "summary": "OpenAIのAPIチェンジログによると、`chat-latest`スナップショットが最新のChatGPTモデルに更新され、本番利用にはGPT-6.2ファミリーが推奨されるようになった。同じ更新でResponses API向けのヘルスケア用モデル設定も公開され、Web検索が医療専用のソースインデックスを参照するようになっている。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    }
+  ]
+}

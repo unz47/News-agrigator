@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js 16.5.0-rc.1 公開、next/imageのキャッシュ寿命を2^31秒で上限設定しアダプター併用時の静的アセット欠落を修正",
+      "summary": "Next.jsの16.5.0-rc.1が11月30日に公開された。next/imageで上流の画像キャッシュ寿命が長すぎる値になるのを防ぐため2^31秒で上限を設ける修正（#102588）が入った。また`output: standalone`とアダプターを併用した場合に不変の静的アセットが出力に含まれなくなる問題（#102585）も修正されており、大きな新機能や破壊的変更は含まれていない。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.1",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "CSS-Tricks、`timeline-scope`で1つのスクロールから複数カルーセルを動かす手法を解説",
+      "summary": "CSS-Tricksは11月30日、CSSの`timeline-scope`プロパティを使い、名前付きスクロールタイムラインを定義元以外の要素にも適用する手法を公開した。横スクロールするカルーセルにスクロールタイムラインを定義し、共通の親にスコープを広げることで、スクロールできない2つ目のカルーセルのスライドまで連動させるデモを示している。記事は同機能がまだBaselineではない点に触れ、装飾的な用途に向くと注意している。",
+      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "Nuxt 4.7.1 公開、Nitro v2ミドルウェアのマウントやapp.baseURL基準の配信を修正しパフォーマンスも改善",
+      "summary": "Nuxt 4.7.1が11月30日にリリースされ、Nitro v2のミドルウェアのマウント、公開アセットのコピー、SPAインデックスのプリレンダリング、開発ワーカーのリロードなどが修正された。島（island）URLのドットセグメントを拒否し、エラーページへ信頼できないエラーデータを渡さないようにするセキュリティ寄りの修正も入っている。性能面ではクライアント側のislandテレポート処理の高速化、静的なapp headデータのリクエスト間での再利用、Vite環境の並行ビルドが行われた。",
+      "url": "https://github.com/nuxt/nuxt/releases/tag/v4.7.1",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "oxlint 1.96.0 公開、Jest/Vitest向けpadding系ルールとJSDocルールを追加、設定探索も高速化",
+      "summary": "oxlint 1.96.0が11月30日に公開され、Jest/Vitest向けに`padding-around-all`や`padding-around-describe-blocks`などのpadding系ルールと、JSDocの`require-template-description`が追加された。設定ファイル探索はディレクトリ一覧を取る前にファイル名を判定するようになり高速化している。`no-empty`や`no-plusplus`など多数のルールで、挙動を変えたりコメントを落としたりする危険な自動修正を避ける修正も入った。",
+      "url": "https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.96.0",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    },
+    {
+      "title": "tRPC 11.35.0 公開、ルーター型をジェネリクスで渡す`createTRPCClient`を非推奨化し`routerType<AppRouter>()`を追加",
+      "summary": "tRPCは11月30日に11.33.0から11.35.1までを立て続けに公開した。11.35.0では`createTRPCClient<AppRouter>()`のようにルーター型をジェネリクスで渡す書き方が非推奨となり、@trpc/tanstack-react-queryに`routerType<AppRouter>()`でコンテキストを作る方法が追加された。あわせて`trpc.context`の型がクライアントのリンク構成から決まるようになっている。",
+      "url": "https://github.com/trpc/trpc/releases/tag/v11.35.0",
+      "collectedAt": "2026-11-30T23:16:08Z"
+    }
+  ]
+}
