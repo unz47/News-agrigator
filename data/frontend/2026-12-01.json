@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js、12月15日の定例セキュリティリリースを予告 high 8件を含む計10件を修正へ",
+      "summary": "Next.jsチームは12月15日に予定する定例セキュリティリリースを事前告知した。Next.js本体の深刻度 high 8件、medium 1件、low 1件に加え、VercelのNext.js統合におけるmedium 1件を修正する。12月2日に Next.js 16.5.0 を公開予定のため、パッチは16.5.x系に入る見込みで、マイナー更新の検証時間を考慮して通常1週間の予告を2週間に延ばしたとしている。",
+      "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Storybook 11.0.0 が正式リリース 「人間とエージェントのためのUI開発」を掲げ型安全なストーリーを導入",
+      "summary": "Storybook 11.0.0 が12月1日に正式公開された。セットアップとアップグレードの自動化、docgenとコード例の最適化、型安全なストーリー、高速なコンポーネントテスト、エージェントによるUIレビューを目玉に据える。CLIやVitest/Docsアドオン、Angularなどのフレームワーク連携まで広く変更が入り、約90人のコントリビューターが関わった。",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Angular 22.3.2 公開 ハイドレーションや@defer、フォームまわりを中心に37件を修正",
+      "summary": "Angular 22.3.2 が12月1日にリリースされ、12パッケージにまたがる37件の修正が入った。coreでは ng-content や @let を含むハイドレーションのアンカリングとNG0502の扱い、@defer の子ブロックのハイドレーション、animate.enter / animate.leave のエッジケースを修正。formsでは signal が無限値のときの number 入力や required バリデーション、httpではインジェクタ破棄時に FetchBackend の実行中リクエストを中断するよう改められた。",
+      "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Astro 7.4.14 公開 image.domains / remotePatterns がプロトコル未指定時に data URI を許可しない仕様に",
+      "summary": "Astro 7.4.14 が12月1日に公開された。image.domains と image.remotePatterns でプロトコルを指定しないエントリは http と https のみを許可するようになり、data URI を使うには protocol: 'data' のパターンを明示する必要がある。あわせてコンテンツコレクションのスキーマ変更時に旧スキーマで解釈されたエントリが残る不具合、fontProviders.npm({ remote: false }) のフォント読み込み、Cloudflare Workers でミドルウェア中にリクエストが中断された後の失敗なども修正された。",
+      "url": "https://github.com/withastro/astro/releases/tag/astro%407.4.14",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Next.js v16.5.0-rc.4 公開 safe-image-optimization と sharp を更新し Switchyard 直接ルーティングをバックポート",
+      "summary": "Next.js の v16.5.0-rc.4 が12月1日に公開された。@next/safe-image-optimization を 0.0.5 に、sharp を 0.35.6 に更新し、route.go と Switchyard の直接ルーティングをバックポートしている。Turbopackのチャンク分割の既定値はminify後のサイズとしてドキュメント化された。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.4",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    }
+  ]
+}

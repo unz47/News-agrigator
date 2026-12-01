@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、AWS re:Invent で提携拡大を発表 サイバーセキュリティ向けモデルをBedrockに",
+      "summary": "OpenAIはAWS re:Invent に合わせて提携拡大を発表し、Daybreak Red 経由の GPT-6 Cyber、Daybreak Blue 経由の GPT-6 Sol / GPT-6 Luna を対象のAWS顧客が利用できるようにした。GPT-6.2 Cyber も近日Bedrockに追加予定で、Codex やフロンティアモデルのBedrock提供、Amazon Bedrock Managed Agents for OpenAI のパブリックプレビューも始まる。OpenAI負担のAWSクレジットを最大2500万ドル分用意し（1社あたり最大5万ドル、2027年3月31日まで）、JPMorgan Chase がレッドチーミングや侵入テストに活用しているという。",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Anthropic、次世代AIモデルの開発プロセスを2027年1月まで遅らせると発表",
+      "summary": "AI企業のAnthropicは、安全対策を優先させる必要があるとして、次世代のAIモデルの開発プロセスを2027年1月まで遅らせると発表した。同社CEOは次世代AIの開発ペースをあえて落とす考えを示している。フロンティアモデルの一般公開の一時停止に続く措置で、開発競争のただ中で安全性評価に時間を充てる判断となる。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84117",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Anthropic、次世代暗号技術の脆弱性につながりうる研究成果を公表 「現実的な脅威はない」",
+      "summary": "Anthropicは11月30日、次世代の暗号技術について新たな脆弱性につながる可能性があるとする研究成果を発表した。同社は現時点では現実的な脅威はないとしている。量子計算機時代を見据えた暗号方式の安全性評価に、AIを使った研究が影響を与えうる事例となる。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84366",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Claude、Apple Watch での音声会話に対応 月次リキャップに利用時間の推定も追加",
+      "summary": "Claudeの12月1日付リリースノートで、Apple Watch から音声でClaudeと会話できる機能が全プランに提供開始された。Enterpriseプランでは既定で無効で、Claude for Intune や一部の組織では利用できない。あわせて設定内のReflectページで、2026年11月22日以降の日について Claude を使った時間の推定が表示されるようになった。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "経済産業省、データセンターの建設適地を事業者に紹介する方針 整備を加速",
+      "summary": "経済産業省は、AI需要の拡大に伴うデータセンターの整備を加速させるため、建設の適地を事業者に紹介する方針を固めた。電力確保や用地選定が事業者側のボトルネックになっている状況を踏まえた支援策となる。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84722",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    }
+  ]
+}

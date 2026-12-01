@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.334 公開 /model の検索ボックスとWindows Armの/desktop対応、自動コンパクト窓の設定を追加",
+      "summary": "Claude Code 2.1.334 がリリースされた。/model が25件を超えるモデルを並べるときに検索ボックスが出るようになり、/desktop と claude --desktop が Windows Arm マシンでも動作する。/config に自動コンパクト窓の行が加わり、キャッシュ書き込みと長いプロンプトの料金フィールドが新設された。mod は端末全体へのペイン配置とフォルダ単位の REVIEW.md に対応し、ワークツリーのブランチ処理やmTLS証明書エラー、自動コンパクトの境界条件なども修正されている。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Kiro、ソフトウェアエンジニアリング向けオープンウェイトモデル「Amazon Ergo」をプレビュー提供開始",
+      "summary": "Kiro は12月1日、ソフトウェアエンジニアリングとエージェント型ワークフロー向けのオープンウェイトモデル Amazon Ergo のプレビュー提供を Pro / Pro+ / Pro Max / Power / Enterprise ユーザーに順次開始した。コンテキストウィンドウは100万トークンで、クレジット倍率は1.2倍、推論は米国内のみ。プレビュー期間中はアクセスが制限される。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Kiro、プルリク前に差分をレビューする「Kiro reviewer」をIDE 1.6.8とCLIでプレビュー公開",
+      "summary": "Kiro は12月1日、プルリクエストを開く前に変更をレビューする Kiro reviewer のプレビューを公開した。IDE 1.6.8 ではレビューの実行タイミングを選び、チャットで指摘を処理しながら REVIEW.md と REVIEW_RULES.yaml でレビュー内容をカスタマイズできる。Kiro CLI では git リポジトリ内で /review を実行してブランチをレビューし、修正させる指摘を選択する方式で、いずれも1レビュー50ファイル・1日10レビューまでの上限がある。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.119-0 公開 OSC 7577対応端末の再起動後にセッションを自動再開",
+      "summary": "GitHub Copilot CLI の 1.0.119-0 プレリリースが12月1日に公開された。Program Resume Protocol（OSC 7577）に対応した端末を再起動すると、保存済みのローカルセッションが自動的に再開する。Assisted Permissions は、そのセッション中にCopilotのファイルツールが加えた変更だけを含むローカルGitコミットなら確認を省略できるようになった一方、enterprise の permissions.ask ルールに合致する操作は自動承認しないよう修正された。",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-0",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    },
+    {
+      "title": "Kiro、メモリのデバイス間同期を提供開始 Enterprise Management も一般提供へ",
+      "summary": "Kiro は11月30日、IDE 1.6.2 と CLI 3.8.0 でメモリをアカウント経由でデバイス間同期できるようにし、インポート/エクスポートや各メモリの使用頻度の表示にも対応した。Kiro Web の Agent Config > Memory から同期済みメモリの検索・絞り込み・削除ができる。あわせて Enterprise Management が一般提供となり、管理者はAWSコンソールの単一ポリシーでルール・設定・コスト管理・配布ファイルを全クライアントに適用できる（us-east-1 と eu-central-1 で利用可能）。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-01T23:17:46Z"
+    }
+  ]
+}
