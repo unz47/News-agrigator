@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "VS Code 1.149 リリース シンタックスハイライトのWASM版やGPUレンダラー、PDFプレビューを追加",
+      "summary": "Visual Studio Code 1.149が12月2日に公開された。Rust移植版をWebAssemblyでビルドしたシンタックスハイライトがオプトインで試せるようになり、多くの言語で2〜3倍高速・行あたりメモリは約半分になるという。大きなファイルのスクロール時のCPU負荷を下げるGPUレンダラーも実験的に利用でき、PDFファイルは検索・アウトライン・ズームに対応した読み取り専用ビューアで開けるようになった。モデルルーターをYAMLを書かずにフォームで管理できるようになり、Dev Containerのセッションへのgit資格情報の引き継ぎや、`/security-review`でのパスワード類の検出（プレビュー）も追加されている。",
+      "url": "https://code.visualstudio.com/updates/v1_149",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "Kiro IDE 1.6.32 公開 Workspace Trustの保護強化とMCPインストールリンクの堅牢化",
+      "summary": "Kiroは12月2日にIDE 1.6.32をリリースし、Workspace Trustによる保護を強化した。MCPのインストールリンクや不正なMCPサーバーURLの扱いが改善され、インストールやビルドによって生成されたファイルが`#File`／`#Folder`の候補一覧に混入しないようになっている。前日にはプルリク前に差分をレビューする「Kiro Reviewer」のプレビュー公開やオープンウェイトモデル「Amazon Ergo」のプレビュー提供が始まったばかりで、セキュリティ面の追い込みが続いている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.119 公開 セッションの作業ディレクトリを途中で変更できるツールを追加",
+      "summary": "GitHub Copilot CLIの1.0.119が12月2日に正式リリースされた。設定で有効化すると、セッション中にツールの作業先を既存の別ディレクトリへ移せる「Change session directory」ツールが使えるようになる。OSC 7577対応端末を再起動した場合にローカル保存済みセッションが自動復帰し、プラグイン更新時には変更されたものと最新のものが区別して報告される。↑キーで送信しなかったプロンプト（Ctrl+Cで中断したものも含む）を呼び出せるようになり、フォルダ信頼プロンプト後のMCPサーバー読み込みやWindowsサンドボックスでのpnpm／uvの挙動も修正された。",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.120-0（プレリリース） ユーザー導入拡張機能の承認範囲を選べるように",
+      "summary": "同日公開されたプレリリース版1.0.120-0では、ユーザーが自分でインストールした拡張機能を全リポジトリ・全フォルダに対して一度だけ承認するか、現在の場所の親フォルダ配下に限って承認するかを選べるようになった。起動フラグ`--remote`／`--no-remote`が復活し、Discoverショートカット表示中はCtrl+XからMでモデルを切り替えられる。セッションを切り替えても古いトランスクリプトのコピーがメモリに残らなくなり、長時間の利用でのメモリ消費が改善されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    }
+  ]
+}

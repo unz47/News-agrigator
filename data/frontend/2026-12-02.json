@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js 16.5 正式リリース Turbopackのコールドビルドが約4.2倍高速化、デプロイをまたぐキャッシュ再利用も",
+      "summary": "Next.js 16.5が公開され、Turbopackのコールドコンパイルがベンチマークで約4.2倍高速化し、ピークメモリは38%削減、ディスクキャッシュも14%小さくなった。`'use cache: remote'`を付けた関数はコードと依存・参照する環境変数が変わらなければ前のデプロイのキャッシュを再利用できるようになり、`next build --analyze`で本番ビルドからそのままバンドルレポートを生成できる。Turbopackのガベージコレクションがデフォルト有効化され、`<Link prefetch=\"navigation\">`による個別リンクのプリフェッチ、`next upgrade --ci`によるGitHub Actions経由の自動アップグレードも追加された。",
+      "url": "https://nextjs.org/blog/next-16-5",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "Next.js、App Routerでのネイティブ言語対応を開始 `route.go`でGoのRoute Handlerを書けるように",
+      "summary": "Vercelは「一つの言語・一つのランタイム」という方針を転換し、Next.js 16.5でApp Routerのネイティブ言語サポート（実験的）を始めた。`experimental.goRoutes`を有効にしてGo 1.24以降を入れると、`app/`配下に`route.go`を置いてGo標準の`net/http`でハンドラーを書け、Turbopackが変更されたルートだけを再コンパイルする。本番ワークロードの200リクエストのベンチマークでは累積CPU時間が23.412秒（route.ts）から4.546秒（route.go）へと81%削減され、あわせて`next start`サーバーのGoによる書き換えも第1段階として始まり、`--experimental-new-server`でスループットが5,956→25,818 req/sへ向上したと報告されている。",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "Angular 21.2.27 / 20.3.36 公開 ダウングレードしたコンポーネントのテンプレート取り込み不具合を修正",
+      "summary": "Angularは12月2日に21.2.27と20.3.36のパッチリリースを公開した。いずれも`@angular/upgrade`パッケージ向けの修正で、コンパイル時にダウングレードしたコンポーネントのテンプレート内容を正しく取り込めるようになっている。前日の22.3.2ではハイドレーションや`@defer`、フォーム周りを含む多数の修正が入っており、LTSラインにも同等の対応が広がった形だ。",
+      "url": "https://github.com/angular/angular/releases",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "Vite 8.4.1 公開 Rolldownへのスタイルモジュールサイズ通知とWASM SIMD非対応環境へのフォールバックを追加",
+      "summary": "Viteは12月2日にv8.4.1をリリースし、Rolldownにスタイルモジュールのサイズを伝えるようにしたほか、`ResolvedEnvironmentOptions`の型をエクスポートした。WASM SIMDが使えない環境では非WASM版の`es-module-lexer`にフォールバックするようになり、環境単位の設定に対する`mergeConfig`の不具合も修正された。11月26日の8.4.0では`environment.addSafeModule`や`server.fs.strict: 'extended'`、SSRでのバンドル済みdevモードなどが追加されている。",
+      "url": "https://github.com/vitejs/vite/releases",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    }
+  ]
+}

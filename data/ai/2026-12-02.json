@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、能動エージェント「dots」をChatGPT Plusに全世界展開 EEA・英国・スイスにも拡大",
+      "summary": "OpenAIは、会話の合間にも継続的な仕事を引き受ける能動的なエージェント「dots」をChatGPT Plusユーザーへ全世界で展開し、EEA・イギリス・スイスにも提供を広げた。指示の理解やユーザーに確認を入れるタイミングの判断が改善され、1PasswordやChatGPT Walletと連携してサイトへのログインや承認付きの購入手続きまでこなせるようになった。Slackや電話、Apple CarPlayからも呼び出せるようになり、新たにdots専用のプライバシーセンターも用意された。",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "OpenAIとSalesforceが提携拡大 ChatGPTからMarketing Cloud・Revenue Cloudの業務を操作可能に",
+      "summary": "OpenAIとSalesforceは提携を拡大し、ChatGPTのSalesforceプラグイン（ベータ）にMarketing CloudとRevenue Cloudのワークフロー、Sales Cloudの新スキルを追加した。dotsが顧客ブリーフィングの更新や変更のSlack通知といった継続的な業務を担い、Slack VoiceはOpenAIのGPT-Liveモデルを採用する。SalesforceはChatGPT EnterpriseとCodexを自社の開発者・ナレッジワーカーに配布し、セキュリティプログラム「Daybreak」にもパートナーとして参加する。",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "OpenAIの経済リサーチ、法人利用でフロンティアモデルへのリクエストが約3.5倍に増加と報告",
+      "summary": "OpenAIのEconomic Researchチームは、ChatGPT BusinessとEnterpriseの利用動向を分析した「The demand for frontier intelligence」を公開した。4月20日から11月22日までの間に、アクティブユーザー1人あたりの週次フロンティア推論モデルへのリクエストは約3.5倍に増え、全体のリクエスト増（約1.4倍）を大きく上回った。エンジニアリングやIT、リサーチといった技術職の利用比率が高く、GDPvalベンチマークでの能力向上が大きかった部門ほど利用の伸びも大きい（19部門で相関0.34）という傾向も示された。",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    },
+    {
+      "title": "Google、音声対話モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+      "summary": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と同時通訳向けの「Gemini 4 Live Translate」を発表した。従来のGemini 3.8 Live／3.5 Live Translateを置き換えるもので、応答がより速く自然になり、Translateは70以上の言語に対応する。Gemini 4 LiveはAntigravityとGeminiアプリで提供が始まり検索にも展開中、TranslateはGoogle翻訳とGoogle Meetで順次提供される。開発者向けにはGoogle AI StudioとGemini Live APIでプレビュー提供され、12月10日発売のGemini搭載スマートグラスにも載る予定。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "collectedAt": "2026-12-02T23:20:00Z"
+    }
+  ]
+}
