@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.336 公開 Enterprise Admin Console管理組織のフック／ステータスラインに対応",
+      "summary": "Claude Code 2.1.336では、AnthropicのEnterprise Admin Consoleで管理される組織の設定からフックとステータスラインを適用できるようになり、Bedrock・Mantle・Google Cloud Agent Platform・Microsoft Foundry接続のベースURL指定にも対応した。`/help`のコマンド一覧に検索が付き、mods向けに長命な子プロセスを保持する`$.process.open`も追加。数千行の編集でフリーズする不具合や、git が遅いディレクトリでサブエージェントと`/clear`が30秒待つ問題も修正された。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.120 が正式公開 拡張機能の承認範囲指定と`--extension-preload`を追加",
+      "summary": "GitHub Copilot CLI 1.0.120が正式リリースされ、ユーザーが入れた拡張機能を「全リポジトリ・全フォルダ」または「現在位置の親配下のフォルダのみ」で一括承認できるようになった。信頼するNode.jsモジュールを拡張機能の起動前に読み込む`--extension-preload`フラグ（繰り返し指定可）や、ブラインド評価用に選択モデルを隠す`--blind`も追加。プラン変更に伴う認可エラーから自動回復する改善や、`/move`が失敗時に非公開ファイルを他ユーザーから読める状態にしてしまう不具合の修正も入っている。",
+      "url": "https://github.com/github/copilot-cli/blob/main/changelog.md",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "Qwen Code 0.29.3 公開 Web Shellのストリーミング表示とHost agent連携を強化",
+      "summary": "Qwen Code 0.29.3がリリースされ、Web Shellのストリーミング状況表示に推定時間のツールチップ、クリック可能な停止ボタン、Escキャンセルの明示、4言語での経過時間表示が加わった。コンポーザーのチップから管理Host agentの実行一覧を確認し、承認待ちの実行へジャンプして判断を返せるようになった。Apple SiliconでRosetta 2経由のIntelビルドを検出して案内する機能や、pull-only Harnessプールでの管理拡張パッケージ操作も追加されている。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "GitHub、Copilotに17サービスのコネクタを追加 Azure DevOps・Trello・Cypressなど",
+      "summary": "GitHubが12月3日、Copilotに接続できるGitHub検証済みMCPサーバー（コネクタ）を17サービス追加した。Azure DevOps、Trello、Cypressに加え、Algolia、BrowserStack、ClickHouse、PlanetScale、Semgrep、Todoistなどが対象。Azure DevOps利用にはMicrosoft Entra IDの設定が、Cypress CloudはMCP連携の有効化が必要で、Azure DevOpsの作業項目の対応やCypressの失敗テスト調査を同一セッション内で進められるとしている。",
+      "url": "https://blog.github.com/changelog/",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    }
+  ]
+}

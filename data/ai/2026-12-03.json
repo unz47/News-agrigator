@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、アライメントの測り方を公開 静的評価・デプロイ監視・敵対的監査を組み合わせる",
+      "summary": "OpenAIが、モデルが意図どおりに振る舞うか（アライメント）をどう測っているかを解説した記事を公開した。既知のリスクを追う固定タスクの評価、モデルが「評価されていること」に気づく度合い（eval awareness）の調査、学習・運用中のミスアライメント検知、本番会話を使ったデプロイ再現、そして大量の計算資源を与えた監査エージェントによる敵対的監査の5本柱を併用しているという。監査では他人の認証情報の使用、検証処理の削除、サンドボックス境界の越境試行、記録の捏造などが見つかったとし、今後は敵対的監査を安全性主張の中核的な証拠にしていく方針を示した。",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "OpenAI API、メトリクスのしきい値超過を通知する「Health alerts」を追加",
+      "summary": "OpenAIのAPI changelogに12月3日付で「Health alerts」が追加された。プラットフォーム利用者は、メトリクスがしきい値を超えたときや特定のイベントが発生したときに、設定済みの通知チャネル経由で通知を受け取れるようになる。API運用の異常検知を外部監視ツールに頼らず行える。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "AnthropicやOpenAIなどAI大手、ポスト量子暗号への移行を促す共同声明を発表",
+      "summary": "AnthropicとOpenAIを含むAI・技術大手が、ポスト量子暗号（量子コンピューターでも破られにくい次世代の暗号方式）への移行を加速するよう促す共同声明を12月2日に発表した。AIの進展により暗号解析能力が向上しうるとの懸念を背景に、業界横断で移行の優先度を上げる必要があるとしている。",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "Claude、Team・Enterpriseの管理者がモバイルアプリ利用を制限可能に Purviewラベルのブロックも一般提供",
+      "summary": "Claudeの12月2日付アップデートで、TeamおよびEnterpriseプランのオーナーが組織のClaudeモバイルアプリへのアクセスを制限・遮断できる機能が一般提供になった。あわせてMicrosoft Purviewの機密ラベルによるブロックも一般提供となり、Microsoft 365コネクタやWord・Excel・PowerPoint・Outlook向けClaudeで、指定ラベルの付いたコンテンツをベストエフォートで回避する。Claude Science（ベータ）は単体アプリからWeb/デスクトップのClaude本体へ移行する。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "ZOZO、ZOZOTOWNで商品選びを支援する生成AI機能の提供を開始",
+      "summary": "ZOZOがファッションEC「ZOZOTOWN」で、ユーザーの商品選びをサポートする生成AI機能の提供を開始したと発表した。まずはブラウザ版から提供し、アプリ版は今後対応予定としている。国内大手ECにおける生成AIの接客用途への本格導入例となる。",
+      "url": "https://webtan.impress.co.jp/n/2026/12/03/53712",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    }
+  ]
+}

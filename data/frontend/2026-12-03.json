@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Svelte 5.60.1 公開 Chromiumでのレスポンシブ画像の保持やMathML名前空間の誤りを修正",
+      "summary": "Svelte 5.60.1がリリースされ、Chromiumでレスポンシブ画像が解放されない問題、`<math>`内の`<svelte:element>`がSVG名前空間で生成される不具合、大文字小文字を区別しないCSSのurl()認識など12件以上の修正が入った。前日の5.60.0ではカスタムレンダラーでの`bind:this`対応が追加され、derivedのダーティ判定でダイヤモンド型の依存グラフを扱う性能改善も含まれている。",
+      "url": "https://github.com/sveltejs/svelte/blob/main/packages/svelte/CHANGELOG.md",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "Storybook 11.0.2 公開 ビルドとCLIの高速化を中心にした性能改善リリース",
+      "summary": "正式リリース直後のStorybook 11系に11.0.2が到着し、性能改善が多数入った。ストーリーインデックスを1回だけ読むことで`storybook build`が約1.5秒（9%）短縮、`tools docs list --withStoryIds`は大規模プロジェクトで6.4秒（73%）高速化、Next.js-ViteではSWCのソースマップ生成を省いて`--test`ビルドが6〜11%速くなった。開発サーバーが編集ごとに最大900KB肥大化する問題も修正されている。",
+      "url": "https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "Vue 3.5.47 公開 コンパイラ・ハイドレーション・リアクティビティを広くまとめて修正",
+      "summary": "Vue 3.5.47がリリースされ、安定v-for内でsvg/math/foreignObjectをブロックとして保持する修正、SSRでのカスタム要素へのv-model対応、静的vnodeの不一致後にハイドレーションを継続する修正など30件近いバグ修正が入った。リアクティビティでは配列フラグの読み取りをメソッド呼び出しごとに1回へまとめる性能改善も含まれる。",
+      "url": "https://github.com/vuejs/core/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "Wrangler 4.171.0 公開 ソースマップのアップロードをobservability有効時のみに変更",
+      "summary": "Cloudflare Wrangler 4.171.0では、Workerのソースマップを既定でアップロードする条件が「observability（ログ・トレース・Issues）が有効な場合のみ」に変更された。`wrangler deploy`やVite プラグインにも適用され、常に含めたい場合は`upload_source_maps = true`を指定する。あわせて高深刻度のDoS脆弱性GHSA-37g9-w4hg-h9qrに対応するため`ws`を8.23.1へ更新し、コンテナのdefaultスケジューリングポリシーに非推奨警告を追加した。",
+      "url": "https://github.com/cloudflare/workers-sdk/blob/main/packages/wrangler/CHANGELOG.md",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    },
+    {
+      "title": "CSS-Tricks、フォントフォールバックを拡張する手法を解説した記事を公開",
+      "summary": "CSS-TricksがGeoff Grahamによる「Expanded Font Fallbacks」を公開した。Webフォントが読み込まれない・遅延する状況を前提に、フォールバックのスタックをどう設計すれば表示崩れやレイアウトシフトを抑えられるかを扱う。同日にはスクロール駆動アニメーションを`animation-range-start`でずらす記事や、Andy Clarkeによる12カラムを超えるレイアウト設計の記事も公開されている。",
+      "url": "https://css-tricks.com/expanded-font-fallbacks/",
+      "collectedAt": "2026-12-03T23:15:42Z"
+    }
+  ]
+}
