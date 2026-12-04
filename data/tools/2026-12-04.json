@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.337 公開 `/plugin install <git address>` とモッドのピクチャーカードを追加",
+      "summary": "ターミナルで `git@` / `https://` / `owner/repo` のアドレスを貼るだけでプラグインを導入できる `/plugin install <git address>` が追加されました。モッド向けにはペインの `overflowY=\"scroll\"`、実行中 `Progress` のスピナー、`Button` に `Box` と `Image` を入れられるピクチャーカードが入り、Desktop・クラウド・Remote Controlのセッションでは実行中スキルを「Run in background」に移せるようになりました。コンパクション後にgitブランチを見失う問題や `/diff` が差分を表示しない問題など、修正は50件以上に及びます。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "Kiro IDE / Extensions 1.6.42 公開 クラウドセッション接続とMCPインストールリンクを厳格化",
+      "summary": "12月4日公開の1.6.42は修正のみのリリースで、クラウドセッションとクラウド設定の接続先をHTTPSのKiroアドレスに限定しました。あわせて、レビューできないほど大きいMCPインストールリンクを拒否するようになっています。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.121 公開 HTTPS ZIPからのマーケットプレイスプラグイン導入に対応",
+      "summary": "12月4日に正式公開された1.0.121では、HTTPSのZIPアーカイブからマーケットプレイスのプラグインをインストールできるようになり、`transparentBackground` 設定も追加されました。レート制限のリセット時刻表示、`/restart` 後のサブエージェント維持、Assisted PermissionsでのAutopilot動作が改善され、gitブランチ操作の承認やサンドボックス・MCP周りの不具合も多数修正されています。同日のプレリリース1.0.122-1では、組織がサンドボックス必須を条件にallow-allモードを許可できる設定も入りました。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "Qwen Code v0.29.4 公開 Managed Agentリスナーがネイティブ/相互TLSに対応",
+      "summary": "12月4日公開のv0.29.4では、Managed AgentのリスナーがネイティブTLSと任意の相互TLSに対応しました。Web Shellのウェルカムコンポーザー上にタスク候補が表示され、スケジュール実行したタスクの結果を最大16のチャンネル宛先に配信できるようになっています。コマンド／HTTPフックを失敗時にブロックする設定や、ACPセッションのイベントバスカーネル既定化、デーモンによるリンク許可の発行・一覧・取り消しも追加されました。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "OpenAI Codex CLI 0.174.0 公開 `codex --cloud` とローカル／クラウド統合のAgent Command Center",
+      "summary": "12月4日公開の0.174.0では、`codex --cloud` でクラウドチャットを開始し `codex resume --cloud` で再開できるようになり、`--env` で環境を選べます。ローカルとクラウドのタスクを一覧できるAgent Command Centerが入り、`features.tui_workspace` を有効にすると広い端末で会話の横にタスク一覧をドッキングできます。推論サマリの詳細度を選ぶ設定、Vertex AIや独自ゲートウェイのサインイン支援、使用量とレート制限をタブ表示する `/status` も追加されました。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    }
+  ]
+}

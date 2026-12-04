@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "TypeScript 7.1 RC 公開 import attributes の型付けやES2026対応、--noEmitが最大2.2倍高速化",
+      "summary": "Microsoftは12月4日にTypeScript 7.1 RCを公開し、2週間後の安定版リリースを見込んでいます。`type: \"css\"` などのimport attributesをキーにしたアンビエントモジュール宣言、`import source` 構文によるsource phase imports、`--target es2026`/`--lib es2026` の安定化、Vue・Svelte・Astroなどが仮想TSビューを提供できる content mappers が入りました。性能面では7.0比で `--noEmit` が1.2〜2.2倍高速化し、メモリ使用量も27〜49%削減されています。",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "Svelte 5.60.2 公開 非同期コンポーネントのハイドレーション境界保持などを修正",
+      "summary": "12月4日公開のSvelte 5.60.2はパッチ修正のみのリリースです。非同期コンポーネントをハイドレーションする際にDOM境界を保持する修正、ブランチ破棄時に保留中の非同期初期化を解放する修正、開発時にスニペットを実行時検証する変更が含まれます。",
+      "url": "https://github.com/sveltejs/svelte/releases",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "Vue 3.6.0-rc.18 公開 Vapor Mode のハイドレーションとv-show周りを大量に修正",
+      "summary": "12月4日公開の3.6.0-rc.18は、Vapor Mode（compiler-vapor / runtime-vapor）のバグ修正が中心で、v-showを含むTransitionやTeleportのハイドレーション、TransitionGroup、useIdの境界判定など40件以上を直しています。リアクティビティではeffect scopeをreactiveプロキシの外に保つ修正や、computed読み取りのリンクを1回だけにする修正が入りました。静的スロットをowner用ラッパーなしで描画する最適化などの性能改善も含まれます。",
+      "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.3 公開 Turbopackが再エクスポート経由の未使用exportもツリーシェイク",
+      "summary": "12月4日のcanary.3では、ローカルのexportリスト経由で再エクスポートされた未使用のexport/importもTurbopackがツリーシェイクするようになりました。同梱のNext.js SDKに対するGoモジュール検証の不具合修正や、ハイドレーションエラーページのリンクなどドキュメント修正も含まれます。前日のcanary.1ではRoute HandlerがFetch仕様で禁止されたHTTPメソッドに405を返すよう変更されています。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    },
+    {
+      "title": "CSS-Tricks、text-overflow に任意の文字列を指定する手法を解説 Baseline入りも間近",
+      "summary": "12月4日公開の記事は、`text-overflow` が `ellipsis`/`clip` だけでなく任意の文字列を取れる点を解説しています。`text-overflow: \"—\"` のように省略記号を自由に選べ、空文字列を指定すれば文字の途中で切れない「きれいな切り落とし」ができます。Firefoxは9から対応済みでChrome 157とSafari 27.3 Betaが追従したため、著者は近いうちにBaselineに入ると見込んでいます（両端に文字列を置く2値構文は現状Firefoxのみ）。",
+      "url": "https://css-tricks.com/css-text-overflow-strings/",
+      "collectedAt": "2026-12-04T23:17:05Z"
+    }
+  ]
+}
