@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "AnthropicとOpenAIが暗号技術の脆弱性について共同声明 自社システムの移行を2027年前半に前倒し",
+      "summary": "両社は12月5日、未公開モデルのテスト中に研究者がそれぞれ独立してインターネット上で使われている一部の暗号技術の数学的な弱点を発見したと公表した。弱点はテスト以前から存在していたもので、NISTのポスト量子暗号標準には影響しないとしている。両社は自社システムの暗号移行を数年先から2027年前半へ前倒しし、重要システムはさらに早期に完了させるほか、モデルが新たな暗号攻撃の開発に使われないよう商用・内部モデルの安全対策を強化する。",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "ChatGPT、次の発言を提案する「Composer predictions」がProでベータ終了",
+      "summary": "OpenAIは12月4日、ChatGPT Proの「Composer predictions」をベータから正式提供に切り替えた。返信のあとにChatGPTが次に送るメッセージ案を提示し、デスクトップ・Webではtabキー、モバイルではスペースキーで入力欄に反映して編集できる。候補の生成自体はクレジットや利用上限を消費せず、Codexデスクトップアプリのローカル／SSHスレッドでも引き続き使える。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "Google、Gemini 4 Neon を検索のAI Modeで選択可能に AI Pro／Ultra向けに全世界展開",
+      "summary": "Googleは12月4日、Google検索のAI Modeでモデルとして「Gemini 4 Neon」を選べるようにしたことをSearch担当VPのRobby Stein氏らがXで告知した。デスクトップ・モバイルいずれも検索の「+」ボタンからモデルを選ぶとAI Modeに自動で切り替わり、複数ステップの難しい質問に使える。AI Modeの既定モデルは引き続きGemini 4 Hydrogenで、NeonとCarbonはAI ProとAI Ultraの加入者が選択できる。",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "Claude Platform の Terraform プロバイダがベータ提供開始 組織リソースをコードで管理",
+      "summary": "Anthropicは12月3日、Claude Platformのリソースをコードとして管理できるTerraformプロバイダをベータ公開した。ワークスペース、サービスアカウント、Workload Identity Federationのissuerとフェデレーションルールといった組織リソースに加え、Claude Managed Agentsのエージェント・環境・Vault・スキルにも対応する。Terraform Registryからソースアドレス `anthropics/anthropic` で導入できる。",
+      "url": "https://platform.claude.com/docs/en/release-notes/api",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "ChatGPT、確定申告の準備を支援する「Tax Checkup」とプラグインの直接編集を追加",
+      "summary": "OpenAIは12月3日、米国の対象ユーザー向けに税シーズンの準備を助ける「Tax Checkup」をChatGPTへ順次提供開始した。納付額や還付額の見込みを試算し、使えそうな控除を洗い出すもので、申告や納付そのものは行わない。同日、プラグインの編集権限を持つユーザーが会話を始めずに名称・説明の変更やスキルの追加／削除をビジュアルエディタで直接行える機能も追加された。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    }
+  ]
+}

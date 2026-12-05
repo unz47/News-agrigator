@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "GitHub Copilot CLI 1.0.122-1（プレリリース）公開 allow-all モードをサンドボックス必須時のみ許可可能に",
+      "summary": "12月4日に公開されたプレリリース 1.0.122-1 では、組織がサンドボックス強制を必須にしている場合にのみ allow-all モードを許可できるようになり、外部ツールの認可は別枠で管理される。Browser Use は 0.3.0 に更新されてiframeとスクリーンショットの扱いが改善し、戻る／進むのナビゲーション不具合も修正。Windowsでは Entra のサインイン画面にどのMCPサーバーが要求しているかが表示されるようになった。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "opencode v2.4.5 公開 MCPサーバー切断時もツール一覧を保持、デスクトップで質問をクリック回答",
+      "summary": "12月4日公開の v2.4.5 では、MCPサーバーが落ちてもツールが一覧から消えず、次の呼び出し時に再接続する耐障害性が入った。新規セッションは各サーバーの保存済みツール一覧で開始でき、消滅したサーバーは再試行せず除外する。エージェントからの質問にクリックや数字キーで答えられるUIがデスクトップで既定有効となり、既定モデル未設定時は直近セッションのモデルを使うフォールバックや、バンドルripgrepの16.0.0更新も含まれる。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "GitHub、Copilot利用状況メトリクスAPIにプルリクエスト活動を追加",
+      "summary": "GitHubは12月4日、Copilot usage metrics API のユーザー単位（1日／28日）レポートに、Enterprise・Organization向けのプルリクエスト活動を追加した。各ユーザーの行に `pull_requests` オブジェクトが入り、作成・レビュー・マージしたプルリクエストの件数が取得できる。そのうちCopilotのクラウドエージェントやCopilot code reviewが関わった割合も分かるため、導入効果の計測に使える。",
+      "url": "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "Gemini CLI v0.72.0 が安定版として公開 セッション再開とA2Aサーバーの認証を修正",
+      "summary": "Googleは12月2日、Gemini CLI の安定版 v0.72.0 をリリースした。`dir/**` パターン配下でのネストした .gitignore の否定指定を正しく扱うようになり、Windowsではチルダとバックスラッシュ両方のホーム相対パスを展開する。セッション再開は「最後に開始したもの」ではなく「最後にアクティブだったもの」を復元するよう変更され、A2Aサーバーではベアラートークン認証とリクエスト入力検証が強制されるようになった。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    }
+  ]
+}

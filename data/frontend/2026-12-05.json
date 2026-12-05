@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Preact 11.3.0 公開 preact/debug が不正なHTML入れ子を警告、Suspense と useId の不具合を修正",
+      "summary": "12月5日に公開されたPreact 11.3.0では、preact/debug がSVG・MathMLを含むHTMLパーサーの規則に沿って深くネストした不正な構造を警告するようになった。styleの値が `0` と空文字列の間で切り替わるケースの反映漏れ、useId と Suspense 周りの複数の不具合、アンマウント済みのサスペンド中コンポーネントの扱い、vnodeのリークやクリーンアップ順序なども修正された。core/hooks/compat でバンドルサイズと実行時処理の削減も行われている。",
+      "url": "https://github.com/preactjs/preact/releases",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "TanStack Query v5.108.5 公開 Devtools のキャッシュイベントをマイクロタスク単位でバッチ化",
+      "summary": "12月5日のリリースで、query-devtools がクエリ／ミューテーションのキャッシュイベントをマイクロタスクごとにまとめるようになり、clear や removeQueries の際に一覧が一度しか更新されなくなった。queriesObserver は `throwOnError` のクエリが失敗した場合、結合結果が変わらなくてもリスナーへ通知するよう修正。persist-client-core は notifyManager.schedule から setTimeout に切り替わり、キャッシュのスナップショット読み取りを束ねる性能改善も入った。Svelte版は v6.4.8、lit-query は v0.2.45 として同時公開されている。",
+      "url": "https://github.com/TanStack/query/releases",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "Firefox 163 の Nightly で CSS の ident() 関数が試験導入",
+      "summary": "CSS-Tricksは12月3日、Firefox 163のNightlyビルドでCSSの `ident()` 関数の試験実装が始まったと報じた。`ident()` は文字列や数値を組み合わせてカスタムプロパティ名などの識別子を動的に生成できる関数で、これまで実装が限られていた。Nightly限定の先行実装であり、安定版での提供時期は示されていない。",
+      "url": "https://css-tricks.com/byte-212/",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    },
+    {
+      "title": "Angular 22.4.0-next.0 公開 部分コンパイル関数の型シグネチャを修正",
+      "summary": "Angularチームは12月1日、次期マイナーバージョンに向けた最初のプレリリース 22.4.0-next.0 を公開した。含まれる変更はコンパイラの修正1件で、部分コンパイル（partial compilation）用関数の型シグネチャを更新するもの。リリース後もmainには多数のコミットが積まれており、22.4系の内容は今後のnextリリースで拡充される見込み。",
+      "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
+      "collectedAt": "2026-12-05T23:16:21Z"
+    }
+  ]
+}
