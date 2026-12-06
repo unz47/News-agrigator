@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code v0.29.5 公開 JavaScript REPLツールモードと隔離シェルプロファイルを追加",
+      "summary": "Qwen Code が 0.29.5 をリリースし、同一セッション内の呼び出しで QuickJS ランタイムを共有する「JavaScript REPL Tool Mode」をセッション単位のオプションとして追加した。Hosted Agent Sessions 向けには、読み取り専用イメージ・プライベートな一時領域・ネットワーク無効を組み合わせたオプトインの「Confined Shell」プロファイルが入っている。拡張機能側ではMCPサーバーごとの信頼設定をフェイルクローズのポリシーで制御でき、ネイティブバイナリをプラットフォーム別の5つのoptionalパッケージに分割して本体を軽量化した。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "MCP Inspector 2.18.0 公開 MCPサーバー由来の端末制御文字をエスケープするセキュリティ修正",
+      "summary": "MCP Inspector の 2.18.0 では、CLI・mcpdo・TUI がMCPサーバーから返るツール名・説明・実行結果・エラーメッセージに含まれる端末制御文字をエスケープ表示し、端末にそのまま送らないよう修正された（GHSA-2mr9-588x-f57x）。あわせてOAuthが `private_key_jwt` のクライアント認証と Web UI でのコールバックパス指定、保存済み資格情報の「Clear OAuth」に対応した。シークレットの早期マスクをやめ、機微なヘッダーは Reveal で開く方式に変更されている。",
+      "url": "https://github.com/modelcontextprotocol/inspector/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "Turborepo 2.11.14 公開 `turbo trace` のテスト選択がJest・Vitest・Go/Rustまで拡大",
+      "summary": "Turborepo 2.11.14 がリリースされ、`turbo trace` のテスト選択が Jest・Vitest・Node.js テストランナー・Go/Rust のテストまで対応し、選択理由を説明する `turbo trace why` と `--summary` オプションが追加された。ハッシュ計算では node_modules のリンク先ファイルを入力に含めないよう変更され、タスク拡張時に既定の入力が保持される。Windows 向けには Git 依存やMSVCリンカ向けにCargoホームとツールディレクトリのパス長を抑える修正、macOS では managed Rust での `rust-lld` 対応が入った。",
+      "url": "https://github.com/vercel/turborepo/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    }
+  ]
+}

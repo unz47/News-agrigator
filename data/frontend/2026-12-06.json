@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Solid 2.0.5 公開 ストアがキー単位のシグナルエンジンに移行しバンドルを削減",
+      "summary": "SolidJS が 2.0.5 をリリースし、@solidjs/signals のストア実装がキー単位のシグナルエンジンに置き換わった。ストアへの書き込みは、その書き込みを含むフラッシュのタイミングで可視になるという挙動変更を伴う一方、ストアを使うアプリの brotli 圧縮サイズが約0.65〜1.3KB小さくなる。SSR では `<Loading>` がシェル送出前に失敗した `<Errored>` がシェル内でフォールバックを描画できるようになり、`<For>` が mapArray を直接返すことで約60バイト削減された。",
+      "url": "https://github.com/solidjs/solid/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "TanStack Query 5.108.6 公開 nullable なクエリデータへのオブジェクトリテラル指定を修正",
+      "summary": "TanStack Query が 5.108.6（svelte-query は 6.4.9）をリリースした。data 型に null を含むクエリに対して `setQueryData` へオブジェクトリテラルを渡すと TypeScript エラーになる問題が query-core 側で修正されている。ほかは oxlint v1.96.0 のネイティブルールへの移行など lint 設定の整理と、React Query の代表的なバンドルサイズ計測の追加が中心のリリース。",
+      "url": "https://github.com/TanStack/query/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "Vue Language Tools 3.4.0 公開 Monogram生成の再帰下降パーサで構文ハイライトを刷新",
+      "summary": "Vue の言語ツールが 3.4.0 をリリースし、Vue の TextMate 文法を Monogram で生成した再帰下降パーサに置き換えた。ハイライトのテスト154ファイルのうち65件が改善し、悪化したものはないという。ホバー表示も再設計され、要約行・デフォルト値付きの型・必須propsを先に並べる表示が `vue.hover.rich` でオプトイン利用できる。VS Code の制限モードでも構文ハイライトが動くようになり、`v-model` のバインド先propを指定する `vModelPropName` も追加された。3.3.14 以降で6つの機能追加と61件の修正を含む。",
+      "url": "https://github.com/vuejs/language-tools/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.5 公開 `next dev` の起動時にMCPエンドポイントを表示",
+      "summary": "Next.js の canary.5 では、`next dev` の起動出力に MCP エンドポイントが表示されるようになり、ブラウザが未接続でも MCP 設定の警告が出るようになった。canary では `turbopackSeedCacheFromWorktree` が既定で有効化され、create-next-app のテンプレートのフォントが Arial から Geist に変更されている。Turbopack 側ではアイドルワーカースレッドを投入時間順に並べる変更や解析処理のメモリ削減も入った。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    }
+  ]
+}

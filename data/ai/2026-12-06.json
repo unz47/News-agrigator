@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Hugging Face Transformers v5.26.0 公開 Qwen4・Molmo 3・WeatherNext 2 に対応",
+      "summary": "Transformers の v5.26.0 が公開され、Qwen4 と Qwen4 MoE、Ai2 の視覚言語モデル Molmo 3、Google DeepMind の気象予測モデル WeatherNext 2、音声コーデック Liquid Codec（LFM3-Audio）のサポートが追加された。カーネルは mamba-ssm v6 と flash-attn4 v2 に更新され、Gemma 4 E2B／E4B で Flash Attention が再び有効化されている。RotaryEmbedding の親クラス名変更と Indexer クラスのリファクタという破壊的変更を含む。",
+      "url": "https://github.com/huggingface/transformers/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "Ollama v0.40.21 公開 Alibaba の Qwen4-35B-A3B に対応",
+      "summary": "Ollama が 0.40.21 をリリースし、Alibaba が公開した Qwen4-35B-A3B モデルに対応した。CUDA の Windows on ARM 向けビルドプリセットに sm120 が追加され、内部の llama.cpp は b12973 に更新されている。翌5日のプレリリース 0.40.22-rc0 では、レンダラーが Qwen4 の推論努力レベルのみを提示するよう変更され、Inkling 2 Mini の Metal 実行が高速化、MLX ランナーが非アクティブな会話キャッシュを保持するようになった。",
+      "url": "https://github.com/ollama/ollama/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "OpenAI公式SDK、ベータのAgentsにメモリと履歴を追加 組織プロファイル管理にも対応",
+      "summary": "OpenAI の Python SDK v3.64.0／v3.65.0 と Node SDK v7.70.0／v7.71.0 が12月5日に公開された。ベータの Agents にメモリと履歴が加わり、遅延したターンの使用量を必要に応じて待てるようになったほか、組織プロファイルとポリシーの管理、組織コストへのモデル／トークンカテゴリの追加、プロジェクトAPIキーのステータスフィルタ、外部ストレージのカスタムHTTPSプロバイダ対応が入った。外部ストレージの `provider.region` は `provider.type` が `custom_endpoint` かどうかを確認してから読む必要があり、型レベルの破壊的変更となる。",
+      "url": "https://github.com/openai/openai-python/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "OpenAI、Admin APIから組織のプロファイルと各種設定を管理可能に",
+      "summary": "OpenAI の API 変更履歴に12月4日付で、Admin API キーから組織のプロファイルと設定にアクセスできるようになったと記載された。表示名と説明の設定、プロジェクトが利用できるオプションのサービスティアの選択、ユーザー所有のプロジェクトAPIキーやサービスアカウントAPIキーを作成させるかどうかの制御ができる。これらの設定は Admin API のほか OpenAI CLI、対応SDK、Terraform プロバイダからも操作できる。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    },
+    {
+      "title": "llama.cpp、Metal で F8_E4M3 のネイティブ対応を追加 Qwen4向けCUDA最適化も",
+      "summary": "llama.cpp の12月6日のビルドでは、Metal バックエンドが F8_E4M3 形式をネイティブにサポートし、作者の計測では特定の Qwen モデルで大幅な高速化が報告されている。同日には qwen4exp 向けに CUDA の SIGMOID・SCALE・DSV4_HC_POST の3演算を融合する最適化、量子化KVキャッシュ時の Metal の flash attention バッファサイズ修正、Hexagon の融合 MUL_MAT_NX への混在量子化型サポートなども入った。",
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "collectedAt": "2026-12-06T23:18:44Z"
+    }
+  ]
+}
