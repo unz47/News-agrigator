@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js 16.5.1 公開 Goルートハンドラーの診断とプロキシ同梱まわりの修正をバックポート",
+      "summary": "LTS系列へのパッチリリースで、16.5.0以降にcanaryで入っていたGoのRoute Handler関連の診断改善とプロキシのパッケージング修正がバックポートされた。あわせてUbuntu 26.04でnode-file-traceの依存インストールが失敗する問題と、同梱されるNext.js SDKのGoモジュール検証の不具合も修正されている。機能追加ではなく、16.5で導入された実験的なGo対応を実用レベルに近づける安定化リリースという位置づけ。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "CSS-Tricks、CSSの random() 関数でランダムな図形を作る手法を解説",
+      "summary": "Temani Afif による記事で、CSSのrandom()関数を使ってランダムな三角形・いびつな四角形・ギザギザの縁・波型の区切り線・ブロブ形状を作る手順を順を追って示している。カスタムプロパティの@property登録やランダムキーの指定が結果にどう影響するかも扱う。記事の要点は「完全にランダムにするのを避け、各頂点の振れ幅を狭く制御したほうが見栄えが良くなる」という点にある。",
+      "url": "https://css-tricks.com/random-css-shapes/",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Deno 2.9.9 公開 TypeScriptのフォークを廃止し本家 typescript@6.0.3 で動作",
+      "summary": "Denoが長年抱えていたTypeScriptのフォークを廃止し、本家の typescript@6.0.3 をそのまま使う構成に切り替えた。素のTypeScript設定向けに `deno sync-types` サブコマンド（unstable）が追加され、node_modules なしでも型取得ができるようになっている。ネイティブtscのダウンロードと診断マッピングも入ったが、既定で使う変更は本リリース内で取り消されている。ほかに fd ベースの fchmod/fchown や fstat/futimes での権限再チェック、`export =` をESモジュール向けにビルドした際のエラー化（破壊的変更）など修正が多数。",
+      "url": "https://github.com/denoland/deno/releases/tag/v2.9.9",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Storybook 11.0.3 公開 大規模プロジェクトでのファイル編集後の固まりを39秒から2.2秒に短縮",
+      "summary": "性能改善が中心のパッチリリース。大きなプロジェクトでファイルを編集した直後に開発サーバーが固まる時間を39秒から2.2秒まで削り、`docs show-story` はdocgenを返さないことで5〜8倍高速になった。合成ref（composed refs）のチェックや更新チェックの完了を待たずに開発サーバーを起動するようにも変更されている。非ASCII名のファイルの変更検知の修正、Web Componentsでのコンポーネントマニフェストの既定有効化も含む。",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.3",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.8 公開 再エクスポート経由のツリーシェイク変更を取り消し",
+      "summary": "12月4日のcanaryで入っていた「ローカルのexportリスト経由で再エクスポートされたimportもTurbopackがツリーシェイクする」変更が取り消された。ほかにagent-browserを使ってReactコンポーネントを調べる手順のドキュメント追加と、eval用設定がリンク単位のprefetchエイリアスを受け付けるようになる変更が含まれる。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    }
+  ]
+}

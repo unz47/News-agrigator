@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.339 公開 Bedrock・Vertex・FoundryでHaiku 5.5が選択可能に",
+      "summary": "`/model` から Bedrock・Vertex・Foundry 上の Haiku 5.5 を選べるようになり、Code Mode でも Remote Control・`/background`・`/fork` が使えるようになった。別アカウントや別組織で会話を続ける前に端末で確認を求めるダイアログが追加され、`CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` で無効化できる。作業を保存したワークツリーが削除される不具合、CRLFとLFが混在するファイルで Edit が改行コードを書き換える不具合、再開後に定期タスクの実行が飛ぶ不具合なども修正された。バイナリは事前コンパイル方式に変わり、LinuxとmacOSでは540KB以上のスタック上限が必要になる。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Cursor、エージェントを複数人で操作する「Multiplayer Agents」を全面展開",
+      "summary": "チャンネル・スレッド・エピック・プルリクエストのどこからでも `@Build` でエージェントを呼び出し、動いている途中からチームメンバーが参加して方向を変えられるようになった。割り込まずにスレッドへ文脈を足す形で操舵でき、承認や確認が必要になった場合はスレッド内の適切な相手に尋ねてチャンネルへ通知する。共有の場で動くエージェントはチーム所有のサービスアカウント下で実行され、認証・PRの帰属・課金は操作しているメンバー単位になる。一方で個人のシークレット・ファイル・スキルは読み込まれなくなるため、それらに依存するワークフローはチームまたは環境レベルの設定に移す必要がある。",
+      "url": "https://cursor.com/changelog",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.122 が正式公開 allow-allモードをサンドボックス必須時のみ許可可能に",
+      "summary": "組織管理者が allow-all モードを「サンドボックスの強制が有効な場合にかぎり許可する」設定にできるようになった。MCP では `workspaceIndependent` 設定により、対象となるローカルMCPサーバーのツールがワークスペースをまたいで高速に読み込まれ、サインインとトークン更新の対応構成も広がった。`/resume` が短縮セッションIDを受け付け、`/restart` がAIクレジットの上限を保持するようになったほか、Entraのサインインの自動更新や `gh auth token` が遅い場合のリトライといった信頼性修正も入っている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.123-0（プレリリース）公開 スキル情報がプロンプト予算で切られた際に警告",
+      "summary": "スキルの情報がプロンプト予算に収まらず途中で切られた場合に警告を出し、`SKILL_CHAR_BUDGET` 設定を案内するようになった。プログラムからのツール呼び出し（programmatic tool calling）が `/settings` でオプトイン可能になり、既定ではオフ。長いセッションでのメモリ使用量が下がり、古い履歴も引き続き参照できる。ホスト型セッションでは出力のバーストや高速なツール/シェル出力でセッションが落ちなくなり、ホストが異常終了した場合は監視プロセスが再起動できるようエラー終了するようになった。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Qwen Code v0.29.6 公開 拡張サブエージェントに maxTurns 上限を追加",
+      "summary": "拡張機能由来のサブエージェントに `maxTurns` を指定できるようになり、コンパイル時に検査されたうえでターンごとのモデル往復回数の上限として適用される。Plan モードは Shell と Monitor のコマンドに対して選択中の承認ポリシーを維持しつつ、状態を変えるコマンドは引き続きブロックする。Auto Mode では `trust: true` 指定のMCPサーバーへの呼び出しも Auto Mode の分類器を通るよう変更された。セッション復元のカタログ走査が64KiBから1MiBに拡大し、使用状況ダッシュボードとトークン台帳の集計にRustの高速パスが入った（64件のPRを含む）。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    }
+  ]
+}

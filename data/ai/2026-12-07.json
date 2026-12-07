@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Claude で複数モデルのエラーが増加 約50分間の障害、claude.ai・API・Claude Code・Cowork に影響",
+      "summary": "公式ステータスページによると、12月7日 07:16〜08:09 UTC にかけて複数モデルでエラー率が上昇し、claude.ai、Claude API、Claude Code、Claude Cowork に影響が出た。07:30 UTC に調査を開始し、08:03 UTC に原因を特定した時点で大半のモデルは復旧、08:21 UTC に解決扱いとなった。ステータスページ上では原因の内容は公表されていない。",
+      "url": "https://status.claude.com/",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Hugging Face Transformers v5.27.0 公開 音声認識モデル Cohere ASR v2 に対応",
+      "summary": "Conformer のエンコーダ・デコーダ構成による音声認識モデル Cohere ASR v2 が追加された。2.15Bパラメータ版と0.45Bの nano 版があり、14言語の書き起こし、任意の言語判定、逐語／整形の2モード、長尺音声のチャンク分割、単語単位のタイムスタンプに対応する。MXFP4 の GPT-OSS 向け MegaBlocks MoE カーネルが CPU・XPU で復活し、CPUのクラッシュとXPUの速度低下が解消された。Qwen3-VL・Emu3・LFM2・LFM3 のデコーダにテンソル並列シャーディングが入り、Flash Attention はマスクのオーバーレイを黙って落とす状況でエラーを出すようになった（破壊的変更）。",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "Google DeepMind、論文をLean 4で機械検証した「Formal Papers」を公開",
+      "summary": "数学・計算機科学の論文をLean 4で形式化したコレクションが公開された。公開リポジトリ本体には再利用可能な定義・構造・定理を集めた共有ライブラリ PaperLib と文書が置かれ、形式化された論文自体は `formal-papers-pre1500` から `formal-papers-2026` まで約45の期間別リポジトリに分かれている。Lean の形式化・文書・注記はAIによって自律的に生成されたもので、証明は `sorry` を使わずLean 4のカーネルで検証されている。ただし「証明が通ること」は「形式化された文言が論文の意図と一致すること」を保証しないとDeepMind自身が明記しており、未証明の megatheorem（私的公理で裏打ちし、依存関係を公理監査で追跡する仕組み）も含まれる。実験的な成果物で、Googleの公式サポート製品ではないとされている。",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "OpenAI Java SDK v5.0.0 公開 必須ゲッターが Optional を返す破壊的変更",
+      "summary": "メジャーアップデートで、呼び出し側は v5 API に対する再コンパイルが必要になり、Kotlin からの利用は Kotlin 2.3 以上が前提となった。`response.id()` のような必須項目のゲッターは `Optional` を返すようになり、必ず値を取りたい場合は `idOrThrow()` を使う。`_additionalProperties()` は `_allProperties()` に置き換わった。すでに廃止された Assistants・Threads・Videos・Evals のバインディングと一部のモデル定数が削除され、Assistants と Threads は Responses と Conversations、Evals は Promptfoo で代替する。画像編集のモデレーションオプション、サブエージェントのトークン使用量取得なども追加された。",
+      "url": "https://github.com/openai/openai-java/releases/tag/v5.0.0",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    },
+    {
+      "title": "llama.cpp、Metal で非量子化KV時の Flash Attention 用スクラッチ確保をスキップ",
+      "summary": "ビルド b13057 で、KVキャッシュが量子化されていない場合に Flash Attention 用の F16 逆量子化スクラッチバッファを確保しないよう変更された（#33915）。Apple の Metal バックエンド向けの最適化で、不要なメモリ確保を省く細かな改善にあたる。リリースページにはベンチマークなどの詳細は記載されていない。",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13057",
+      "collectedAt": "2026-12-07T23:17:14Z"
+    }
+  ]
+}
