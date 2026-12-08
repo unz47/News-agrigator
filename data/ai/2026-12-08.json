@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Slackの「Claude Tag」が正式提供開始 QuickBooksプラグインと暗号解析向け安全策も",
+      "summary": "Anthropicは12月8日、SlackでClaudeをメンションして作業を任せられる「Claude Tag」をTeam／Enterpriseプランで一般提供開始した。あわせてIntuit QuickBooksプラグイン（取引の分類・口座照合・請求管理）を公開し、利用規約を改定して広く使われている暗号方式を破る手口の発見・改良を防ぐサイバー安全策を拡充した。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "OpenAI、Codexで見つかった.NETの重大脆弱性「NemesIIS」の協調的対応を公表",
+      "summary": "OpenAIは12月8日、Searchlight CyberのAdam Kues氏がCodexとDaybreakモデルを使ってWindows上の.NETに重大な脆弱性「NemesIIS」を発見したと公表した。Exchange Serverでは未認証でのコード実行が可能で、MicrosoftとCISAへ報告し、修正が出るまでの暫定防御策をCodexで設計・検証したという。Daybreakの提供先をセキュリティ研究者やOSSメンテナ、重要インフラ事業者へ拡大している。",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "vLLM v0.35.0 公開 Kimi K3.1 Pro・Inkling 2 など多数のモデルに対応",
+      "summary": "推論エンジンvLLMのv0.35.0が公開され、571人の貢献者による1709コミットが取り込まれた。Kimi K3.1 Pro、Tencent HY4、Thinking Machines Inkling 2、NVIDIA Nemotron系、MiniCPM5 などに対応し、Dockerイメージのデフォルトを Python 3.14／CUDA 13.2.1／ROCm 10.1 に更新。BlackwellとRubinではNVLinkベースのall-to-allバックエンドが既定で有効になり、Mamba1モデルとlm-format-enforcerバックエンドは削除された。",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "Ollama v0.40.22-rc1 公開 Qwen4の推論強度レベルを制限、Metalでの高速化も",
+      "summary": "Ollamaのプレリリース v0.40.22-rc1 が公開された。Qwen4系モデルで提示する推論強度（reasoning effort）のレベルを絞り、MetalでのInkling 2 Miniを高速化。MLXランナーでは非アクティブな会話キャッシュを保持するようになり、EmbeddingGemma 2の画像には基準となる280トークンの予算が割り当てられる。",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "OpenAI、ヘッジファンドMillenniumとの複数年契約を発表 ChatGPTとCodexの利用を拡大",
+      "summary": "OpenAIは12月8日、国際的な投資会社Millenniumとの複数年契約により、ChatGPTとCodex、およびOpenAIの知見へのアクセスを拡大すると発表した。Millenniumは早期からOpenAIのモデルを採用し、投資・技術・オペレーション各チームのリサーチや分析に活用してきた。契約後もOpenAIのapplied AIエンジニアが同社幹部と協働して適用範囲を広げる。",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    }
+  ]
+}

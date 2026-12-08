@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.340 公開 組織で努力レベルを固定できる lockedEffortLevel を追加",
+      "summary": "Claude Code 2.1.340 では管理設定に `lockedEffortLevel` が追加され、組織全体で努力レベルを固定できるようになった。Vertex AI利用組織向けに `/login` でのGoogleサインインが入り、Gatewayには `managed.require_loaded_settings` と監査イベントへのIP・ユーザーエージェント記録が追加。accept editsモードは `mv` の前に毎回確認する挙動に変わり、autoモードはMCP経由のブラウザ／シミュレータ操作を安全チェックで拒否するようになった。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.124-0（プレリリース）公開 LinuxでのComputer Useとプラットフォーム別サンドボックス規則に対応",
+      "summary": "GitHub Copilot CLI のプレリリース 1.0.124-0 が公開され、プラットフォームごとのサンドボックスファイルシステム規則、リモートMCPサーバー向け `oauthScopes`、LinuxでのComputer Use、ACPモードの `--fusion-tier`／`--auto-tier` が追加された。`/model` ピッカーや拡張の自動起動も改善され、読み取り専用MCP呼び出しでのAssisted Permissions承認が減っている。同日公開の1.0.124-1では `voice.language` の指定と画像表示上限の20MiBへの引き上げが入った。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "Qwen Code v0.29.7 公開 Hosted Hooksの大入力をチャンク化、SSH経由のリモートDockerに対応",
+      "summary": "Qwen Code v0.29.7 では Hosted Hooks の60KiB超の入力をチャンク化または外部参照にし、スナップショット合計を8MiBに制限した。エフェメラルランナー管理機能がSSH経由でリモートのDockerデーモンを操作でき、GitHub資格情報を子環境に渡さない。`/acp` エンドポイントは標準ACP機能を拡充し、リクエストIDとHTTPステータスを伴うJSON-RPC 2.0のエラー応答を返すようになった。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "opencode v2.4.6 公開 Gemini ネイティブAPIで音声・動画ファイルを読めるように",
+      "summary": "opencode v2.4.6 では、Gemini のネイティブAPIを通じて対応する音声・動画ファイルを読み込めるようになり、プロバイダーが大きすぎる／多すぎるメディアを拒否した場合に自動で復帰する。デスクトップ版では添付ファイルのインライン `@` メンションに対応し、エンタープライズ管理者は管理ポリシーでリモートアクセスを禁止できる。多数の不具合修正とCode Modeエンジンの更新も含む。",
+      "url": "https://github.com/sst/opencode/releases/tag/v2.4.6",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "opencode、Rust製ターミナルクライアント「opencode-native」のプレビューを公開",
+      "summary": "opencode は同日、Rustで書かれたターミナルクライアント `opencode-native` のプレビュー（cli-rs-v0.1.0-preview.1〜3）を公開した。既存のTUIと同じサーバーを使う構成で、セッション履歴の上限設定、長いセッションでのHomeキー移動の高速化、使っていないバックグラウンドタブやサブエージェントのトランスクリプトを破棄するメモリ削減、アイドル時のCPU使用量低減などが入っている。",
+      "url": "https://github.com/sst/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "Kiro CLI 3.9.0 公開 長いシェルコマンドとサブエージェントをバックグラウンドジョブ化",
+      "summary": "Kiro CLI 3.9.0 では、V3セッションにおいて長いシェルコマンドと多くのサブエージェントがバックグラウンドジョブとして実行されるようになった。Agent Plugins 1.1 上に構築された Powers は独自のフックを同梱できる。`/model` ピッカーが再設計され、ACPのワークスペース信頼フラグも追加された。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    }
+  ]
+}

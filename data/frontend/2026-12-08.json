@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Vite 8.4.2 公開 @vitejs/devtools 0.9 をpeerに許容、Svelteの #snippet インポート走査を修正",
+      "summary": "Viteのパッチリリース8.4.2が公開された。@vitejs/devtools 0.9 をpeer dependencyとして許容し、CLI起動時のエラーにプラグイン名を含めるようになった。`#snippet` を使うSvelteコンポーネント内のインポートをスキャナが検出できない不具合を修正し、`build.sourcemap` が false のときはネイティブtransformのソースマップ生成をスキップして高速化している。",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "TanStack Query 5.108.7 公開 useIsFetching などの再レンダリング順序の退行を修正",
+      "summary": "query-core 5.108.7 で、`useIsFetching` `useIsMutating` `useMutationState` のバッチ通知が再び notifyManager 経由に戻された。これにより `notifyManager.setScheduler` が尊重され、useQuery／useMutation と同じバッチで再レンダリングされる。5.108.5 で入った退行により、useMutationState で読んだ楽観的な項目が置き換わるクエリデータより1レンダリング早く消える問題が起きていた。",
+      "url": "https://github.com/TanStack/query/releases/tag/%40tanstack%2Fquery-core%405.108.7",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.9 公開 experimental.cachedNavigations を廃止、next/image の重複preloadを解消",
+      "summary": "Next.jsのcanary.9では実験的オプション `experimental.cachedNavigations` が廃止され、Request Insights の開発サーバー探索にバンドラー固有の設定が加わった。あわせて `next/image` の冗長なpreloadを出さないよう修正し、Turbopack と turbo-tasks の内部サイズ削減も含まれる。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "Biome 2.6.10 公開 nurseryに多数の新ルールを追加し、チェックが14〜18%高速化",
+      "summary": "Biome CLI 2.6.10 が公開され、`noAmd` `noArrayReduce` `noDuplicateExports` などの汎用ルールに加えて、ConvexやVue、TanStack Query、Tailwind向けの nursery ルールが大量に追加された。`biome check` `lint` `format` などファイルを走査するコマンドが14〜18%高速化し、JS/TSのフォーマットも速くなっている。`noUnnecessaryConditions` が `while (true)` を誤検知する問題なども修正された。",
+      "url": "https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.10",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    },
+    {
+      "title": "Rolldown v1.4.0 公開 実験的な import defer に対応、ネイティブMagicStringが常時有効に",
+      "summary": "Viteの次世代バンドラ Rolldown の v1.4.0 が公開され、`experimental.importDefer` を有効にすると `import defer` を試せるようになった。破壊的変更として `experimental.nativeMagicString` オプションが削除（ネイティブMagicStringが常時有効化）され、別バージョンの組み込みプラグインを使うとエラーになる。実験的な永続スキャンキャッシュや、チャンク・アセットへの `immutable` 公開も追加された。",
+      "url": "https://github.com/rolldown/rolldown/releases/tag/v1.4.0",
+      "collectedAt": "2026-12-08T23:15:23Z"
+    }
+  ]
+}
