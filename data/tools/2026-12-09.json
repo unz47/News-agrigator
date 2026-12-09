@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-09",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.341 公開 ゲートウェイ向けcustomHeadersHelperを追加、サンドボックスの資格情報既定も変更",
+      "summary": "短命トークンが必要なゲートウェイ向けに、モデルリクエストへHTTPヘッダーを付与するコマンドを指定できる customHeadersHelper 設定が追加された。サンドボックス実行のコマンドは既定で保存済みのSSHやクラウドのログイン情報を読まなくなり、必要な場合は sandbox.filesystem.allowRead や sandbox.credentials.preset で許可する。ほかに巨大画像を含む会話でのコンパクション失敗、大きいファイルを繰り返し編集した際の1GB超のメモリ増加、スケジュールタスクの多重実行など多数の修正が入った。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "Kiro IDE 1.7.2 公開 チャットタブの並べ替えとdevコンテナ起動に対応",
+      "summary": "チャットセッションのタブを並べ替えられるようになり、Sessionsビューからセッション名を変更できるようになった。Remote Environmentsビューからdevコンテナを開けるほか、変数を設定するコマンドの前に確認を求め、Remote SSHの失敗理由を説明するようになった。クライアントシークレットが必要なMCPサーバーのサインインと、MCPサーバーが提供するスキルの表示にも対応した。",
+      "url": "https://kiro.dev/changelog/ide/1-7-2/",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "Kiro CLI 3.10.0 公開 フルスクリーンで「!」コマンドをライブ端末カードとして実行",
+      "summary": "フルスクリーン表示で「!」コマンドをライブな端末カードの中で実行できるようになった。chat.mouseCapture 設定が加わり、端末やtmux側にマウス操作を渡したまま使えるほか、ダブル/トリプルクリックでのコピー挙動が変更された。より多くのシェルコマンドが権限ルールの検査対象になり、MCPサーバーごとに個別のサインインを持つようになった。",
+      "url": "https://kiro.dev/changelog/cli/3-10/",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "VS Code 1.150 公開 マルチルートワークスペースとリモートセッションを実験的に導入",
+      "summary": "12月9日公開の1.150では、Agentsウィンドウの1セッションで複数のローカルフォルダーとGitリポジトリをまたいで作業できるマルチルートワークスペースが実験的に導入された。リモートのエージェントホストで独自のモデルルーターやBYOKキーを使える「リモートセッション」、ブラウザやGitHub Mobileから進捗確認や質問への回答ができる機能も実験的に追加。デバッグセッションや一時停止中のデバッガー項目をチャットに添付できるようになり、SHA-256のGitリポジトリにも対応した。",
+      "url": "https://code.visualstudio.com/updates",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "opencode v2.5.0／2.5.1 公開 リモートMCPサーバーの接続をディレクトリ間で共有",
+      "summary": "リモートMCPサーバーへの接続を複数ディレクトリで1本に共有するようになり（pool: false で従来動作）、Copilot AutoにEfficiency／Balance／Intelligenceの3段階が加わった。デスクトップのHome検索がサーバー全体のセッションを対象にし、GitやURL由来プラグインに対する plugin.use のポリシーが厳格化された。続く2.5.1ではタブが多いときのタブ列の描画が高速化され、Claude Agentのプラン上限がリセット時刻付きのクォータエラーとして返るようになった。",
+      "url": "https://github.com/sst/opencode/releases/tag/v2.5.0",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "Qwen Code v0.29.8 公開 PRバッジに未解決レビュースレッド数を表示、監視の無駄な再問い合わせを98%削減",
+      "summary": "Web ShellのPRバッジに未解決レビュースレッド数、マージ可否、ドラフト状態が表示されるようになった。PR監視ビューに失敗時のバックオフとレート制限処理が入り、到達できないPRへの繰り返し問い合わせが98%以上削減された。ワークスペースごとに同じ拡張の異なるバージョンを実行できるようになり、既定で無効のOpenTelemetryトレーシングも追加された。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    }
+  ]
+}

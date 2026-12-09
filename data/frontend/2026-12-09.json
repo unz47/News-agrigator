@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "CSS-Tricks、コードを短く書くために使っているCSS機能7つを解説",
+      "summary": "Preethi氏が、記述量を減らせるCSS機能7つ（offset、block要素で効くようになったalign-content、型キャスト付きattr()、aspect-ratio、clamp()、@starting-style、light-dark()）を紹介している。たとえばattr()でHTMLのidをそのままグリッドエリア名に対応付けられ、@starting-styleは出現時のトランジションをJavaScriptなしで実現できる。light-dark()はメディアクエリで変数を二重定義する書き方を1宣言に置き換えられる。",
+      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "text-overflow に文字列を指定できる機能がChrome 157とSafari 27.3にも到達",
+      "summary": "text-overflow は省略記号の代わりに任意の文字列を指定でき、行末の切り詰め箇所をem dashや[…]などで示せる。固定インラインサイズ、white-space: nowrap、visible以外のoverflowが前提で、空文字列を渡せばclipで起きる文字の見切れを防げる。Firefoxは9（2011年）から対応済みで、Chrome 157が対応しSafari 27.3ベータにも入ったため、近くBaseline入りが見込まれる（2値構文はFirefoxのみ対応）。",
+      "url": "https://css-tricks.com/css-text-overflow-strings/",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.10 公開 即時キューを侵入型連結リストに置き換え",
+      "summary": "内部の即時キューを侵入型連結リスト（intrusive linked list）に置き換え、next-serverランタイムのソースマップから sourcesContent を除外してバンドルを削減した。Turbopack devではコンパイルエラー中に加えたサーバーコンポーネントの変更が失われる問題と、HMR保留中に削除・再追加されたスタイルシートが再読み込みされない問題を修正。SWCは86に更新された。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "Angular CLI 22.3.1 公開 SSRのリクエスト処理とプロキシ・Hostヘッダー解析を強化",
+      "summary": "アプリコンポーネントの解決時にbootstrapを持たないNgModuleを除外し、ng update がpnpmの minimumReleaseAgeExclude を尊重するようになった。SSRのリクエスト処理、プロキシとHostヘッダーの解析、プラットフォームのクリーンアップが強化され、開発サーバーのリロードやWindowsでのテンプレート診断の不具合も修正された。",
+      "url": "https://github.com/angular/angular-cli/releases",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    },
+    {
+      "title": "Svelte 5.60.2 公開 非同期コンポーネントのハイドレーションと$inspectの不具合を修正",
+      "summary": "非同期コンポーネントのハイドレーション処理、開発時のsnippetのランタイム検証、$inspect での配列の扱いに関する修正が入った。直前の5.60.0ではカスタムレンダラーで bind:this が使えるようになり、非同期専用コードのツリーシェイクも追加されている。",
+      "url": "https://github.com/sveltejs/svelte/releases",
+      "collectedAt": "2026-12-09T21:30:00+09:00"
+    }
+  ]
+}
