@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.345 公開 失敗したワークフローの再開と/changelogへの改称",
+      "summary": "Claude Code 2.1.345が12月10日に公開された。/workflowsでpキーを押すと失敗・停止したワークフローを再開でき、完了済みのエージェントは再実行されない。/release-notesは/changelogに改称され（旧名も有効）、前回の更新以降の変更を検索できる。Node.js 18／20でnpm installすると6月版（2.1.197）が入る問題やMCPツールが大きすぎて「Prompt is too long」で詰まる不具合も修正され、webFetchAllowRulesSkipAskなどの管理設定が追加された。サンドボックス設定に不正な値があると起動しなくなる破壊的変更があるため、claude doctorでの確認が推奨されている。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.125-2 公開 macOSサンドボックスのMachサービス許可とMCP接続の安定化",
+      "summary": "GitHub Copilot CLIは12月10日にプレリリース1.0.125-1と1.0.125-2を公開した。1.0.125-2ではmacOSのサンドボックス設定でMachサービスの名前・接頭辞による参照や登録を許可できるようになり、/config mcpでコネクタのドキュメントと上流MCPエンドポイントを確認できる。OAuthトークン更新時にMCPサーバーの接続が切れない、サーバー起動中にツール呼び出しが固まらないといった修正も入り、リポジトリ由来のプラグインやプロジェクトのエージェントは保存済みMCPシークレットにアクセスできなくなった。1.0.125-1ではcopilot sessions listでセッション一覧をJSON出力できる。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Qwen Code v0.29.9 公開 Web Shellのディスク容量警告とフックのif許可ルール",
+      "summary": "Qwen Code v0.29.9が12月10日に公開された。Web Shellがデーモンのデータディレクトリやワークスペース、一時ディレクトリの空き容量を30秒ごとに監視し、少なくなると警告する。ワークスペースは.qwen/extensions.jsonで使用する拡張とその有効状態を宣言でき、コマンド／HTTP／プロンプトの各フックはifルールで対象のツール呼び出しにだけ実行を限定できる。大きなセッションはトランスクリプトインデックスを使うことで復元が速くなった。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "opencode-native 0.1.0-preview.5 公開 Rust製クライアントに自己更新コマンドを追加",
+      "summary": "opencodeのRust製ターミナルクライアント「opencode-native」のプレビュー5が12月10日に公開された。opencode-native updateでSHA256SUMSを検証しつつ本体と同梱のopencodeサーバーを入れ替えられるようになり、--checkやバージョン指定にも対応する。同梱サーバーはopencode 2.5.1に更新された。検証済みの環境はLinux x64のみで、preview.1〜4からの移行では一度手動で展開する必要がある。",
+      "url": "https://github.com/sst/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Kiro CLI 3.10.1 公開 MCPのクライアントシークレットとブラウザ不要のサインインに対応",
+      "summary": "Kiro CLI 3.10.1が12月9日に公開された。MCPサーバー接続でクライアントシークレットを扱えるようになり、ブラウザを開けない環境でもMCPのサインインを完了できる。CIやリモート接続といったブラウザのない環境でMCPを使う際の障害が減る変更となる。",
+      "url": "https://kiro.dev/changelog/cli/3-10-1/",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    }
+  ]
+}

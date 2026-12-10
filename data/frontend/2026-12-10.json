@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Firefox 164 Nightlyがtransformを考慮したアンカー配置を試験導入",
+      "summary": "CSS-Tricksの「Byte #215」（12月10日）が、Firefox 164のNightlyビルドでtransformを考慮したアンカーポジショニングの試験導入が始まったと伝えている。これまでCSSアンカーポジショニングはtransformで動かした要素との位置合わせが課題だったため、ポップオーバーやツールチップの実装に影響する動きとなる。",
+      "url": "https://css-tricks.com/byte-215/",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Playwright v1.66.0 公開 エラー別のリトライ規則と表示要素だけを対象にするロケーター",
+      "summary": "Playwright 1.66.0が12月10日に公開された。retriesがエラーメッセージに応じてリトライ回数を変えるルールを受け付けるようになり、リトライを並列実行する'deferred'戦略も加わった。locateOnlyVisibleで表示中の要素だけをロケーター対象にでき、testProject.webServerはそのプロジェクトが選ばれたときだけサーバーを起動する。ChromiumではFFmpegなしでAV1のmp4録画が可能になった一方、locator.waitForFunction()が非同期述語の解決を待つなどの破壊的変更も含まれる。",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Angular v22.4.0-next.1 公開 ルーターにcomponentLoadStrategyを追加",
+      "summary": "Angularは12月10日にv22.4.0-next.1をプレリリースした。RouterConfigOptionsにcomponentLoadStrategyオプションが追加され、ルートコンポーネントの読み込み方法を制御できる。signal formsでは<select>への数値値バインディングに対応し、coreではresourceの再読み込みやストリーミングリソースが止まる不具合の修正、node injectorのインデックス拡張（20ビット）が入った。前日の12月9日には安定版のv22.3.3も公開され、TracingSnapshotのリークやTransferStateのツリーシェイク、リアクティブなリセット後の値同期などが修正されている。",
+      "url": "https://github.com/angular/angular/releases",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Firefox 162がheadingoffset属性と:heading擬似クラスを初搭載",
+      "summary": "CSS-Tricksの「Byte #214」（12月9日）によると、Firefox 162が主要ブラウザで初めてHTMLのheadingoffset属性を実装した。この属性を使うと、コンポーネントを埋め込む場所に応じて見出しレベルを後からずらせる。あわせてCSSの:heading／:heading()擬似クラスも搭載され、これらに未対応の主要ブラウザはChromeだけとなった。",
+      "url": "https://css-tricks.com/byte-214/",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.11 公開 Turbopackのキャッシュシードとdevサーバーの改善",
+      "summary": "Next.jsは12月9日にv16.6.0-canary.11を公開した。Turbopackのキャッシュシードがワークツリーのパスをファイルシステム上の同一性で比較するようになり、Pages Routerの_appが持つ遅延dynamic importの不具合も修正された。ナビゲーション時は新しいセグメントがすべてスクロール対象になり、devサーバーはループバックIPのオリジンを許可してHMR接続を拒否した理由を説明する。next/fontのcapsizeメトリクス更新により、新しめのGoogle Fontsでもフォールバックフェイスが生成される。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    }
+  ]
+}

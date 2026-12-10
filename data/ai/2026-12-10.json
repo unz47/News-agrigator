@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Claude Duet がリサーチプレビューを終了し一般提供へ Pro・Max・Ultra・Teamで利用可能",
+      "summary": "Anthropicは12月10日のチェンジログで、プロアクティブ型エージェント「Claude Duet」をリサーチプレビューから一般提供に切り替えたと発表した。Duetはメールやカレンダーなど接続済みのツールを自ら定期的に確認し、対応が必要な用件を知らせたり自分からタスクに着手したりする。対象プランはPro・Max・Ultra・Teamで、10月の米国限定・待機リスト方式から大きく門戸が広がった。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Google、音声認識モデル「Gemini Transcribe 1」「Transcribe Live 1」を公開",
+      "summary": "Google DeepMindは12月10日、2つの新しい音声認識（音声→テキスト）モデルを公開した。「Transcribe Live 1」は音声エージェントや電話回線の圧縮音声といったリアルタイム用途向け、「Transcribe 1」は最長8時間の長時間録音と単語単位のタイムスタンプに対応する録音ファイル向けで、いずれも通話や会議の文字起こし精度向上を狙う。報道によると、Gemini APIやGoogle AI Studio、ビジネス向けGeminiで利用でき、Geminiアプリ・YouTube・Chromeへも順次展開される。",
+      "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Google Cloud、企業向けGeminiエージェントを全世界に展開 Claude Opus 5.5などの他社モデルも選択可能に",
+      "summary": "Google CloudのThomas Kurian CEOは12月9日、あらゆる規模の組織が使える「Gemini agent」の全世界展開を発表した。Gemini 4 Neonに最適化されGoogle Workspace（Gmail・Chat・Docs・Slides・Sheets）に組み込まれるほか、独自の検証済みIDを持つ共有エージェント「team minis」などがプレビュー提供される。管理者がオプトインすればAnthropicのClaude Opus 5.5／Sonnet 5.5を同じセキュリティ境界内で利用でき、OpenAIのモデルも翌週からプレビューで順次追加される。",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "Google Cloud、Geminiのガバナンス・コスト効率の新機能を公開 Agent Sandboxが正式提供",
+      "summary": "Google Cloudは12月9日、Geminiプラットフォームの月次アップデートを公開した。キーワードではなく文脈と意図でガードレールを定義する「Semantic Governance Policy」の正式提供、AI生成画像の判定とC2PA認証情報の読み取りを1回の呼び出しで行う「Verify AI API」、エージェントの無限ループやプロンプトインジェクションを監視する「Agent Anomaly Detection」などが並ぶ。コスト面では非緊急ワークロードを最大50%割引のオフピーク枠で実行する遅延スケジューリングが加わり、独自コンテナ実行やブラウザ操作、スナップショットに対応したAgent Sandboxが正式提供となった。",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    },
+    {
+      "title": "llama.cpp、DeepSeek41のプロンプト処理を最適化しDSparkモデルに対応",
+      "summary": "ローカルLLM推論エンジンのllama.cppは12月10日に複数のビルドを公開した。b13145ではDeepSeek41のプロンプト処理の最適化とDSparkモデルのサポートが入り、複数ubatch時のSWAマスクや古いKVキャッシュが残る不具合も修正された。同日のb13144ではDSV4のhc_pre／hc_post演算をCPUとCUDAでBF16に切り替え、b13146ではMoEのキャッシュ探索と充填をグラフ内で行う改良が加わっている。",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "collectedAt": "2026-12-10T23:22:07Z"
+    }
+  ]
+}
