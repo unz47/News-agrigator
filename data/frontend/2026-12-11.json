@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js 16.5.1 公開 Goルートの診断とプロキシのパッケージングを修正",
+      "summary": "12月10日にNext.js 16.5.1がstableとしてリリースされた。新機能ではなくcanaryからのバックポート中心の修正で、Goルートハンドラーの診断表示とプロキシのパッケージングの不具合を解消している。あわせてUbuntu 26.04でのnode-file-trace依存のインストール失敗と、同梱Next.js SDKでのGoモジュール検証の問題も修正された。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Next.jsチーム、リリースごとのセキュリティ強化とエージェント評価の取り組みを公開",
+      "summary": "Next.jsブログは12月10日、リリースごとにアプリをより安全・高速にするための社内の取り組みを解説した記事を公開した。セキュリティ強化の方針に加え、canaryを毎日ベンチマークしてパフォーマンス退行を検知する仕組みや、フレームワーク全体をアプリ単位でコーディングエージェントに評価させる「full-app agent evals」を紹介している。",
+      "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "CSS-Tricks、音声・動画要素をCSSでスタイリングする手法を整理",
+      "summary": "CSS-Tricksは12月11日、`<audio>`と`<video>`をCSSでどこまで装飾できるかを解説した記事を公開した。border・opacity・filterやobject-fit、aspect-ratioは効くがfilterは映像自体にも影響する点、Chromeのシャドウ DOM経由でネイティブコントロールを狙う`::-webkit-media-controls-*`擬似要素は壊れやすい点を指摘。JavaScript不要で再生状態に応じた装飾ができる`:playing`/`:paused`/`:buffering`/`:muted`擬似クラスと、WebVTT字幕を装飾する`::cue`をプログレッシブエンハンスメントとして推している。",
+      "url": "https://css-tricks.com/styling-audio-video-css/",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Angular VS Code 拡張 v22.3.0 公開 テンプレートのスマート選択範囲を追加",
+      "summary": "12月10日、Angular公式のVS Code拡張v22.3.0がリリースされた。言語サービスのパフォーマンス改善として実行中の`isInAngularProject`リクエストを重複排除し、`selectorAttributes`で全属性を走査するよう修正。アクセス制限付きの入力プロパティでもシンボル解決できるようになり、テンプレートのスマート選択範囲（選択範囲の段階的拡張）やプロパティバインディング名でのTailwind風の文字の利用にも対応した。",
+      "url": "https://github.com/angular/angular/releases",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Vite plugin-legacy 8.2.5 公開 変更のないモダンチャンクの書き換えをスキップ",
+      "summary": "12月10日に@vitejs/plugin-legacy 8.2.5がリリースされた。CSSをレガシーターゲットに合わせてトランスパイルする修正と、Rolldown関連を含む依存更新が入っている。パフォーマンス面では内容が変わっていないモダンチャンクの書き換えを省略するようになり、レガシービルドのオーバーヘッドが軽減された。",
+      "url": "https://github.com/vitejs/vite/releases",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    }
+  ]
+}

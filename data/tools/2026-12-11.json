@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.346 公開 macOSサンドボックスでのリポジトリ作成とOTEL拡充",
+      "summary": "12月11日公開のClaude Code 2.1.346では、macOS向けに`sandbox.allowNewRepositories`が追加され、サンドボックス内のコマンドがプロジェクト配下でgitリポジトリをcloneしたり新規作成できるようになった。OpenTelemetry連携も拡張され、カスタム/追記したシステムプロンプトをスパンに載せる`OTEL_LOG_SYSTEM_PROMPTS`（既定オフ）と、`error.type`・リクエスト設定・ツール名の記録が加わった。失敗したターンのステータスがerrorになるため集計ダッシュボードの見直しが必要。Linuxのサンドボックスは`PATH`より優先してシステムの`bwrap`/`socat`を使う破壊的変更が入っている。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Kiro Crew 0.15.0 公開 イベントストリームでポーリング不要の再開に対応",
+      "summary": "12月11日公開のKiro Crew 0.15.0は、Crew全体用と会話ごとのイベントストリームを提供し、ポーリングせずに最後のイベントから再開できるようになった。Codex・OpenCode・GitHub Copilot CLIの各ハーネスをネイティブWindowsで実行できるほか、Botの一時停止と使用量確認、Memory Graphの閲覧、チャットへのメモリのピン留め（プレビュー）、アプリが使うコマンドやツールの承認にも対応する。",
+      "url": "https://kiro.dev/changelog/crew/0-15/",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Kiro IDE 1.7.25 公開 メモリインポートに保存前レビューを追加",
+      "summary": "12月11日公開のKiro IDE 1.7.25では、バグ報告・機能要望・一般的な意見を1つにまとめた「Give Feedback」フォームが導入された。メモリのインポートは保存前にレビューする手順が入り、常時読み込むsteeringが大きすぎる場合は警告が出る。再帰的な削除も実行前にチェックされるようになった。",
+      "url": "https://kiro.dev/changelog/ide/1-7-25/",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Kiro CLI 3.10.2 公開 巨大なsteeringファイルを明示、Crewインストーラー取得をHTTPS化",
+      "summary": "12月10日公開のKiro CLI 3.10.2では、`/context show`でサイズが大きすぎるsteeringファイルに印が付き、プロンプト末尾での入力表示も速くなった。`kiro-cli crew`はKiro CrewのインストーラーをHTTPS経由でダウンロードするよう変更。Windowsのクリップボードと起動、サインイン、`/settings`、マウス操作、シェルコマンド周りの不具合も修正されている。",
+      "url": "https://kiro.dev/changelog/cli/3-10-2/",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "opencode-native 0.1.0-preview.6 公開 サブエージェント用のフローティングタブUIを追加",
+      "summary": "12月11日公開のopencode-native 0.1.0-preview.6では、Subagents・Shell・Scripts・Terminalsの4タブを持つフローティングポップアップと、子セッションのパンくずヘッダーが追加された。入れ子のサブエージェントからの承認要求がどの階層からでも表面化し、フッターはバックグラウンド処理を1つのピルにまとめて表示する。スクリプトプラグインはpsychoscript 0.6.0に移行し、未対応CPUでは「Illegal instruction」の代わりに説明が出るよう改善された。opencode 2.5.1を同梱し、現時点ではLinux x64のみでテスト済みのプレビュー版。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    }
+  ]
+}

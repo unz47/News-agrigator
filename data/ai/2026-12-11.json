@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を公開 永続モードで24時間作業",
+      "summary": "OpenAIは12月11日、新しいフラッグシップモデル「GPT-6.3 Astra」を発表した。フロントエンド設計やプロジェクト規約の遵守、失敗したテストの自律的な修正が強化され、3Dモデルから2D図面への変換や基板レイアウトといった機械・電気設計にも対応する。音声と動画をネイティブに処理でき、CodexとResponses APIでは1リクエストを数時間〜1日以上続ける「永続モード」が使える。Terminal-Bench 4.1は67.3%（Claude Opus 5.5とFable 5.2の65.8%を上回る）で、API価格は入力100万トークンあたり8ドル・出力40ドルと従来据え置き。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "OpenAI API、動画理解ツール「video_read」と永続推論ベータを追加",
+      "summary": "OpenAIは12月11日、GPT-6.3 AstraをResponses APIとChat Completionsで提供開始すると同時に、APIの機能も拡張した。Responses APIが音声を直接受け取れるようになり、文字起こしなしで音声について質問できる。新しい`video_read`ツールはモデル自身が動画のどの部分を見るか選び、区間を見直したり音声を聴いたりできる。さらに1ターンあたり最大24時間目標に向けて作業を続ける「永続推論」がベータ提供され、対象顧客はGPT-6.3 Astra等でヘルスケア向けモデル構成（医療ソースの専用インデックスを使うWeb検索つき）も利用できる。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Anthropic、8月リスクレポートを更新 ミスアライメントのリスクを「low」に引き上げ",
+      "summary": "Anthropicは12月10日、2026年8月のリスクレポートについて2件の更新を公開した。ミスアライメントによる破滅的リスクの評価を「very low」から「low」に引き上げ、理由は社内インシデントではなく現行最良モデル（Model 7）の能力向上だとしている。AI研究開発の自動化に伴うリスクは「low」から「uncertain」へ変更し、重みの窃取を防げるだけのセキュリティを持つフロンティア開発者が存在しないことを主な根拠に挙げた。緩和策として次期フロンティアモデルの事前学習を1月まで延期し、新モデルを能力研究に使う前に14日間待つ運用も試験している。",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Claude、Cowork の Dispatch を終了 ステータスページの稼働率算出も変更",
+      "summary": "Claudeの12月11日付リリースノートでは、Claude Cowork の Dispatch 機能が廃止され、Dispatch のデータはClaudeデスクトップアプリから期間限定でエクスポートできると案内された。あわせてステータスページの稼働率が「成功したリクエストの割合」から算出される方式に変わり、Claude APIのモデルクラスごと、claude.ai、Claude Code のそれぞれで個別に表示されるようになった。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    },
+    {
+      "title": "Google、Gemini 4 をサードパーティー製コーディングエージェントで公式サポート",
+      "summary": "GoogleはGoogle AI Ultra加入者向けに、Amp・Hermes Agent・OpenClawといったサードパーティー製コーディングエージェントからGemini 4を利用できるようにした。これまでは規約上グレーで、利用するとアカウント停止のリスクがあった使い方が公式に認められた形。2027年1月9日までのパイロットプログラムとして実施される。",
+      "url": "https://gigazine.net/news/20261210-gemini-third-party-coding-agents/",
+      "collectedAt": "2026-12-11T23:20:00Z"
+    }
+  ]
+}
