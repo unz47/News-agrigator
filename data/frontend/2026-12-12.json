@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js v16.6.0-canary.16 公開 ルート単位のprerender-manifestとServer Actionsのリダイレクト既定変更",
+      "summary": "Next.js の canary.16 では Server Actions の permanentRedirect が既定で push になり、ルートごとに prerender-manifest.json を出力するようになった。Pages Router はナビゲーション中に届いた変更でデータを再取得し、ハイドレーション前に通知されたHMR変更も扱えるよう修正。Turbopack 側では自己生成ワーカーのデッドロックを避けるためワーカーローダーの生成を遅延させている。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.12 公開 TurbopackのNode連携をstdin化、opengraph-videoに対応",
+      "summary": "canary.12 では Turbopack のプラグインランタイム戦略の既定が auto になり、Node.js 子プロセスとの通信がループバックTCPから stdin へ変更された。Metadata API は opengraph-video のファイル規約に対応し、standalone 出力では *.nft.json のトレースファイルをコピーしなくなった。実験フラグ experimental.collapseAdapterRoutes は削除されている。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "Safari Technology Preview 258 公開 background-clip: text border-area や integrity() URL修飾子を追加",
+      "summary": "WebKitはSafari Technology Preview 258を公開した。CSSでは background-clip: text border-area、URLのintegrity()修飾子、white-space-trim: discard-inner、half-border-box参照ボックスに対応し、グリッド・レイアウトの修正も多数含む。Web APIでは fetchLater() と InputEvent の targetRanges を追加し、unload イベントを削除。アルファチャンネル付きWebM動画の再生・合成やCanvasのトーンマッピング対応も入った。",
+      "url": "https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "Storybook v11.0.5 公開 削除されたviewport.defaultViewportの自動マイグレーションを追加",
+      "summary": "Storybook 11.0.5 は、削除された viewport.defaultViewport パラメータ向けの automigration を追加し、pnpm-workspace.yaml へ書き込む際のインデントを保持するよう修正した。開発サーバーが復帰した際にmanagerを再読み込みするようになり、Reactのserver docgenでは別パッケージの同名props interfaceを区別して数えるようになった。",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.5",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "Angular CLI 22.4.0-next.0 公開 ダブルダッシュ以降の引数をビルダーへ転送、unit-testにrunnerArgsを追加",
+      "summary": "Angular CLI の 22.4.0-next.0 では「--」以降の引数を対応ビルダーへそのまま転送し、後続の引数すべてを保持するようになった。unit-test ビルダーには runnerArgs オプションが追加され、開発サーバーの事前バンドルやKarma・Vitestランナーにもビルド条件が適用される。同日公開の 21.2.33 ではSSRのプロキシとHostヘッダー解析の検証が強化された。",
+      "url": "https://github.com/angular/angular-cli/releases",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "VS Code 1.150 リリース マルチルートワークスペースとリモートセッションを実験導入",
+      "summary": "Visual Studio Code 1.150 が安定版として公開された。Agentsウィンドウの1セッションで複数のローカルフォルダー・Gitリポジトリを横断できるマルチルートワークスペース、リモートのエージェントホストで自前のモデルルーターやAPIキーを使えるリモートセッションが実験機能として入った。デバッグセッションや停止中のデバッガー項目をチャットに添付できる機能、エージェントホスト間で使い回せるサンドボックスプロファイル、SHA-256ハッシュのGitリポジトリ対応も追加されている。",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "GitHub Copilot で GPT-6.3 Astra が選択可能に VS Code・JetBrains・コーディングエージェントに対応",
+      "summary": "GitHubはCopilotのモデル選択にGPT-6.3 Astraを追加した。対象はCopilot Pro+・Max・Business・Enterpriseで、VS Codeやコーディングエージェント、JetBrains系IDEなど複数の環境のモデルピッカーから選べる。OpenAIの最新フラッグシップをCopilot経由で利用できるようになる。",
+      "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "GitHub、Copilotの利用状況レポートの集計を2点修正 コードレビューはクラウドエージェント扱いから除外",
+      "summary": "GitHubはCopilotの利用状況レポートにあった2つの不具合を修正し、一般提供とした。Copilot code review がCopilot cloud agentの活動として計上されていた問題を解消し、1回のレビューは1セッションとして数えられるようになった。レポートを基に課金や利用動向を追っている組織では集計値が変わる可能性がある。",
+      "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.125 が正式公開 ACPのターン中フォローアップとセッション一覧コマンドを追加",
+      "summary": "Copilot CLI 1.0.125 では、ACPクライアントが実行中のターンにフォローアップメッセージを送れるようになり、`copilot sessions list` でローカル／リモートのセッションを（--json付きで）一覧できるようになった。セキュリティ面では、リポジトリのプラグインやプロジェクトのエージェント由来のMCPサーバーが保存済みMCPシークレットへアクセスできなくなり、読み取り専用シェルの自動承認も厳格化されてヒアドキュメントやcase文は権限レビューを経るようになった。",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.126-2（プレリリース）公開 管理設定の更新失敗時も自動ツール承認を維持",
+      "summary": "プレリリース 1.0.126-2 では、ポリシー読み込み前に管理設定の更新が失敗した場合でも --yolo を無効にしたまま自動ツール承認を継続するようになった。長い引数名を含むツール検索の再生時に会話のコンパクションが失敗する不具合も修正。貼り付けたファイルパスが添付に変換された直後のBackspaceで、添付を外して元のテキストに戻せるようになっている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    }
+  ]
+}

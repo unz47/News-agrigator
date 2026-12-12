@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、クライオ電子顕微鏡の解析を測る「CryoAnalysisBench」を公開 Astraが専門家並みに分子構造を再構成",
+      "summary": "OpenAIはLigo Biosciencesと共同で、AIエージェントのクライオ電子顕微鏡(cryo-EM)解析能力を測る100タスクのベンチマーク「CryoAnalysisBench」を公開した。GPT-6.2 Astraは実験データから分子構造を再構成し、アポフェリチン1.50Å・β-ガラクトシダーゼ1.76Å・20Sプロテアソーム2.03Åと登録済み分解能の0.1Å以内に到達、8割超の複合体で主鎖トレースのCα lDDTが0.85以上となった。RELIONなどの専門ソフトを与えない場合は自前で処理コードを書き、再構成時間は平均で約半分になったという。",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "OpenAI API、医療向け「ヘルスケア構成」を提供開始 Web検索を医学情報の専用インデックスに限定",
+      "summary": "OpenAIはAPIの対象顧客向けに、GPT-6.3 Astra・GPT-6.1 Terra・GPT-6 Luna で使えるヘルスケア構成の提供を開始した。この構成ではWeb検索が医学情報の専用ソースインデックスに対して実行される。医療分野での利用に合わせた設定を公式に用意する動きとなる。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "OpenAI、生成テキストの電子透かし設定をAdmin APIから組織単位で管理可能に",
+      "summary": "OpenAIはAdmin APIキーを使って、組織レベルのテキスト電子透かし(watermarking)の既定値を参照・更新できるようにした。各プロジェクトは組織の設定を継承し、独自のオーバーライドを設定した場合のみそれが優先される。生成物の出所管理をガバナンスとして一元的に扱えるようになる。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "Hugging Face Transformers v5.27.1 公開 Inkling 2 の量子化除外とTrainerの勾配リークを修正",
+      "summary": "Transformers の patch リリース v5.27.1 が公開され、Inkling 2 の Loop メッセージゲート内 down_proj を量子化対象から除外し、相対バイアスと動的畳み込みのロジックを名前付き関数へ整理した。gpt-oss・AFMoE・GraniteMoeHybrid・OPT・XGLM・BioGPT では attention mask に position_ids を渡すよう修正。IterableDataset と勾配累積を併用した際にエポック間で勾配が漏れる Trainer の不具合も解消した。",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    },
+    {
+      "title": "Claude、プロジェクトタグのAdmin APIをベータ公開 Artifactの招待は既存アカウントで受諾可能に",
+      "summary": "Anthropicは企業organization向けに、自社システム側のコードでプロジェクトにタグを付けられるAdmin APIをベータ提供開始した。これにより利用量・コストのレポートを既存の管理コードで集計できる。あわせて、別のメールアドレス宛に送られたArtifactの招待も、現在使っているClaudeアカウントで受諾できるようになった。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-12T23:12:00Z"
+    }
+  ]
+}
