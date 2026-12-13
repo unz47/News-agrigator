@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code v0.30.0 公開 qwen serveを複数ACPプロセスに分散、フックの個別無効化とサーキットブレーカー",
+      "summary": "Qwen Code CLI v0.30.0が12月13日に公開された。`qwen serve` が稼働中セッションを複数のACP子プロセスに分散するようになり、既定では子プロセスあたり8セッション（`--max-sessions-per-child` で変更可）となる。ワークスペースごとのライブセッション上限も32から128へ引き上げられた。フックはフック単位で永続的に無効化でき、セッション内でサーキットブレーク（異常時の自動遮断）と復帰、ステータス表示での健全性報告に対応する。ローカルのサブセッションを親のコミット済みHEADを基点にした別のGit worktreeで動かすことも可能になった。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.126-4 公開 Browser Useを0.4.0に更新、MCPのOAuthサインインをプロセス間で共有",
+      "summary": "GitHub Copilot CLIのプレリリース 1.0.126-4 が12月13日に公開された。ブラウザ操作機能「Browser Use」が0.4.0に更新され、スクリプトの高速化とナビゲーションの安定化が図られている。ヘッドレスサーバーモードでは同じ COPILOT_HOME を使うプロセス間でMCPのOAuthサインインを共有するようになった。アカウント全体のリクエスト上限に達した際は、Autoへ自動切り替えせず待機を促す挙動に変更されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.126-3 公開 GPT-6.3 Astraをモデル選択に追加、Windowsサンドボックスの不具合を複数修正",
+      "summary": "GitHub Copilot CLIのプレリリース 1.0.126-3 が12月13日に公開された。モデル選択にGPT-6.3 Astraが加わり、推論要約を制御する reasoningSummary 設定も追加された。プログラム的なツール呼び出しは権限確認ダイアログでJavaScriptがシンタックスハイライト表示されるようになっている。Windowsサンドボックスの不具合が複数修正され、PowerShell 5.1のコマンド実行が復旧したほか、`/model`・`/resume`・`/add-dir` とMCPツールのタイムアウト周りも修正された。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Qwen Code v0.29.10 公開 ストリーム打ち切りを固定15分から「進捗なし」基準へ変更",
+      "summary": "Qwen Code CLI v0.29.10が12月12日に公開された。これまで15分の固定上限でストリームを打ち切っていたのを、進捗がないことを基準とする方式へ変更し、上流の上限は30分とした。Web Shellではアクティブなプルリクエストをマージ済み・クローズ済みより先に表示し、プロンプト履歴を使用頻度順に並べて最大30件までピン留めできるようになった。ワークスペース拡張が非機密のデフォルト値を宣言でき、ユーザー設定が優先される仕組みも追加されている。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Gemini CLI ナイトリー 20261212 公開 Vertexリージョン検証とシンボリックリンクのAGENTS.md認識",
+      "summary": "Gemini CLIのナイトリービルド v0.75.0-nightly.20261212 が12月12日に公開された。無効なストリームやフックで中断されたターンが「次の話者」判定に流れ込まないよう修正され、シンボリックリンクされたエージェント用Markdownファイルも認識されるようになった。バックグラウンドPIDの解析では数値でない行を読み飛ばすようになり、Vertexのリージョン指定の書式検証とワークスペースの .env 読み込みの検証も追加されている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    }
+  ]
+}

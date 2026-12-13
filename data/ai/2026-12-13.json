@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "LiteLLM v1.113.4 公開 支出台帳の配信を1Pod単位に制限、FIPSイメージでトークンをモジュール内に封印",
+      "summary": "LLMプロキシのLiteLLM v1.113.4が12月13日に公開された。支出台帳（spend ledger）の配信を同時に1つのPodだけで実行するようになり、`LITELLM_ACCOUNTING_DELIVERY_ENABLED=false` で個別のPodを対象外にできる。FIPSイメージでは fips_mode が常時有効となり設定値は無視され、セッションとMCPのstateトークンはFIPSモジュール内に封印される。既存利用者の対応は不要としている。",
+      "url": "https://github.com/BerriAI/litellm/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "LiteLLM v1.113.3 公開 Bedrock経由のweb_searchを復旧、LITELLM_FIPS_MODE を追加",
+      "summary": "LiteLLM v1.113.3が12月12日に公開された。アップグレードには対応作業が必要で、`proxy` エクストラ付きでインストールしないと依存パッケージが入らずプロキシが起動しない。Bedrock上のGPT系モデルで壊れていたweb_searchが復旧し、BedrockのIAMロールには `bedrock-websearch:InvokeSearch` 権限が必要になる。あわせて `/v1/messages` の一部ストリームで出力分のみ課金される不具合、`tools/list` の高速化、配信遅延時に支出合計が追いつかない問題が修正され、`LITELLM_FIPS_MODE` が追加された。",
+      "url": "https://github.com/BerriAI/litellm/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "ChatGPT、Advanced/Standard Voice を廃止 音声は既定で GPT-Live へ",
+      "summary": "OpenAIは12月11日付のリリースノートで、ChatGPTのAdvanced VoiceとStandard Voiceを廃止したことを明らかにした。ChatGPT Voiceは既定でGPT-Liveを使う構成に切り替わる。ただしライブ映像と画面共有については当面Advanced Voiceの仕組みを使い続けるとしている。同日にはGPT-6.3 AstraのChatGPT提供開始や、アップロードした動画・音声の解析機能も案内されている。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Claude Compliance API、新プロジェクト体験のプロジェクト削除に対応 リモートセッションも同時削除",
+      "summary": "Anthropicは12月11日、Compliance APIで新しいプロジェクト体験のプロジェクトとそのファイルを削除できるようになったと公開した。プロジェクトを削除するとそれに紐づくリモートセッションも削除されるため、そのセッションを引き継いで続いているチャットにも影響が及ぶ。残したいデータは削除前にエクスポートするよう呼びかけている。",
+      "url": "https://platform.claude.com/docs/en/release-notes/api",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "LangChain 1.6.0 / langchain-core 1.9.4 公開 ツール検索ミドルウェアとモデルフォールバックの条件指定",
+      "summary": "LangChain 1.6.0とlangchain-core 1.9.4が12月10日に公開された。ツールが多いエージェント向けに、ネイティブおよびユーザー単位のツール検索ミドルウェアが追加され、必要なツールだけを絞り込んでモデルに渡せるようになる。モデルのフォールバックには発動条件を指定する `fallback_on` オプションが加わった。あわせてLangSmithとLangGraph SDKの最低バージョンが引き上げられている。",
+      "url": "https://github.com/langchain-ai/langchain/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    }
+  ]
+}

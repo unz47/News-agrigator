@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Svelte 5.61.0 公開 teardown内で最新値を読む $state.eager とバッチ処理の修正",
+      "summary": "Svelte 5.61.0が12月13日に公開された。マイナー機能としてteardown（後片付け）関数の中から $state.eager(...) で最新の状態値を読めるようになった。あわせて、保留中バッチがある間はエフェクトの実行を遅延させる修正、入れ子の $effect.root を外側のブロックエフェクト再実行時に破棄ではなく切り離す修正、`flushSync` を不正な位置で呼ぶとSvelte 6でno-opになる旨を警告する変更などが入っている。",
+      "url": "https://github.com/sveltejs/svelte/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Biome v2.6.11 公開 nurseryに6つの新ルール、Markdown/YAMLの入力時整形に対応",
+      "summary": "Rust製ツールチェーンBiomeのCLI v2.6.11が12月12日に公開された。nursery（試験的）ルールとして noUnsafeMemberAccess、useAwaitInsteadOfThen、useConsistentGenericConstructors、usePackageJsonValidOs、usePromiseParamNames、useSetHas の6件が追加されている。言語サーバーではMarkdownとYAMLでも入力時整形・範囲整形が動くようになり、formatter.includes で除外したフォルダ内のファイルを整形してしまう不具合も修正された。",
+      "url": "https://github.com/biomejs/biome/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.17 公開 設定の警告をMCP経由で公開、静的生成で短いルートをバッチ化",
+      "summary": "Next.jsの開発版 v16.6.0-canary.17 が12月12日に公開された。Next.jsの設定に関する警告をMCP（Model Context Protocol）経由で取得できるようになり、AIエージェントから設定の問題を把握しやすくなる。静的生成では処理の短いルートをまとめて実行するバッチ化と適応的スケジューリングの簡素化が入ったほか、Turbopackの古いワーカースナップショット更新やシャットダウン時のタスク欠落への耐性といった修正も含まれる。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Astro 7.5.1 と @astrojs/cloudflare 15.0.0 公開 Cloudflareアダプタがvite-plugin v2・cfデプロイへ移行",
+      "summary": "Astro 7.5.1と、メジャー更新となる @astrojs/cloudflare 15.0.0 が12月11日に公開された。Cloudflareアダプタは @cloudflare/vite-plugin v2 とデプロイCLI「cf」に移行し、Wrangler設定の代わりに cloudflare.config.ts を使う方式へ変わる。configPathオプションは削除され、wranglerはpeer依存から外れた。本体の7.5.1では `--root` に相対パスを指定すると `astro dev --background` が失敗する不具合などが修正されている。",
+      "url": "https://github.com/withastro/astro/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    },
+    {
+      "title": "Astro 7.5.0 公開 サーバーアイランドのURL接頭辞を設定可能に、ビルド出力を別マシンへ移動可能へ",
+      "summary": "Astro 7.5.0が12月10日に公開された。サーバーアイランドのURLをカスタマイズできる serverIslands.routePrefix オプションが追加されたほか、サーバービルドの出力にビルドマシンの絶対パスが含まれなくなり、別ディレクトリや別マシンへそのまま移動できるようになった。さらに実験的フラグとして、コレクション記述子やMarkdownプラグインからのコレクションデータ参照を可能にする collectionMetadata と、ビルド時コレクションをSQLiteなどのストレージドライバーに保持する collectionStorageDrivers が追加されている。",
+      "url": "https://github.com/withastro/astro/releases",
+      "collectedAt": "2026-12-13T23:25:00Z"
+    }
+  ]
+}
