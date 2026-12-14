@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Safari 27.3 の WebKit 新機能が公開 Temporal や CSS @function・if() が到着",
+      "summary": "WebKitブログがSafari 27.3の新機能をまとめて公開した。JavaScriptでは日時APIのTemporalに加え、イテレータヘルパー、Explicit Resource Management（using）、import defer が利用可能になる。CSSでは @function、if()、完全な attr()、random-item()、corner-shape、wrap-inside や white-space-trim などのテキスト制御が追加され、HTMLでは dialog の closedby、popover=\"hint\"、headingoffset などが入った。ほかに fetch() のリクエストボディのストリーミング、Adaptive Dark Mode、visionOS向けSpatial CSS Portalsのプレビューも含まれる。",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "CSS-Tricks、CSS random() のキャッシュ挙動を整理した解説を公開",
+      "summary": "CSS-TricksがCSSの random() 関数における「キャッシュ」（同じ乱数の使い回し）の仕組みを整理した記事を公開した。既定では要素ごと・プロパティごとに別の値が出る一方、element-scoped では1要素内の全 random() が同じ値を共有し、property-scoped では同一プロパティが全要素で同じ値になる。dashed-ident で名前を付けると別コンポーネント間でも値を共有でき、カスタムプロパティでは宣言時ではなく var() の使用箇所で評価される点が落とし穴として紹介されている。",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Vite v8.4.3 公開 Rolldownビルドで chunkImportMap.include に対応",
+      "summary": "Viteがv8.4.3をリリースし、Rolldownビルドでの chunkImportMap.include サポートと、globのパースエラーが該当引数を指し示す改善を追加した。バグ修正としてインラインのチャンクimport mapのエスケープ、?url 付きCSSへのプラグイン変換の適用、emitされたアセットURLでのクエリ/ハッシュ保持、アクセス不能プロセスが保持する古いコマンドロックの解消などが入っている。あわせて create-vite@9.4.1 も公開された。",
+      "url": "https://github.com/vitejs/vite/releases",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.18 公開 静的生成エクスポートワーカーの構成を簡素化",
+      "summary": "Next.jsのcanaryリリース v16.6.0-canary.18 が公開された。静的生成のエクスポートワーカーのセットアップを簡素化し、Jestのテストファイルをトレース対象に加えている。内部的にはTurbo-tasksバックエンドのセルデータの保持方法も更新された。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Angular 22.4.0-next.1 公開 Routerに componentLoadStrategy、Signal Formsのselectに数値バインディング",
+      "summary": "Angularのプレリリース 22.4.0-next.1 が公開された。RouterConfigOptions にコンポーネントの読み込み方法を指定する componentLoadStrategy オプションが追加され、Signal Forms では <select> の数値バインディングに対応した。コアではリソースの再読み込みやストリーミングリソースの不具合修正、TracingSnapshotのリーク修正に加え、ハイドレーションを使わないリソースから TransferState をツリーシェイクする性能改善も入っている。",
+      "url": "https://github.com/angular/angular/releases",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    }
+  ]
+}

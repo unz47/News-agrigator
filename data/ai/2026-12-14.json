@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、デスクトップ操作エージェント「Skydive」を発表 従来のComputer Useより10倍以上高速",
+      "summary": "OpenAIはmacOS版ChatGPTアプリに、音声やテキストの指示でPCを操作させる新インターフェース「Skydive」を公開した。スクリーンショットの繰り返し取得ではなく画面の連続映像を見ながら操作し、応答速度は既定ティアで17倍、最速ティアで26倍に高速化。OSWorld 2.1ベンチマークでは同等の精度のままタスク所要時間が約11分から約2分に短縮したという。Proユーザー（EEA・英国・スイスを除く）とBusiness Premiumに展開中で、Windows対応も予定している。",
+      "url": "https://openai.com/index/meet-skydive/",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "OpenAI、「超知能時代に人間の理解を保つ」方針を公表 RSIチームを「Research Intelligence」に改称",
+      "summary": "OpenAIのアラインメント責任者Kai Chen氏が、AIの恩恵には科学的発見や物質的繁栄だけでなく「人間の理解と主体性の保全」を含めるべきだとする文書を公開した。弱い監督下での学習、モデルの可読性、検証可能性のギャップを測るベンチマーク、セーフティケースによる人間の説明責任などを取り組みとして挙げている。あわせて、完全な再帰的自己改善は追求しないとして「RSI」チームを「Research Intelligence」に改称したことも明らかにした。",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "OpenAI寄稿「保険はAIガバナンスの答えか」 第三者評価の実効性を保険市場で担保する構想",
+      "summary": "OpenAIのDean Ball氏が、フロンティアAIの第三者評価をどう実効性あるものにするかを論じた記事を公開した。FDA型の政府認可制はイノベーションを阻害し規制の虜を招く一方、助言に留まる評価は無力だとして、損失を自ら負う保険会社によるリスク価格付けを中間解として提案している。まず社内デプロイにおける「制御喪失」から保険を始め、引受審査でテスト体制・インフラのセキュリティ・アラインメント・監視を評価する案を示す一方、悪用や労働市場への影響はカバーできず補完的な規制が必要だとしている。",
+      "url": "https://openai.com/index/is-insurance-the-answer/",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Claude、エンタープライズ管理者向けPlugins APIを一般提供 組織設定に「Home」を追加",
+      "summary": "Anthropicは12月14日の更新で、組織設定に次に行うべき設定をまとめた「Home」ページを追加し、エンタープライズ管理者向けのPlugins APIを一般提供（GA）に移行した。管理者が有効化するモデルルーター「Auto」もベータとして提供されている。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Claude、チャットのプロジェクト移動とモバイルのホーム画面ウィジェット作成をベータ提供",
+      "summary": "同じ12月14日の更新で、既存のチャットをプロジェクトへ移動できる機能がベータ提供された。またモバイルアプリでは、Claudeにホーム画面ウィジェットを作らせる機能がベータとして追加されている。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.347 公開 /eval-builder と /desktop を追加、ホームディレクトリの rm を拒否",
+      "summary": "Claude Code 2.1.347 がリリースされ、過去のプルリクエストに対して /code-review を検証できる /eval-builder（有料プランのベータ）と、セッションをClaude Desktopへ引き継ぐ /desktop・claude --desktop が追加された。macOS・Linux・WSLではホームフォルダやディスク全体、トップレベルのシステムフォルダに対する rm をスクリプト経由でも拒否するチェックが入る。破壊的変更として、CLAUDE_CONFIG_DIR 設定時に ~/.claude の指示を読み込まなくなり、Bash(rm *) のような許可ルールが xargs 経由のコマンドをカバーしなくなった。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.126 が正式リリース GPT-6.3 Astra をモデル選択に追加",
+      "summary": "GitHub Copilot CLI の v1.0.126 が安定版として公開された。モデルピッカーに GPT-6.3 Astra が加わり、reasoningSummary 設定が利用できる。アカウント単位のリクエスト上限に達した際はモデルを自動切り替えせず待機を促す挙動に変更され、Windows・macOSのサンドボックス修正（PowerShell 5.1コマンドの復旧を含む）、停止したMCPツール呼び出しのタイムアウト追加も入っている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.127-0（プレリリース）公開 ACPセッションで読み取り専用コマンドも確認を要求",
+      "summary": "GitHub Copilot CLI のプレリリース v1.0.127-0 が公開された。手動パーミッションモードでは、ACPセッションがルールやクライアント側のオプトインで許可されていない限り、読み取り専用のシェルコマンドでも実行前に確認するようになった。スケジュール実行とクォータリセット時刻のタイムゾーン規則を更新し、Windowsの改行を含むファイルでの部分行編集時の空白保持も修正されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Claude Code、VS Code のターミナル出力を読めるように ビルド失敗を貼り付けずに相談可能",
+      "summary": "Anthropicの更新情報によると、Claude Code が VS Code のターミナルを読み取れるようになった。ビルドやテストが失敗した際に、出力をコピー＆ペーストせずそのまま原因を尋ねられる。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    },
+    {
+      "title": "Gemini CLI ナイトリー 20261214 公開 シェルのコメント・行継続の解析をbashの語境界に合わせて修正",
+      "summary": "Gemini CLI のナイトリービルド v0.75.0-nightly.20261214 が公開された。コアの修正として、シェルのコメントおよび行継続の解析をbashの語境界の扱いに合わせるよう変更している。誤った箇所でコメント扱いされていたコマンドの解釈ずれが解消される。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-12-14T23:15:08Z"
+    }
+  ]
+}
