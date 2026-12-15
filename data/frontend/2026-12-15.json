@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js 2026年12月セキュリティリリース公開 v16.5.2 / v15.5.31 で高深刻度6件を修正",
+      "summary": "Next.jsの定例セキュリティリリースが公開され、Active LTSのv16.5.2とMaintenance LTSのv15.5.31で8件の脆弱性が修正された。Server Actionのリダイレクト連鎖によるプラットフォーム資格情報の漏えい、安全でないdistDir設定によるServer Action暗号鍵の露出、ストリーミングRoute HandlerのHEADリクエストによるDoS、App RouterのクロスオリジンLinkプリフェッチ経由のXSSなど6件が高深刻度。あわせて、Proxy(ミドルウェア)のバイパスは今後「脆弱性」ではなく通常のバグとして扱う方針が示された。",
+      "url": "https://nextjs.org/blog/december-2026-security-release",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Vite v8.4.4 公開 worker設定や/publicインポートのエラー位置を明確化",
+      "summary": "Viteのパッチリリースv8.4.4が公開された。worker設定や/publicからのインポートで発生するエラーのソース位置がより正確に表示されるようになったほか、bundledモードでのアセット監視、bundled devでのフォールバックページの競合、ネイティブimport globプラグインのソースマップに関する不具合が修正されている。Rolldown関連の依存関係も更新された。",
+      "url": "https://github.com/vitejs/vite/releases",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Astro 7.5.2 公開 CSP有効時にインラインhydrationのアイランドが動かない問題を修正",
+      "summary": "Astro 7.5.2が公開され、security.cspを有効にすると@astrojs/solid-jsなどインラインhydrationスクリプトを使うアイランドがハイドレートされない不具合が修正された。navigator.connectionがnullのブラウザでプリフェッチがTypeErrorになる問題、リダイレクトが多い場合のビルド遅延、memoryCache()での重複バックグラウンド再検証も修正されている。同日に@astrojs/vercel@12.0.2やnode@11.2.1などアダプタ各種も更新された。",
+      "url": "https://github.com/withastro/astro/releases",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Svelte 5.61.1 公開 awaitプロップを伴う{#each}の描画を修正しバンドルサイズも削減",
+      "summary": "Svelte 5.61.1が公開され、awaitされたプロップやスニペット引数を持つ{#each}で新しく挿入された項目が正しく描画されない不具合が修正された。エラーバウンダリの派生値が所有者の破棄後にチェックされる問題も解消されている。さらにexperimental.asyncを使わないアプリからはforkとbatchの管理コードが取り除かれ、バンドルサイズが小さくなった。",
+      "url": "https://github.com/sveltejs/svelte/releases",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Biome v2.6.11 公開 nurseryに新ルールを追加しnoImportCyclesを高速化",
+      "summary": "Rust製のLint/フォーマッタBiomeのv2.6.11が公開された。nurseryにnoUnsafeMemberAccess、useAwaitInsteadOfThen、useSetHasなどのルールが追加され、循環インポートを検出するnoImportCyclesの処理も高速化された。Promiseを返す設定ファイルでbiome migrateが失敗する問題や、型エイリアスの整形、文が連結されたり誤ったコードが挿入されたりする不具合も修正されている。",
+      "url": "https://github.com/biomejs/biome/releases",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.348 公開 UserPromptSubmitフックが画像・ドキュメントを受け取れるように",
+      "summary": "Claude Code 2.1.348が公開され、UserPromptSubmitフックがプロンプトに添付された画像やドキュメントを画像ごとのファイルパス付きで受け取れるようになった。フルスクリーンモードにShift+Leftでのテキスト選択開始とCtrl+]でのカーソル位置のリンク表示が加わり、壊れた~/.claude.jsonを最新のバックアップから復元する環境変数も追加されている。あわせてMEMORY.mdが厳格な指示として扱われなくなり、確実に守らせたいルールはCLAUDE.mdに書く方針へ変更された。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Claude、Claude Codeの音声会話をベータ提供 SSHセッションは一般提供に",
+      "summary": "Anthropicは12月15日付の更新で、WebとデスクトップでClaude Codeと音声で会話できる機能をPro/Max/Ultra/Team向けにベータ提供した。Claude DesktopのSSHセッションは一般提供となり、自分で管理するリモートマシン上でClaude Codeを動かせる。さらにClaude CodeがMCPサーバーからのイベントに反応できる「MCP events」もベータで追加され、フィードバックを募集している。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.127 公開 ACPセッションの読み取り専用コマンドも承認を要求",
+      "summary": "GitHub Copilot CLI 1.0.127が公開され、GPTのホステッドツール検索がMCPツールを読み込んだ後にコンテキスト使用量が過大に見積もられる問題が修正された。手動パーミッションモードのACPセッションでは、ルールで承認されているかクライアントがオプトインしない限り、読み取り専用のシェルコマンドでも実行前に確認を求めるようになった。行の一部を編集する際に周囲の空白(Windows改行を含む)を保持する修正や、スケジュール実行のタイムゾーン規則の更新も含まれる。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Kiro IDE 1.7.43 公開 dev container設定の検出で「Reopen in Container」を提案",
+      "summary": "Kiroのdev container設定がフォルダに追加されると「Reopen in Container」を促すプロンプトが表示されるIDE 1.7.43が公開された。Memoriesビューにすべてのメモリが一覧表示されるようになったほか、MCPツール呼び出しの時間制限と、ステアリングファイルのサイズ警告を無効にする設定が追加されている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    },
+    {
+      "title": "Kiro CLI 3.10.3 公開 postToolUseフックが所見をモデルに返せるように",
+      "summary": "Kiro CLI 3.10.3では、V3セッションのpostToolUseフックが検出した所見をモデルに送り返せるようになり、連続するサブエージェント呼び出しが並列実行されるようになった。ルートディレクトリやホームディレクトリに対する再帰的な削除は拒否される安全対策も加わっている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-15T23:13:47Z"
+    }
+  ]
+}
