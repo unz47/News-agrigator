@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Nuxt 5.0.0-alpha.0 公開 Nitroを同梱せず単一Viteビルドへ、型付きルートが既定に",
+      "summary": "12月15日、Nuxt 5の最初のアルファが公開された。Nitroが本体同梱ではなくなりプロジェクト側で `nitro`（v3）か `nitropack`（v2）を入れて選ぶ方式になり、Nitro v2のサーバーコードを動かすための `nitroLegacy: true` 互換レイヤーも用意された。クライアントとサーバーはVite Environment APIで1回のビルドにまとめられ `vite-node` が廃止、`$fetch`・`useFetch`・型付きページが既定で有効になり、ページルートはビルド時に確定して本番の未一致パスは早期に404を返す。Nuxt 4は5.0.0安定版の公開から1年間サポートされる。",
+      "url": "https://github.com/nuxt/nuxt/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.23 公開 @next/mcpを再公開、リポジトリのLintをOxlintへ移行",
+      "summary": "12月16日公開のcanary.23では `@next/mcp` が再びパブリック化されデプロイテストも再有効化された。Turbopackがコンパイル中に削除された開発用ルートを公開してしまう問題と、開発時のバックグラウンド検証レンダーで `after()` のコールバックが走る問題を修正。あわせてリポジトリのLintがOxlintに移行し、`create-next-app` はESLintを有効にしない限りTypeScript 7を使うようになった。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.22 公開 webpackからTurbopackへの移行ドキュメントを追加",
+      "summary": "同じく12月16日のcanary.22では、webpackからTurbopackへの移行ガイドがドキュメントに追加された。あわせて、スコープホイスティングされたモジュールを `require()` が早すぎるタイミングで評価してしまうTurbopackの不具合が修正されている。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Storybook v11.0.7 公開 セットアップや起動を storybook.lock に記録",
+      "summary": "12月16日公開のStorybook 11.0.7では、セットアップ・アップグレード・起動の履歴を `storybook.lock` に記録するようになり、エージェントがこのファイルを直接書かないようスクリプトで指示する仕組みも入った。Docgenは直接のpropsに加えて継承したインターフェースやジェネリック型引数もドキュメント化できるようになり、Vitestアドオンではテスト実行ツールからstory globalsとpropsが削除された。",
+      "url": "https://github.com/storybookjs/storybook/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Storybook v11.0.6 公開 Docgenの既定変更でモノレポの開発サーバーメモリが4.4GBから1.5GBに",
+      "summary": "12月15日公開の11.0.6では、DocgenがTypeScriptのプログラムをstoriesとpreviewから構築する方式を既定にしたことで、モノレポでの開発サーバーのメモリ使用量が4.4GBから1.5GBへ削減された。CLIの `init` はJavaScriptプロジェクトに `main.js` ではなく `main.mjs` を生成するようになり、Vite／Vitestではコンポーネントテスト変換時のソースマップ欠落も修正されている。MCPアドオンのMCP Appsサポートは削除された。",
+      "url": "https://github.com/storybookjs/storybook/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.349 公開 MCPサーバーからのイベント受信をベータ提供、同時サブエージェント上限を64に",
+      "summary": "Claude Code 2.1.349では、MCPサーバーからイベントを受け取るオプトインベータ（Pro/Max/Ultra）と、Claude APIドキュメントを検索する組み込みプラグイン「Claude Platform」が追加された。Web検索を実行・要約するモデルを選べる `CLAUDE_CODE_WEB_SEARCH_MODEL` も新設され、同時実行サブエージェントの既定上限が20から64（メモリ4GB以下では32）に引き上げられた。サンドボックスのネットワーク制御も変更され、許可外サイトは即座に失敗したうえでターン終了後にカード形式で許可を尋ねる方式になった。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Claude Code 2.1.350 公開 全般的な不具合修正と安定性の改善",
+      "summary": "2.1.350は機能追加のない保守リリースで、全般的なバグ修正と信頼性の改善が入っている。直前の2.1.349が大量の変更を含む大型リリースだったため、その後追いの位置づけとなる。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.128 公開 Agent Plugins 1.1対応と音声ファイル添付に対応",
+      "summary": "12月16日リリースの1.0.128では、ポータブルなフックとスキル、MCPプロファイル／拡張を含むAgent Plugins 1.1がサポートされた。GPT-6.3 Astra利用時にWAV・MP3・M4A・WebM・Ogg形式の音声をプロンプトへ添付できるようになり、組織は新規セッションでユーザーの保存済みモデルを組織既定より優先させる設定が可能になった。現在のモデルが廃止・無効化された場合は利用可能なモデルへ自動で切り替わる。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.129-0（プレリリース）公開 MCPサンドボックス有効時はComputer Useを既定で無効に",
+      "summary": "同日公開のプレリリース1.0.129-0では、MCPサンドボックスを有効にしている場合に組み込みのComputer Useが既定でオフになり、サンドボックス外で動かすためのオプトイン設定 `sandbox.computerUseBypass` が追加された。SSOがConnectorsを全面的にブロックしている場合にはGitHubトークンの認可方法を案内し、認証情報の更新後に再接続するようになった。コード検索のインデックス作成も必要なときだけ要求される。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Kiro CLI 3.11.1 公開 MCP Appビューでツール独自のUIをブラウザから開けるように",
+      "summary": "12月16日公開のKiro CLI 3.11.1では、ツール自身のインターフェースをブラウザで開く「MCP App views」が追加され、`Alt+O` で呼び出せる。フックからのメッセージがチャットに表示されるようになり、`kiro-cli diagnostic` と `kiro-cli issue` の出力に認証情報が含まれないよう修正された。データベースのロックエラー、LinuxでのCPU負荷、デタッチされたサーバーがセッション終了時に止まってしまう問題も解消されている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Anthropic、Armと「Model Hardware Standard」を推進 AIハードウェアの共通基盤づくりへ",
+      "summary": "Anthropicが12月16日、Armとの協業によりモデルとハードウェアの接続仕様を標準化する「Model Hardware Standard」を前進させると発表した。モデル提供者とシリコン側の間で共通の前提を定めることで、推論基盤の移植性と効率を高める狙い。",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Claude Platform、OpenTelemetryをGA化 Rust SDKもパブリックベータに",
+      "summary": "12月16日のClaude changelogで、Claude PlatformのOpenTelemetry対応が一般提供となり、既存の監視基盤でClaudeへのリクエストをトレースできるようになった。あわせてClaude APIのRust SDKが型付きのリクエスト／レスポンス付きでパブリックベータ公開され、プラグインにClaudeアカウントでサインインできるベータ機能も追加された。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "Claude for PowerPointがGA、MCPトンネルもEnterpriseで一般提供に",
+      "summary": "同じく12月16日、Claude for PowerPointが一般提供となり、複数スライドをまとめて生成することで資料全体が早く返るようになった。Claude Enterprise向けにはプライベートネットワーク内のMCPサーバーへ接続できる「MCPトンネル」が一般提供され、Microsoft 365版Claudeのセキュリティ統制をセキュリティセンターから確認できるようになった。Claude for Wordでは相手方の修正を1つのリストで一括承認・却下できるレッドライン機能も加わった。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "OpenAI、セルフサービスのファインチューニングAPIを終了 Admin APIにWebhook管理を追加",
+      "summary": "OpenAIのAPIチェンジログによると、12月15日にセルフサービス型のファインチューニングAPIが停止され、新規ジョブの作成とジョブ履歴の取得ができなくなった。既存のファインチューニング済みモデルは `GET /v1/models` で確認でき、ベースモデルが停止するまで推論には使い続けられる。同日、Admin APIにWebhookイベント種別の一覧取得・エンドポイント作成・テスト送信の各エンドポイントが追加された。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    },
+    {
+      "title": "LiteLLM v1.114.0 公開 OpenAI・Bedrock・Azure・Vertexの請求額と支出を突き合わせ可能に",
+      "summary": "12月16日公開のLiteLLM v1.114.0は660件のPRを含む大型リリースで、各クラウドの請求書と記録された支出を突き合わせるスペンド照合、フォールバック用の `stream_ttft_timeout` 設定、Lyceumの標準プロバイダー化、Postgresのコネクション枯渇の修正などが入った。Messages APIのadaptive thinkingが既定でより高いeffortになり出力課金が増えるため、既定effortの明示が推奨されている。インストール時は `litellm[proxy]==1.114.0` を指定しないとプロキシが起動しない点にも注意が必要。",
+      "url": "https://github.com/BerriAI/litellm/releases",
+      "collectedAt": "2026-12-16T23:16:39Z"
+    }
+  ]
+}
