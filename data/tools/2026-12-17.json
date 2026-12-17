@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.352 公開 スタック済みブランチの /code-review やMCPツール引数単位の許可ルールを追加",
+      "summary": "12月17日に公開された Claude Code 2.1.352 は約150項目に及ぶ大型リリース。ブランチのスタック全体をレビューする /code-review オプション、MCPツールの個別パラメータに対する deny/ask ルール、複数リポジトリ用の /diff タブ、Google Cloudでのfast mode、/claude-api スキルのRust対応などが加わった。auto modeは ask ルールがあっても一部の再帰削除をブロックするようになり、Artifactのアップロード上限は32MiBに拡大、実験的な CLAUDE_CODE_ENABLE_XAA は削除された。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Kiro CLI 3.12.0 公開 複数セッションをタブ・分割ペインで並べる「kmux」とテーマ機能を追加",
+      "summary": "Kiroは12月17日、CLI 3.12.0を公開した。kiro-cli kmux で複数のローカルセッションをタブと分割ペインで並行管理でき、サイドバーがどのセッションに対応が必要かを示す。--resume で直近のプロジェクト作業を開き直せるほか、/theme でDefault／Classicの外観と配色を選べ、独自テーマファイルも作成できる。MCPサーバー、フック、ターミナル挙動、ファイル処理の改善も含む。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "OpenAI Codex CLI 0.179.0 公開 サイドバー一括非表示やVim風のトランスクリプト操作を追加",
+      "summary": "12月17日公開の Codex CLI 0.179.0 では、Ctrl+X→o で両サイドバーを隠して下書きを保ったまま会話に集中できる機能、トランスクリプトのコピー用Vim風モーション、Cloudタスクのピン留め、サイドバーからのファイルオープン／ファイルマネージャ表示などが入った。サンドボックス外でのコマンド再試行に別途承認を要求する修正や、Linux ARM64向けの静的リンク版ripgrep同梱、起動時間短縮とHTTP接続の再利用も含まれる。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.129-3（プレリリース）公開 同一リポジトリで使うフォルダ権限を保存可能に",
+      "summary": "12月17日公開のプレリリース 1.0.129-3 では、同じリポジトリでの以降のセッションにフォルダへのアクセス許可を保存でき、/add-dir・/list-dirs・/remove-dir で管理できるようになった。copilot sessions list の表示改善と --local 一覧の高速化、サンドボックスがホストをブロックした際のメッセージ明確化、skillのフロントマター処理やAnthropicのプロンプトキャッシュ周りの修正も入っている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Visual Studio Code 1.151 公開 GitHub environments がGAに、定期エージェントタスクの Automations もプレビュー",
+      "summary": "12月15日公開の VS Code 1.151 では GitHub environments が一般提供となり、開発マシンを共有して GitHub Mobile など別端末からエージェントセッションを継続できるようになった（ホストはオンライン必須）。共有環境上で定期的なエージェントタスクを管理する Automations がプレビュー提供され、クライアント未接続でもスケジュール実行できる。Docker不要でApple siliconのDev Containersを動かす Apple container（実験的）、プランナーから実装者へ会話を引き継ぐ Custom agent handoffs（実験的）、Rust製diffアルゴリズムの既定化なども入った。",
+      "url": "https://code.visualstudio.com/updates",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    }
+  ]
+}

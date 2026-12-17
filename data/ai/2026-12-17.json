@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Anthropic、Claudeが生成した科学的仮説のカタログ「Claude Conjectures」を公開 最大1億ドルの検証助成も",
+      "summary": "Anthropicは12月17日、分子生物学チームがClaudeエージェント群を約2か月間走らせて公開ゲノム・タンパク質構造データを解析し、数万件の発見候補から数百件を厳選した「conjecture（仮説）」のオープンカタログを公開した。4文字や8文字単位で読む遺伝暗号、見落とされていたヒト脳の遺伝子、天然の遺伝子エディターなどが含まれ、同社自身もRNA誘導型DNA切断酵素「FRIDGE」など4件に予備的な実験的裏付けを得たとしている。検証を行う研究者向けに最大1億ドルの助成（1件あたり現金12万ドル＋Claudeクレジット10万ドル）を用意し、成果は6か月以内にネガティブ結果も含めて公開することを条件とする。",
+      "url": "https://www.anthropic.com/conjectures",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Claude Data の認証済みクエリとライブ共有がGA、Enterprise向け Smart Reports MCP もベータ提供",
+      "summary": "Anthropicは12月17日、Claude Data の「認証済みクエリ（certified queries）」とライブ共有をベータから一般提供に移行した。あわせてEnterprise管理者が自組織のClaude利用状況をチャットで質問できる Smart Reports MCP をベータで公開している。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Claude、デスクトップの任意アプリで使える音声入力「Quick write」をベータ提供",
+      "summary": "Claudeは12月17日、macOS・Windows・Linux（X11）で他のアプリ上でも音声入力でき、カーソル位置に直接テキストを打ち込む「Quick write dictation」をベータ公開した。Claudeのウィンドウを離れずにメールやエディタへ口述入力できるようになる。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Claude、Enterprise Frontier Safeguards でゼロデータリテンションをベータ提供",
+      "summary": "Anthropicは12月17日、Claude上でサービスを構築する企業が、対象となる顧客に対してゼロデータリテンション（データを保持しない運用）を提供できるオプションをベータで追加した。規制産業など、データ保持を許容できない顧客への提供を想定している。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "OpenAI、Agents API（パブリックベータ）に「アウトカム」評価を追加 別の評価器が成果物を検証",
+      "summary": "OpenAIはAgents APIに、エージェントの成果物を別の評価器にチェックさせる「outcome」の指定を追加した。max_iterations を2に設定するとエージェントは1回だけ修正の機会を得る仕組みで、自動的な品質ゲートをAPI側で組める。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    }
+  ]
+}

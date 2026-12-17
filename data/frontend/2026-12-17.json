@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js、Next.js 17 で webpack サポートを廃止すると予告 Turbopack一本化へ",
+      "summary": "Vercelは12月16日、2027年初頭のNext.js 17でwebpackサポートを削除し、Turbopackを唯一のバンドラにすると発表した。直近1か月のNext.js 16ワークロードでは本番ビルドの90.4%、開発セッションの91.0%が既にTurbopackで動いており、ビルド時間は4コアで約70%、30コアで最大85%短縮されたという。移行猶予としてNext.js 16 LTSの保守をNext.js 17リリース後18か月（2028年後半まで）に延長し、Turbopack移行ガイドも公開している。",
+      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Next.js 16.5.3 公開 LTSラインに @next/mcp の再公開と webpack 向け Turbopack 移行ガイドをバックポート",
+      "summary": "12月17日に安定版の Next.js 16.5.3 が公開された。canary で行われた @next/mcp の再公開とデプロイテストの再有効化、webpack 設定向けTurbopack移行ガイドの追加が [lts-active] タグ付きで取り込まれている。保留中のcanary変更をすべて含むものではなく、バグ修正のバックポート中心のリリースとされる。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Safari Technology Preview 259 公開 fetchLater() や stretch()・fit-content() サイズ指定に対応",
+      "summary": "WebKitは12月17日、Safari Technology Preview 259のリリースノートを公開した。CSSでは AccentColor システムカラー、indexed env()、印刷用の @page マージンのパーセント指定、page プロパティ、stretch()/fit-content() のサイズ指定、d プロパティに対応し、Grid Lanes にも self-alignment が加わった。Web APIではページを閉じた時や一定時間後に送る fetchLater() と CustomEffect、メディアでは audio/video の loading 属性による遅延読み込みと8bit超の映像を含む WebCodecs 拡張が入っている。",
+      "url": "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "Angular 22.3.4 / 22.4.0-next.2 公開 Signal Formsのバリデーションとルーターのエラー境界を修正",
+      "summary": "12月16〜17日にAngular 22.3.4と22.4.0-next.2が公開された。Signal Formsでは SignalFormControl が兄弟コントロールの touched/dirty をリセットしない修正、NaNや不正な日付を無視する min/max メタデータのマージ、非有限値でのバリデーションスキップなどが入った。ルーターでは親ルート再利用時に子のエラーをエラー境界が捕捉するよう修正され、22.4.0-next.2 ではナビゲーション中断後の認識・プリロード停止も加わっている。",
+      "url": "https://github.com/angular/angular/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    },
+    {
+      "title": "CSS-Tricks、アニメーションタイムラインで作る「作り替え可能な」スクロールテリング解説を公開",
+      "summary": "CSS-Tricksは12月16日、JavaScriptに頼らずCSSのスクロール駆動アニメーション（animation-timeline）だけでスクロールテリングを組む手法の記事を公開した。コンテンツと演出を分離して後から差し替えやすい構成にする考え方を、実装例とともに解説している。",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "collectedAt": "2026-12-17T23:16:57Z"
+    }
+  ]
+}
