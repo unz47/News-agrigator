@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.353 公開 MCPサーバー由来のSkillsがGA、ブロック時の新ショートカットも",
+      "summary": "Claude Code 2.1.353では、MCPサーバーから提供されるSkillsが一般提供になった。claude -p --output-format json がバックグラウンド処理で別ターンが始まった場合に前のターンの回答も含めるようになり、ブロックされたサイトやコマンドを拒否する ctrl+x d、Ghostty/kittyでの画像サムネイル表示、リンクのツールチップなどが加わった。auto modeには設定のブロックルールをモデルに見せて抵触を減らす改善、-prune と -delete を併用する find の拒否といった安全面の変更も入っている。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.129 安定版公開 リポジトリ単位のフォルダ権限保存と .copilot/ 読み込みに対応",
+      "summary": "12月18日、GitHub Copilot CLIの安定版1.0.129が公開された。/add-dir <dir> --save でリポジトリごとのフォルダアクセス許可を保存でき、/list-dirs・/remove-dir で管理できる。信頼済みワークスペースでは .copilot/ フォルダからプロジェクトのスキルとMCPサーバーを読み込み、MCPサンドボックス有効時は組み込みのComputer Useを既定で無効化する（sandbox.computerUseBypass でオプトイン可）。settings.json の記述ミス時のエラー表示も明確になった。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "Kiro Crew 0.16.0 公開 Botごとの「Soul」設定やおやすみモード、Okta/Entra IDでのサインインに対応",
+      "summary": "Kiroは12月17日、Crew 0.16.0を公開した。Botごとに話し方を決める Soul を設定でき、Do Not Disturb で一定時間通知を保留できる。Kiro Agentがダッシュボードのチャットで定型的な操作を代理承認できるほか、Okta・Entra IDなどのIdPを使った業務アカウントでのサインイン、ローカルアプリが独自のCrew API会話を保持する機能も加わった。アップグレード前の注意として、更新が夜間インストールになる点とエージェントのブラウザが既定で社内ネットワークに到達できる点が案内されている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "Kiro IDE 1.7.54 公開 Tab Autocompleteを廃止、入力中のインライン補完を終了",
+      "summary": "12月17日公開のKiro IDE 1.7.54では、Tab Autocompleteが廃止され、入力中にインライン候補が出なくなった。あわせてRHEL 8・Debian 10ホストでのRemote SSH、ワークフローレシピでのノードのインクルード、GoとRustのコードインデックスに関する不具合も修正されている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    }
+  ]
+}

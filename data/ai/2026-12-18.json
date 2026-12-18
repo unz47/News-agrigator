@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI、音声モデル「GPT-Live-1.2」公開 映像も同時に扱うフルデュプレックス対応に",
+      "summary": "OpenAIは12月18日、最も賢く自然な音声モデルとする GPT-Live-1.2 を公開した。GPT-Live-1 のフルデュプレックス音声アーキテクチャを拡張し、聞く・話す・見るを同時に処理できるため、カメラ映像や共有中のスマホ画面を見ながらの手順案内や文字の翻訳ができる。ChatGPTではPlus／Pro／Business／EnterpriseでiOS・Android向けにライブ映像と画面共有が使え、無料・GoユーザーにはGPT-Live-1.2 Quipが提供される。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "OpenAI、マーケティング業務向けの「ChatGPT for Marketing」を発表",
+      "summary": "OpenAIは12月18日、マーケティングチーム向けにChatGPTを既存ツールへ接続するMarketingプラグインを発表した。顧客調査・ブランドガイドライン・過去キャンペーンを参照させることで、企画から制作、効果測定までブランドの一貫性を保ったまま支援する。ブランドアセット管理、競合・オーディエンス調査、ランディングページや動画・広告制作、配信後の分析までをパートナープラグインでカバーする。",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "OpenAI、ChatGPTの「Intelligent UI」の実装を解説 回答ごとに専用UIを生成",
+      "summary": "OpenAIは12月18日、質問ごとに図解・比較表・計算機などの専用UIを生成する Intelligent UI の技術解説を公開した。Markdown・JSX風コンポーネント・JavaScriptを組み合わせた独自フォーマットを使い、サーバー側コンパイラがトークン到着と同時にJSプログラムへ変換、クライアントは隔離サンドボックスで実行してストリーミング中も状態を保持する。モデル生成コードはネットワークアクセスを持たず、自動レッドチームで検証したうえで、負荷試験で倍増したCPUコストも公開時には数%増まで削減したという。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "Claude Sheets・Whiteboards・MotionがGA 共同編集できる表やボード作成に対応",
+      "summary": "Anthropicは12月17日、Claude Sheets（編集可能なトラッカーや予算・財務モデルの作成）とClaude Whiteboards（共有ボードでのブレスト）を一般提供に切り替えた。チャートやテキスト・図形をアニメーション化するClaude MotionもTeam／Enterpriseプランで一般提供となった。あわせてClaude Dataの認証済みクエリとライブ共有もベータを終えている。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "Claude、ブラウザタスクでのログイン保存と2段階認証コード入力に対応 プロジェクトタグもGA",
+      "summary": "Anthropicは12月18日、クラウドブラウザが保存済みログインでサイトにサインインできる機能を追加した。PINやAPIキーはチャットではなく専用の安全なフォームから入力でき、Teamプランではブラウザ操作中に2段階認証コードを見つけてユーザー承認のうえ入力することもできる。Enterprise組織向けにはプロジェクト・チャット・セッションへのタグ付けと、タグ別の支出確認が一般提供になった。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    }
+  ]
+}

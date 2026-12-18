@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Bun 1.5 公開 Bun.serve()がHTTP/2対応、gzip約5倍・Brotli最大30倍の高速化",
+      "summary": "12月18日、JavaScriptランタイムのBun 1.5.0が公開された。Bun.serve() がHTTP/2に対応し、アイドル時のサーバーCPU使用量を71〜91%削減、圧縮もgzipが約5倍・Brotliが最大30倍高速になったとされる。型定義を生成する bun build --dts と公開パッケージ向けの --library モード、Bun.diff／Bun.FetchSession／import.meta.glob／Bun.Archive のzip対応などのAPI追加、Bun.SQL・bun:sqlite・node:sqlite実装の刷新も入っている。",
+      "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "WebKit、空間写真・パノラマ向けの <img controls> を解説 visionOS 27で既定有効に",
+      "summary": "WebKitは12月18日、img要素に controls 属性を付けるだけで空間写真やパノラマを没入表示できる機能の解説記事を公開した。visionOS 2.4では実験フラグ付きだったが、visionOS 27では既定で有効になりHTML仕様にも標準化されている。srcset で没入表示用に最も大きい素材を選ばせる、picture でHEICとJPEGのフォールバックを用意する（controlsはimg側に付ける）、alt属性は必須といった実装上の注意も示されている。",
+      "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "TypeScript 7.1.2 公開 7.1系の安定版がnpmで配布開始",
+      "summary": "12月17日、microsoft/TypeScriptリポジトリでTypeScript 7.1.2がLatestとして公開された。12月4日のRC公開時には、ベータ以降で速度とメモリ使用量の改善が進んだことがアナウンスされていた。GitHubリリースページに文章の説明はなく、npm経由での配布のみが案内されている。TypeScript 7.1.2を同梱する vscode-typescript v1.1.0 も同日公開された。",
+      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.25 公開 webpack利用時に非推奨警告を表示",
+      "summary": "12月17日公開のcanary.25では、webpackバンドラを使用した際に非推奨の警告を出すようになり、webpack設定のエラーメッセージからTurbopack移行ガイドへリンクするようになった。NFTトレースでwebpackアセットパスからクエリ文字列を除去する修正、app配下の特殊ファイルで pageExtensions の優先順位を尊重する修正、Turbopackでのクライアント参照プロキシ向けRSCチャンク出力やCSS Modulesの composes の推移的な展開も入っている。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    },
+    {
+      "title": "Storybook v10.6.11 / v9.1.22 / v8.6.20 公開 storybook.lock 記録を旧系列にもバックポート",
+      "summary": "12月17日、Storybookはセットアップ・アップグレード・起動の情報を storybook.lock に記録する変更（PR #38347）を10.x・9.x・8.xの各系列にバックポートした3つのパッチを公開した。前日公開の最新版v11.0.7にも同じ変更が含まれており、エージェントがこのロックファイルをスクリプトで書き換えないよう案内する記述も追加されている。",
+      "url": "https://github.com/storybookjs/storybook/releases",
+      "collectedAt": "2026-12-18T23:16:08Z"
+    }
+  ]
+}
