@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Svelte 5.62.0 公開 use:（アクション）やclass:、レガシーモードを一斉に非推奨化しonAnimationFrameを追加",
+      "summary": "12月19日公開のsvelte@5.62.0は、`use:`アクションを`{@attach ...}`へ、`class:`ディレクティブを`class`属性へ置き換える形で非推奨化し、レガシーモード自体や`SvelteComponent`・`compatibility.componentApi`・`EventDispatcher`も非推奨とした。あわせて計算済みクラスフィールドでの`$state`/`$derived`利用と`onAnimationFrame`ライフサイクル関数が追加され、非同期バッチ評価時のエフェクトループや`{#await}`でのメモリリークなど多数の修正も入っている。",
+      "url": "https://github.com/sveltejs/svelte/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Vue 3.5.48 公開 ハイドレーション周りの不具合を集中修正、SafariのJITバグ回避も",
+      "summary": "12月18日公開のVue 3.5.48は安定版の修正リリースで、最適化された子要素のハイドレーション時にキャッシュ済みvnodeを複製する、`data-allow-mismatch`指定時にフラグメント不一致エラーを出さない、ハイドレーション後に`v-show`のdisplayを復元するなど、SSRハイドレーション関連の修正が中心となっている。runtime-coreではSafariのJITバグを回避するためディレクティブのタプル分割代入をやめる対応も入った。同日にはv3.6.0-rc.20もプレリリースされている。",
+      "url": "https://github.com/vuejs/core/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.26 公開 CIをVercelへ移行、開発ログに実時刻のタイムスタンプを追加",
+      "summary": "12月18日公開のNext.js v16.6.0-canary.26では、CIおよびlint/型チェックのジョブをVercel上へ移行する変更が入った。開発時のログに実時刻（wall-clock）のタイムスタンプが記録されるようになり、compileモードでのカスタム500アダプタ出力の不具合も修正された。Turbopack側ではECMAScript解析あたりのセル生成数を減らす最適化が含まれる。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Node.js 26.15.1「Lithium」LTS 公開 Buffer・fs・http/2の修正を多数取り込み",
+      "summary": "12月17日公開のNode.js 26.15.1（LTS、Lithium）では、BufferでBigIntの64ビットアクセサをTypedArray経由に変更し`indexOf`の探索ロジックを統合した。fsでは`fs/promises`のスタックトレース改善や再帰`mkdir()`でのEROFS報告、書き込み長が-0の場合のabort修正が入り、http/http2でもフリーソケット再利用やRST_STREAM処理の不具合が修正された。",
+      "url": "https://github.com/nodejs/node/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Node.js 27.0.0-alpha.0.4.0 公開 ルート証明書をNSS 3.134へ更新、権限設定が既定ワーカーにも伝播",
+      "summary": "同じく12月17日公開のNode.js 27系アルファでは、ルート証明書がNSS 3.134ベースへ更新された。パーミッションモデルの変更が既定のワーカーにも伝播するようになり（semver-minor）、環境変数ファイルはNode.jsのオプション経由でのみ読み込まれる挙動に変わった。JSONからコメントを除去するユーティリティも追加されている。",
+      "url": "https://github.com/nodejs/node/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    }
+  ]
+}

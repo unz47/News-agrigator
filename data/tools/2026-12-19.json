@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "opencode v2.6.5 公開 プロンプト送信ショートカットを再割り当て可能に、Google AIプランの既定をGemini Heliumへ",
+      "summary": "12月19日公開のopencode v2.6.5では、プロンプトの送信・改行ショートカットをSettings › Shortcuts › Promptから再割り当てできるようになった。デスクトップのサイドバーではプロジェクトグループ見出しにホバー／右クリック操作が追加され、セッション開始や一括操作が行える。Google AIプランのセッションは既定モデルがGemini Helium（high effort）となり、空のstopレスポンス後の継続やCode Modeの`llm()`呼び出しのステートレス化などの修正も入った。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "opencode v2.6.4 公開 セッションサイドバーが復活、統合モデルピッカーが既定に",
+      "summary": "12月18日公開のopencode v2.6.4では、タブ表示とサイドバー一覧を選べるセッションサイドバーが復活し、グループ化と並べ替えにも対応した。お気に入り・最近使用・カタログをまとめた統合モデルピッカーが既定になり、長いツール出力は中央部分を省略する形で切り詰められる。OpenCode Webの対応ブラウザが新しいSafari・iOS・Firefox・Chrome・Edgeへ拡大し、GitHub Copilotの画像モデルによる画像生成にも対応した。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Kiro CLI 3.13.0 公開 「Approve for me」の自動承認回数を設定可能に、既定は1回へ",
+      "summary": "12月18日公開のKiro CLI 3.13.0では、「Approve for me」がブロックされたステップを何回まで自動承認するかを設定できるようになり、既定値が1回に変更された。SSHやtmux経由でのターミナル出力量が削減され、チャット内通知、Microsoft Entra ID向けのMCPサインイン設定、macOS・Windowsでのサンドボックス強化も加わっている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Gemini CLI v0.76.0-nightly.20261218 公開 MCP探索のエラーで即座に失敗、ツール出力上限をUTF-8バイト基準に",
+      "summary": "12月18日公開のGemini CLIナイトリービルドでは、MCPの探索時にエラーが出た場合すぐに失敗するようになり、探索のタイムアウトが他のタイムアウトから分離された。ツール出力のバイト上限はJSONエスケープ後のUTF-8長を基準に判定されるよう変更され、Browser Agentがsettings.jsonの上書き設定を尊重するようになった。サンドボックスのコンテナ名決定でレジストリのポート指定を扱えるようにする修正も入っている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Visual Studio Code 1.151.1 公開 1.151系のセキュリティ問題を修正",
+      "summary": "12月15日公開のVS Code 1.151に続き、セキュリティ問題を修正したアップデート1.151.1が提供された。公式のアップデートページでは個別の脆弱性内容は示されておらず、1.151.1マイルストーンでクローズされたGitHub Issueへのリンクのみが案内されている。1.151本体ではGitHub environmentsのGA、定期エージェントタスクのAutomations（プレビュー）、クラウドセッションでのComputer Use（プレビュー）などが導入されている。",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Anthropic、AI研究用途へのセーフガードを拡大 次期OpusからLLM事前学習研究の支援をブロック",
+      "summary": "Anthropicは、将来のモデルがLLM構築能力を急速に高めることを抑えるため、AI研究用途のセーフガードを拡大すると発表した。次期Opusモデルからは、事前学習のデータ・トークナイザ・アーキテクチャ・最適化手法・スケーリングに関する研究依頼をブロックし、該当する依頼は旧モデルへフォールバックしたうえでブロックされたことをユーザーに明示する。加えて公開モデル側では、事前学習手法やカーネル実装の能力向上が緩やかになるよう訓練段階で調整しており、同社は「知識を制限するもので振る舞いを歪めるものではない」とし、Fable 5.2の正直さは未適用版と同等以上だったと説明している。社内の研究用モデルにはこの制限は適用されない。背景には、学習に必要な計算量を減らす「compute multiplier」が論文や人材流出で容易に拡散し取り消せないという懸念がある。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Claude Platform、MCPツールが返す画像の受け取りをベータ提供 TLS証明書はP-384鍵へ移行",
+      "summary": "Claude Platformの12月18日付リリースノートで、`mcp-client-2026-11-21` ベータヘッダを付けるとMCPツールが返した画像をClaudeが実際の画像として受け取り、`mcp_tool_result` ブロックに含めるようになった。あわせてClaude API・Console・claude.aiの証明書がP-384鍵へ移行するため、TLS 1.2でP-384未対応のクライアントはTLS 1.3の有効化が推奨される。証明書ピンニング利用者は設定の見直しが必要になる。",
+      "url": "https://platform.claude.com/docs/en/release-notes/api",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Claude Code向け「Self-hosted Agent Proxy」をベータ提供 自前ランナーから社内APIへ資格情報を渡さず接続",
+      "summary": "Anthropicは12月18日、自社管理のランナー上で動くClaude Codeセッションが社内APIやツールへ到達できるようにする「Self-hosted Agent Proxy」をベータ提供した。各サービスの資格情報をセッション側に保持させずに接続できる点が特徴で、社内システムと連携するエージェント運用のセキュリティ負荷を下げる狙いがある。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "Claude、コネクター経由のファイル転送をGA Personal Financeにプライバシーモードも追加",
+      "summary": "12月18日のClaude更新で、接続済みアプリへのファイル送信と取得を行う「File transfer with connectors」が一般提供になった。あわせてPersonal Financeに残高を隠して周囲から見えないようにするプライバシーモード（ベータ）が追加され、ブラウザタスクではPINやAPIキーをチャットではなく専用のセキュアフォームに入力できるようになった。なおauto modeは仕様変更が予告されており、2027年2月16日までにClaude製品とゲートウェイの更新が必要とされている。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    },
+    {
+      "title": "OpenAI、Live sessions APIでGPT-Live-1.2を提供開始 映像入力と新音声10種、応答タイミング制御を追加",
+      "summary": "OpenAIのAPIチェンジログ（12月18日）によると、`session.model` に `gpt-live-1.2` を指定しWebRTCのofferに映像を含めることで、音声会話中にライブ映像を扱えるようになった。中国語（標準）・スペイン語（スペイン）・トルコ語・韓国語・インド英語・エジプトアラビア語などに対応した組み込み音声10種が追加され、新設の `session.speech_eagerness`（low/medium/high）で応答開始のタイミングを調整できる。Responsesへの委譲では `include_input_audio` を有効にすると直近の発話音声を文字起こしと併せて渡せる。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "collectedAt": "2026-12-19T23:16:28Z"
+    }
+  ]
+}
