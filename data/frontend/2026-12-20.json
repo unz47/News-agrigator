@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Svelte 5.63.0 公開 $state.deep / $derived.deep を追加、ミュートなしの自動再生に警告",
+      "summary": "Svelte 5.63.0 がリリースされ、新たに `$state.deep` と `$derived.deep` が追加された。コンパイラは `<audio>`／`<video>` にミュート指定のない autoplay がある場合に警告を出すようになる。あわせてバインディングの既定値、window/document/body への `bind:focused`、ストア購読まわりなど約20件の修正とパフォーマンス改善が入った。",
+      "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.27 公開 画像の既定ピクセル上限を8192×8192に引き下げ",
+      "summary": "Next.js の最新カナリアである v16.6.0-canary.27 が公開された。画像の既定ピクセル上限が8192×8192に引き下げられ、AVIFはその4分の1になる。あわせて画像オプティマイザのキャッシュキー衝突の削減、DevTools設定ミドルウェアの競合状態の修正、定数ESMインポートのバインディング最適化、Turbopackの未使用インポート除去の拡大が入った。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Playwright v1.66.1 公開 macOSのWebKitでnavigator.languageとAccept-Languageの不一致を修正",
+      "summary": "Playwright v1.66.1 がリリースされた。macOS上のWebKitで一部ロケールの `navigator.language` が `Accept-Language` ヘッダーと食い違う問題（例: 「ja-JP」が「ja」と報告される）が修正されている。同梱ブラウザは Chromium 161.0.8219.4 / Firefox 162.0.1 / WebKit 27.2 に更新され、Dockerイメージも新しいNode.js LTSへ移行した。",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.1",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "CSS-Tricks、「CSS Anchor Positioning Guide」を公開 アンカーポジショニングの決定版ガイド",
+      "summary": "CSS-Tricks が Juan Diego Rodríguez によるCSSアンカーポジショニングの包括的ガイドを公開した。`anchor-name` / `position-anchor` / `anchor()` / `position-area` といったプロパティ群を体系的に整理し、ツールチップやポップオーバーの実装パターンをまとめている。ブラウザ実装が進むアンカーポジショニングを一通り把握したい人向けのリファレンスになっている。",
+      "url": "https://css-tricks.com/css-anchor-positioning-guide/",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    }
+  ]
+}

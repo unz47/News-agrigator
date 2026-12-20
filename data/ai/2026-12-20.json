@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Google、「Gemini Helium」を投入 「Hydrogen」からわずか5週間で後継モデル",
+      "summary": "Googleは12月18日（現地時間）、推論能力を保ちながら速度とコスト効率を高めた新モデル「Gemini Helium」を発表し、同日から開発者・企業・一般ユーザー向けにグローバル展開を始めた。API料金は100万トークンあたり入力1.50ドル／出力7.50ドルで「Gemini 4 Hydrogen」から据え置き、コンテキストウィンドウも100万トークンのまま。既定の思考レベルでHydrogenの最上位（xhigh）と同等の知能スコアを40％以上少ない出力トークンで達成するとされ、今週始まった「Gemini エージェント」でも既定モデルになる。",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Google、ローカルAI向け推論ランタイム「LiteRT」を強化 NPUで省電力化・GPUで1.6倍高速化",
+      "summary": "Googleがオンデバイス推論ランタイム「LiteRT」の新バックエンドを公開し、「Gemma 4」の動作が高速化・省電力化された。NVIDIA GPUでは最大1.6倍の高速化が報告され、NPU利用時は消費電力が大幅に下がるという。変換済みの「Gemma 4」モデルはHugging Faceの「LiteRT Community」で公開されている。",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166280.html",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "中国主導のAI協力機構「WAICO」が本格始動 加盟国へ融資・技術支援で米国に対抗",
+      "summary": "中国が提唱した人工知能の国際協力枠組み「世界人工知能協力機構（WAICO）」が12月19日に上海で初の理事会を開き、本格的に始動した。中国は加盟国への融資と技術支援を打ち出しており、米国の半導体輸出規制に対抗してグローバルサウスを取り込む狙いがあるとみられる。AIガバナンスの主導権をめぐる米中の綱引きが、国際機関のレベルに広がった形だ。",
+      "url": "https://www.jiji.com/jc/article?k=2026122000234&g=int",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Google、音楽生成AI「Lyria 4」を発表 言葉で部分編集できる\"音楽生成のNano Banana\"",
+      "summary": "Googleは12月15日、音楽生成モデル「Lyria 4」を発表した。曲全体を作り直すことなく、区間・ジャンル・個別パートを言葉で指示して編集できるのが特徴で、45秒から最長5分の楽曲を48kHzの音声で出力できる。Google Flow Music、Gemini API、Google AI Studioに順次提供され、鼻歌を元に曲を作ることもできる。",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165122.html",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Meta、音声付き動画を生成する「Muse Video 2」と「Muse Image 2」を発表",
+      "summary": "Metaは12月16日、動画生成モデル「Muse Video 2」と画像生成モデル「Muse Image 2」を同時に発表した。Muse Video 2は最大30秒の音声付き動画を生成でき、複数シーンを一括生成してつなげることで長い動画も作れる。秘書AI「Muse」にも組み込まれ、Muse Image 2はAPIで1枚あたり0.01ドルで提供される。",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2165483.html",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    }
+  ]
+}

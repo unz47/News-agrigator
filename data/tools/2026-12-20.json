@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "opencode v2.6.6 公開 GUIプラグインがWeb・リモートサーバーに対応、起動と描画を高速化",
+      "summary": "opencode v2.6.6 がリリースされ、実験的なGUIプラグインが opencode Web とリモートの `opencode serve` インスタンスでも動くようになった。サーバーごとにプラグインスコープが分かれ、バンドルファイル取得にサイズ・件数の上限や差分ダウンロードのオプションが加わっている。Mediaパネルはページングから48件ずつの無限スクロールに変わり、起動の高速化・スクロールと描画の滑らかさ改善・アイドル時のCPU/GPU使用率低下も入った。",
+      "url": "https://github.com/sst/opencode/releases/tag/v2.6.6",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Claude、フルスクリーンでのキーボード文字選択やLLMゲートウェイ経由の企業サインインに対応",
+      "summary": "12月19日のClaude変更履歴で、Claude Code のフルスクリーンモードにキーボードによる文字選択とリンクを開く操作が追加された。VS Code拡張では過去のメッセージ表示が復活し、管理者が設定するLLMゲートウェイ経由での企業アカウントサインインにも対応する。いずれも12月14〜18日の週次アップデートに続く改善となる。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "Zed v1.33.0 / v1.34.0-pre 公開 Inline Assistantを廃止、npm自動取得の実験的制御を追加",
+      "summary": "Zed の安定版 v1.33.0 とプレリリース v1.34.0-pre が公開された。v1.33.0 では npm の自動ダウンロードとコマンド実行を実験的に制御できるオプション、Project パネルでの macOS Quick Look、Markdownプレビューでの C4 など Mermaid 図の拡充、`agent.terminal_output_limit_bytes` 設定が加わった。v1.34.0-pre ではエディタとターミナルから Inline Assistant が削除され（選択して `agent: add selection to thread` を使う形に移行）、引退した OpenAI モデルも内蔵リストから除かれている。",
+      "url": "https://github.com/zed-industries/zed/releases/tag/v1.34.0-pre",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "uv 0.14.0 公開 キャッシュをコンテンツアドレス方式に、macOS/Windowsはシステム証明書を既定に",
+      "summary": "Python パッケージマネージャ uv の 0.14.0 がリリースされた。キャッシュが既定でコンテンツアドレス方式になり、同一のwheelは一度だけ保存されてハードリンクでファイルを共有できる。macOSとWindowsではシステムの証明書ストアを既定で使うようになり（Linuxは同梱ルートのまま）、インデックスが告知するファイルサイズがダウンロード上限として強制されるなど、破壊的変更を複数含む。",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    },
+    {
+      "title": "pnpm 12.30 / 12.30.1 公開 npmパッケージやcrate・aqua・gh-releaseのツールインストールに対応",
+      "summary": "pnpm 12.30 が公開され、npmパッケージやランタイム、`crate:`／`aqua:`／`gh-release:` のツールをコマンドだけリンクする形でインストールできるようになった。`pnpm add --save-tool` が加わり、設定依存関係からセキュリティパッチを配布できるほか、`pnpm permissions` にケイパビリティとステータスのフィルタが付いた。続く 12.30.1 では、SHA-256オブジェクト形式のリポジトリを使うGit依存関係が拒否される問題が修正されている。",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.30.1",
+      "collectedAt": "2026-12-20T23:18:47Z"
+    }
+  ]
+}
