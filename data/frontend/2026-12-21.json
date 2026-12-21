@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-21",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Vite v8.4.5 公開 Lightning CSS の es2026 ビルドターゲットに対応",
+      "summary": "Lightning CSS 利用時に es2026 をビルドターゲットとして指定できるようになった。エラー時にwatch結果を閉じる修正、スタイルシートのHMRでクエリフラグを保持する修正、browserフィールド解決の修正に加え、エントリチャンク探索の計算量が二乗になる問題も解消された。",
+      "url": "https://github.com/vitejs/vite/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "create-vite@9.4.2 公開 プロジェクトテンプレートが TypeScript 7.1 ベースに",
+      "summary": "Viteの公式スキャフォールドである create-vite が、生成するテンプレートの TypeScript を 7.1 に更新した。直前の 9.4.1 では Svelte の JS マウントターゲットの型修正と、es-module-lexer の非WASMフォールバック追加が行われている。",
+      "url": "https://github.com/vitejs/vite/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "Astro 7.5.3 と各アダプターを一斉リリース ビルドの不要画像やCSS欠落を修正",
+      "summary": "プリレンダーされたページが読み込んだ未使用画像が静的ビルドに含まれる問題、client:only コンポーネントのCSS欠落、ハイドレーション時のCSS重複などを修正した。experimental.incrementalBuild 向けに getCacheKey() のエクスポートを追加。同時に @astrojs/netlify 8.3.0 が onDemandRendering オプションを追加し、@astrojs/react 7.1.11 は astro dev でReactアイランドがハイドレートされるようpeer依存を調整した。",
+      "url": "https://github.com/withastro/astro/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.28 公開 next build 中にOOMで落ちた静的ワーカーから復帰",
+      "summary": "`next build` の静的生成ワーカーがOOM Killerで停止した場合に、ビルド全体を失敗させず復帰できるようになった。直前のcanary.27では画像の既定ピクセル上限を8192×8192に引き下げるなどの変更が入っている。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "TypeScript 7.1 正式リリースの詳細公開 ES2026ターゲットやContent Mappersが安定化",
+      "summary": "公式ブログが TypeScript 7.1 の内容を解説した。--target es2026 が安定化して Math.sumPrecise() や Array.fromAsync() などが利用可能になり、`import source` 構文（Source phase imports）やアンビエントモジュールでのimport attributes型指定が追加された。Vue・Astro・Svelte・CSS Modulesなど埋め込み形式を型検査できる「Content Mappers」プラグインや、typescript/sync・typescript/async などに分割された新API、WebAssembly実験対応も入り、mui-docsベンチマークは19.1秒から8.77秒に短縮した。",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    }
+  ]
+}

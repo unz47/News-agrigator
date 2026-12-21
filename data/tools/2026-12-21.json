@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.354 公開 Opus 5.6 / Sonnet 5.6 に対応し既定モデルを切り替え",
+      "summary": "100万トークンコンテキストの Claude Opus 5.6（$4/$20）と Sonnet 5.6（$2/$10）が追加され、多くのプランとプロバイダーで既定になった。保存済みの5.5選択は5.6へ移行し、エフォートはmedium開始となるため再設定が必要。Shift+Up/Downでエフォートを調整でき、サンドボックス実行時に特定パスへのアクセスを確認する `sandbox.filesystem.ask` 設定も追加された。`/usage` のトークン合計が2〜3倍に膨らむ不具合も修正されている。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.130 系公開 同梱スキルの利用と低コストな flex ティアに対応",
+      "summary": "Copilot Connector を接続すると `/workiqmcp` などの同梱スキルをCLIから使えるようになり、`--service-tier flex` でプロンプトモードのコストを抑えられる。Zed などACP対応エディタでの会話タイトル自動生成や、Copilot Fusion のタイムラインでどのモデルがどのパスを実行したかの表示も改善された。フック内のMCPツール名が `server/tool` から `server-tool` に変更されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "opencode-native 0.1.0-preview.7 公開 トランスクリプトの「Quiet」モードを追加",
+      "summary": "出力を抑える Quiet モードとアニメーション付きのアクティビティ表示が加わり、サブエージェントとバックグラウンドジョブの実行数が確認できるようになった。TypeScriptのスクリプトプラグインにも対応し、同梱サーバーは2.6.6に更新された。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "Gemini CLI v0.74.1 / v0.75.0-preview.1 公開 未クローズの untrusted タグで安全側に倒す修正",
+      "summary": "信頼できないコンテキストを囲むタグが閉じられていない場合に処理を拒否する（fail closed）修正が、安定版 v0.74.1 とプレビュー版 v0.75.0-preview.1 の双方にバックポートされた。v0.75.0-preview.0 では GoogleCredentialProvider でのHTTPS必須化、ワークスペースの .env からプロキシ・TLS系環境変数を除外、Vertexリージョン検証の追加などのセキュリティ強化が入っている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    }
+  ]
+}

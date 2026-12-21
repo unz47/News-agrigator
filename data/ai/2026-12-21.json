@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-21",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を公開 視覚・空間認識が大幅向上",
+      "summary": "Anthropicはコーディング・分析・デザイン向けの新モデル Opus 5.6 と Sonnet 5.6 を一般提供開始した。Opus 5.6 は推論の深さと自己検証が改善し、特に視覚・空間認識（シミュレーション、フロントエンド、図表読解、3Dモデル）で伸びが大きく、FrontierCode 2.0 は47.3%→57.6%、BenchCAD 2.1 は65.3%→91.4%に向上。価格は据え置き（Opus $4/$20、Sonnet $2/$10 per Mトークン）で、無料プランの既定は Sonnet 5.6 になった。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "Anthropic、Claudeの「憲法（constitution）」v2を公開 マルチエージェント協働の章を新設",
+      "summary": "2026年1月のv1を改訂した憲法v2が公開された。他のAIエージェント（Claudeの別インスタンスを含む）と自律的に協働する際の規範を定める章が新設され、不正行為への加担を拒否し人間に報告することなどが明文化された。v1の4つの価値序列は「役割」と「人格」の2領域に再編され、「corrigibility」の語は曖昧として削除、無許可の内部告発は明確に対象外とされた。",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "OpenAI、早期アクセス制度「OpenAI Voyager」を開始 第1弾モデルは「GPT-Ada」",
+      "summary": "OpenAIは企業・研究機関に新機能を先行提供するプログラム「Voyager」を発表し、第1弾として GPT-Ada を提供する。64ビットRISC-V CPUコアの設計（GDPxベンチマークで37.1、Claude Fable 5.2の15.6を上回る）、GPUカーネル最適化による推論コスト削減、PCB設計や空力最適化、予測精度の14.5%改善など、ソフトウェア以外の工学領域での成果も示された。Codex・API・パートナー経由で限定提供される。",
+      "url": "https://openai.com/index/voyager/",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "OpenAI、サイバーセキュリティ特化モデル「GPT-6.2 Cyber」を発表 Daybreak経由で提供",
+      "summary": "脆弱性の発見・エクスプロイト作成から修正パッチの適用と検証までを担うモデルで、ExploitBench Plus では82.7%のケースで任意コード実行に成功した（Gemini Titanium 63.5%、Mythos 5.2 36.5%）。ソースコードなしでバイナリやファームウェアを解析でき、ASLRやスタックカナリアを有効にしても成功率の低下は約3ポイントにとどまる。承認済みの防御側に限定する「Daybreak」プログラムで提供され、アカウント保護や高リスク行為のブロックなどの安全対策を併用する。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    },
+    {
+      "title": "Claude、3Dモデルを生成する「Claude 3D Builds」をベータ提供 Duetでもモデル選択が可能に",
+      "summary": "12月21日の更新で、作りたいものを言葉で説明するとClaudeが3Dモデルを設計し、改良・検証・出力まで行える「3D Builds」がベータ提供された。あわせてPro/Max/UltraではClaude Duetのモデルと思考エフォートを選べるようになった。Opus 5.6はデータ保持が既定で必須となり、Sonnet 5.6は思考が常時オン、構造化出力のスキーマ一致保証がなくなるなど、移行時の注意点も案内されている。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-21T23:18:20Z"
+    }
+  ]
+}
