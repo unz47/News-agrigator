@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-22",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Next.js v16.6.0-canary.31 公開 Request InsightsにOpenTelemetryのスパン記録を追加",
+      "summary": "動的ルートのマッチングやパスのデコード、クエリパラメータ正規化が最適化され、app routeの処理でのメモリ確保も削減された。Request InsightsにOpenTelemetry SDKのスパン記録、両バンドラー向けに開発時コンパイルのトレースが加わっている。Turbopack側ではPages Routerの _buildManifest.js が全ルートのチャンク一覧を繰り返し出力する問題と、空のクライアントミドルウェアマニフェストを生成する問題が修正された。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-22T23:16:57Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.30 公開 Turbopackで静的ワーカーをforkサーバー経由で起動",
+      "summary": "ビルド時の静的ワーカーがTurbopack利用時にforkサーバー経由で生成されるようになり、起動コストの削減が図られた。RSCプロキシのチャンクグループや next/dynamic のクライアントメタデータに関するTurbopackの不具合も修正されている。macOSではcanaryビルドを通すためにネイティブのクロス言語LTOが無効化された。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2026-12-22T23:16:57Z"
+    },
+    {
+      "title": "SvelteKit 3.7.0 / 3.6.0 公開 $app/forms の enhance をアタッチメントとして使えるように",
+      "summary": "12月22日に相次いでリリースされ、3.7.0では $app/forms の enhance を Svelte 5 のアタッチメントとして利用できるようになった。3.6.0ではアダプターが出力先を解決できるよう Vite の root を示す builder.root が追加され、SSR中のfetchでボディがnullのレスポンスに対し response.text() が空文字列を返すよう修正された。Safariで遅延読み込みされるiframe内でもクライアントが起動するようになっている。",
+      "url": "https://github.com/sveltejs/kit/releases",
+      "collectedAt": "2026-12-22T23:16:57Z"
+    },
+    {
+      "title": "Storybook 11.1.0 公開 TypeScript 7.1対応とサイドバー高速化、開発サーバーの省メモリ化",
+      "summary": "ReactとSvelteのdocgenがTypeScript 7.1で動作するようになり、init と upgrade コマンドがそのセットアップを行う。大規模なStorybookでサイドバーの読み込みが速くなり、開発サーバーとVitestのアイドル時のメモリ使用量も削減された。Angular 22で非同期のストーリー更新が再び描画される問題や、Web Componentsのコードスニペット形式の設定にも対応している。",
+      "url": "https://github.com/storybookjs/storybook/releases",
+      "collectedAt": "2026-12-22T23:16:57Z"
+    },
+    {
+      "title": "Biome 2.6.12 公開 nursery に13の新ルール、Svelteのストア解決やアクセシビリティ判定も改善",
+      "summary": "リンターのnurseryに noArrayReverse、noDuplicateLogicalOperands、noExcessiveNestedCalls、useAsyncPromiseFunction、useVueExpose、useSvgViewBox など13ルールが追加され、GitHub Actionsのワークフロー・ジョブ・ステップ名を検査するルールも入った。Svelteでは script module ブロックや .svelte.js/.ts 内のストア参照を noUndeclaredVariables が報告するようになり、each や snippet などブロック内の名前解決も正確になった。noAutofocus は dialog 要素や popover 属性を持つ要素での autofocus を許容するよう修正されている。",
+      "url": "https://github.com/biomejs/biome/releases",
+      "collectedAt": "2026-12-22T23:16:57Z"
+    }
+  ]
+}

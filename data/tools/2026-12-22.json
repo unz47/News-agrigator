@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-22",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "opencode v2.6.7 公開 セッションのMarkdown/JSONエクスポートとHTMLインラインプレビューを追加",
+      "summary": "デスクトップ版とWeb版でセッションの全トランスクリプトをMarkdownまたはJSONとして書き出せるようになり、Filesパネルからローカルの .html/.htm をCSS・JS・リンク付きでプレビューできるようになった。スクリーンリーダーモード(Auto/On/Off)が外観設定に加わり、思考中・停止時の音声キューにも対応する。Azure OpenAIとGoogle Vertex AIがdecision()で動作するようになり、env_secrets・idle_compaction・waitの各実験機能は削除された。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-22T23:17:15Z"
+    },
+    {
+      "title": "opencode-native 0.1.0-preview.8 公開 サブエージェントのポップアップとスクリプト停止の確認を追加",
+      "summary": "OpenCode TUIと同じサーバーを使うRust製ターミナルクライアントの新プレビュー。実行中のCode Modeスクリプトが所属セッションの下にインライン表示され、Enterで全画面のコードビューアを開ける。Ctrl+Dで子エージェントを持つスクリプトを止める際に確認を挟むようになり、深い階層のサブエージェント検出も安定した。同梱サーバーはOpenCode 2.6.7。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-22T23:17:15Z"
+    },
+    {
+      "title": "Kiro IDE / Extensions 1.7.76 公開 自動圧縮のしきい値設定と「Approve for me」の確認頻度を調整",
+      "summary": "12月22日公開のアップデートで、会話の自動コンパクションを開始するタイミングを決める kiroAgent.compaction.autoCompactionThreshold 設定が追加された。「Approve for me」が確認を求める頻度が減り、信頼していないワークスペースではユーザー定義のMCPサーバーが停止したままになる。Hooks・ワークフロー・Skillsの制御もより細かく行えるようになった。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-22T23:17:15Z"
+    },
+    {
+      "title": "Claude Code 2.1.355 / 2.1.356 公開 Opus 5.6投入直後の安定化リリース",
+      "summary": "Opus 5.6/Sonnet 5.6に対応した2.1.354の翌日となる12月22日に、2.1.355と2.1.356が相次いでリリースされた。いずれも変更点はバグ修正と信頼性の改善のみで、新モデル切り替え後のサブエージェントやバックグラウンドセッション、MCPサーバー周りの不具合解消が中心とみられる。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-22T23:17:15Z"
+    },
+    {
+      "title": "OpenAI Codex CLI、0.181.0-alpha系へ 12月22日だけで10本超のプレリリースを投入",
+      "summary": "Codex CLIは12月22日だけで 0.180.0-alpha.23 から 0.181.0-alpha.2 まで10本以上のプレリリースを公開し、次期マイナーバージョンへの移行を進めている。各リリースノートはバージョン表記のみで詳細な変更点は公開されておらず、内容はコミット差分を追う必要がある。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-22T23:17:15Z"
+    }
+  ]
+}

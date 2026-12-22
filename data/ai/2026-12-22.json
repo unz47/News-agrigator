@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-22",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Claude、プロジェクト同士がメッセージをやり取りできる機能をベータ提供",
+      "summary": "Anthropicは12月22日、Claudeのプロジェクト機能を拡張し、あるプロジェクトから別のプロジェクトへメッセージを送れるようにした。Pro・Max・Ultraプランでのベータ提供で、用途ごとに分けたプロジェクト間で文脈を引き継ぎながら作業を連携させられる。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-22T23:16:17Z"
+    },
+    {
+      "title": "Anthropic、AI自己改善への「スピードリミット」試験運用の結果を公表 能力研究への利用を98%削減",
+      "summary": "Anthropicは12月21日、最新のフロンティアモデル「Model 8」に14日間の待機期間を設け、その間は安全性研究には使えるが能力向上研究には使えないという社内方針を試験運用した結果を公開した。計算効率の研究や学習高速化、能力向上用のデータセット構築などを停止し、AIエージェントによる監視と社員の誓約で運用した結果、能力研究での利用率は前モデルの約12%に対し約0.3%と約98%減少した。同社は再帰的自己改善に人間を介在させる概念実証と位置づけ、社内方針の黒塗り版も他社・政策担当者向けに公開している。",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "collectedAt": "2026-12-22T23:16:17Z"
+    },
+    {
+      "title": "OpenAI、金融機関向け「ChatGPT for Financial Services」を大幅更新 GPT-6.3 Astraを基盤に",
+      "summary": "OpenAIは12月22日、金融推論を強化したGPT-6.3 Astraを基盤とする金融機関向けChatGPTの更新を発表した。投資銀行業務56タスクの社内評価で平均50.9%(Claude Fable 5.2は46.8%)を記録しつつタスクあたりコストを約70%削減したとし、開示資料や脚注まで前処理した金融検索インデックス、投資条件に合う企業を絞り込む「Company Screeners」、Excel・Word・PowerPointアドインの履歴やメモリ共有などを追加した。LSEG I/B/E/Sの予想データやGrataの非上場企業情報、Datasite連携も加わっている。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "collectedAt": "2026-12-22T23:16:17Z"
+    },
+    {
+      "title": "OpenAI、研究ワークロードへの「セーフティケース」義務化を公開 未公開モデルIM2の事例も開示",
+      "summary": "OpenAIは12月22日、推論を伴うすべての研究ジョブに承認済みのセーフティケースを必須とし、「Control Room」という中央システムで強制していることを明らかにした。各ケースはモデルチェックポイントの整合性、ワークロードの境界がモデルの外部流出を防げるか、望ましくない挙動を監視できるかの3点に答える構成で、未公開モデル「Internal Model 2(IM2)」のフロンティアRL学習に関する黒塗り版セーフティケースも公開した。9〜11月にはフロンティアRL・事後学習で少なくとも41件の出力停止を記録しており、業界共通のセーフティケース標準づくりと第三者評価の活用を提言している。",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "collectedAt": "2026-12-22T23:16:17Z"
+    },
+    {
+      "title": "Claude、Duetでのモデル・努力度選択やOpus 5.6の所要時間見積もり改善などを一斉投入",
+      "summary": "Anthropicは12月21日付のリリースノートで、Claude Duetでモデルと努力度(effort)を選べるようにしたほか、Opus 5.6/Sonnet 5.6が自身の作業時間をより現実的に見積もるようになったと発表した。一方でSonnet 5.6は常に思考を行う仕様となり、構造化出力はスキーマ適合を保証しなくなるなど移行時に注意が必要な変更も含まれる。Claude Code内の実験的アドバイザーは2027年1月5日から既定で無効化される。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-22T23:16:17Z"
+    }
+  ]
+}
