@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "LiteLLM v1.116.0-rc.1 公開 Google Cloud の Anthropic 管理 Claude と Claude サブスク OAuth に対応",
+      "summary": "LLMゲートウェイのLiteLLMが12月23日にv1.116.0-rc.1を公開し、563件のPR（新規91・修正302・変更31）を取り込んだ。Google Cloud上のAnthropic管理Claudeへの対応と、アカウントフェイルオーバー付きのClaudeサブスクリプションOAuth資格情報が追加されたほか、エージェント向けにコンテンツ検索対応のメモリ（ベータ）とネイティブMCPツールが入った。アップグレード前に、プロバイダーが返すコストより独自価格を優先する設定の明示など複数の対応が必要となる。",
+      "url": "https://github.com/BerriAI/litellm/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "OpenAI、GPT-Ada で「完全に編集可能な」アニメーションを制作する取り組みを公開",
+      "summary": "OpenAIは12月23日、早期アクセス制度Voyagerの第1弾モデル「GPT-Ada」がコードを書いてプロ向け3Dツールを操作し、キャラクター・環境・カメラワークを構築する取り組み「Animating worlds」を公開した。各要素が個別に編集可能なため、アーティストは後から照明や天候、造形をやり直せる。同じ3D世界をプレイ可能なゲームに転用した例も示され、OpenAIはVoyager経由での制作パートナーを募っている。",
+      "url": "https://openai.com/index/animating-worlds/",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "Claude Platform、Opus 5.6 / Sonnet 5.6 で開発者向けの挙動を変更 structured outputs のスキーマ保証を廃止",
+      "summary": "Anthropicは、Claude Opus 5.6とSonnet 5.6でAPIの挙動がいくつか変わると告知した。structured outputsはスキーマとの一致を保証しなくなり、thinkingの要約はストリーミングされず一括で届くようになる。さらにSonnet 5.6は思考（thinking）が常時有効となるため、事前推論を省く前提のリクエストを使っている開発者は切り替え前に修正が必要となる。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "Claude Code の実験的アドバイザー機能、2027年1月5日に無効化へ Academy 受講状況の Admin API も公開",
+      "summary": "AnthropicはClaude Codeの実験的な「advisor」機能について、2027年1月5日からAnthropicのAPIおよび自社アプリ経由の利用時に無効になると告知した。当面は環境変数で再有効化できる。あわせて、対象となるEnterprise組織の管理者がAdmin API経由でメンバーのClaude Academy受講登録・ステータス・修了日を取得できるようになった。",
+      "url": "https://claude.com/changelog",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "OpenAI、カナダにオフィスを開設すると発表",
+      "summary": "OpenAIは12月22日、カナダにオフィスを開設すると発表した。各国の規制当局や企業・研究機関との連携を進める拠点網の拡大が続いており、カナダ国内での採用とパートナーシップ構築を進める方針だ。",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    }
+  ]
+}

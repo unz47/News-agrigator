@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.357 公開 Opus 5.6 投入後の不具合修正と信頼性改善を継続",
+      "summary": "Claude Codeが12月23日にv2.1.357を公開した。変更点は「Bug fixes and reliability improvements」とされており、Opus 5.6 / Sonnet 5.6に対応した2.1.354以降、2.1.355・2.1.356に続く3本目の安定化リリースとなる。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "opencode-native 0.1.0-preview.9 公開 メディアビューアのギャラリーと /restart を追加、8プラットフォーム対応に",
+      "summary": "Rust製のopencodeターミナルクライアント「opencode-native」が12月23日に0.1.0-preview.9を公開した。サーバーのアセットインデックスを使うメディアビューアのギャラリー、`/restart`スラッシュコマンド、`NODE_EXTRA_CA_CERTS`のサポートが加わった。Alpine/musl Linuxや署名済みWindows ARM64を含む8プラットフォーム向けのリリースビルドを用意し、ページ単位スクロールや`@skill-id`でのスキル添付といったTUI互換の修正も入っている（同梱opencodeは2.6.7）。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "OpenAI Codex CLI、12月23日だけで0.181.0-alpha.4〜13の10本を投入",
+      "summary": "OpenAIのCodex CLIは12月23日、rust-v0.181.0-alpha.4からalpha.13までの10本のプレリリースを立て続けに公開した。前日も10本超を出しており、0.181.0に向けた高頻度の反復が続いている。各リリースのノートは「Release 0.181.0-alpha.N」のみで、変更内容はコミット差分を参照する必要がある。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "Zed v1.34.0 安定版が公開 Inline Assistantを廃止し退役したOpenAIモデルを削除",
+      "summary": "エディタのZedが12月23日にv1.34.0の安定版をリリースした（同日にv1.35.0-preも公開）。1.34系ではC/C++の補完ラベルが読み取りやすくなり、エージェントのgrepがシンボリックリンクをスキップして重複マッチを避けるようになった。zed://agent経由で取り込むプロンプトへのセーフガードも追加され、Inline Assistantの廃止と退役済みOpenAIモデルの削除が行われている。",
+      "url": "https://github.com/zed-industries/zed/releases/tag/v1.34.0",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.130-6 公開 PowerShellのパス処理やセッション並行ストリームの修正を継続",
+      "summary": "GitHub Copilot CLIが12月23日にプレリリース1.0.130-6を公開した。内容は「fixes and changes」とのみ記載されている。直前の1.0.130-5（12月22日）では、PowerShellのパス処理に起因する権限プロンプト、組み込みGitHub MCPツールとACPエディタサーバーの競合、LinuxのGNOMEプロキシ設定、1セッション内で並行するモデルリクエストのストリーミング時のクラッシュが修正されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    }
+  ]
+}

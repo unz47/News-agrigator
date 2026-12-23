@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Nuxt 5.0.0-alpha.1 公開 サーバーコンポーネント/アイランドを刷新しスループット31〜39%向上",
+      "summary": "Nuxt 5の2回目のアルファが12月23日に公開された。サーバーコンポーネントとアイランドを`<Teleport>`からHTMLコメントベースに作り直し、アイランドを含むページで31〜39%多いリクエストを処理できるようになった（移行では`nuxt-client`を`v-load-client`に置き換える）。`useCookie`は既定でプレーン文字列を読み書きする仕様に変わり、JSONは`serializer: 'json'`の指定が必要。CSP（`csp: true`、既定オフ）の組み込み対応が入り、インストールサイズもalpha.0比で39MB削減された。",
+      "url": "https://github.com/nuxt/nuxt/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "Rolldown v1.6.0 公開 ピークメモリを約9〜27%削減、標準デコレータのコンパイルにも対応",
+      "summary": "Rust製バンドラのRolldownが12月23日にv1.6.0をリリースし、ベンチマークでピークメモリ使用量を約9〜27%削減した（ビルド時間はほぼ横ばい）。`transform.target`を`es2022`などに設定すると標準デコレータと`accessor`フィールドをコンパイルするようになり、全チャンクのレンダリング後・最小化とハッシュ付与の前に走る実験的な`renderBundle`プラグインフックも追加された。エントリの外部モジュールへの`export * from`はCJS/IIFE/UMD出力で保持される破壊的変更を含む。",
+      "url": "https://github.com/rolldown/rolldown/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "@rolldown/workerd 0.1.0 公開 Cloudflare Workers などWASMスレッド非対応環境でRolldownを実行",
+      "summary": "Rolldownチームは12月23日、シングルスレッドでRolldownを動かす新パッケージ `@rolldown/workerd` を公開した。WebAssemblyのスレッドが使えないCloudflare Workersやブラウザ上のWebページといった環境が対象で、エッジやブラウザ内でのバンドル実行の道が開かれる。",
+      "url": "https://github.com/rolldown/rolldown/releases",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.33 公開 TurbopackがModule Federationのリモート読み込みに対応",
+      "summary": "12月23日公開のNext.js v16.6.0-canary.33で、TurbopackにModule Federationのリモート消費（remote consumption）が入った。サーバー性能面では`RouteModule.prepare`のメモ化や空のrewriteクローン回避、`AfterContext`の遅延初期化、`next start`でのファイルシステムルートマッチ再利用が加わっている。TypeScript 7以降では非推奨の`esModuleInterop`設定を挿入しなくなった。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.32 公開 mcpServerを安定化し /_next/mcp をループバック限定に",
+      "summary": "同じ12月23日に公開されたNext.js v16.6.0-canary.32では、`mcpServer`設定が安定化され、`/_next/mcp`エンドポイントへのアクセスがループバックのピアに限定された。ルーターサーバーでは静的アセット・静的ルートの事前インデックス化とApp Routeの直接ディスパッチが入り、サーバー起動時の処理が軽くなっている。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+      "collectedAt": "2026-12-23T23:17:32Z"
+    }
+  ]
+}
