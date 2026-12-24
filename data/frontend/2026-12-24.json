@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Vite v8.5.0-beta.0 公開 インポート属性に対応し Sass v2 サポートと renderBundle フックを追加",
+      "summary": "Viteが12月24日に v8.5.0-beta.0 を公開し、experimental.importAttributes と renderBundle フックを導入した。ビルドと依存関係の最適化に加え、バンドルしない開発モードの静的・動的インポート、dynamicImportVars、glob インポートの with オプションまでインポート属性が行き渡り、renderBuiltUrl フックも追加された。あわせて Sass v2 対応、CSSモジュールでのJS予約語クラス名の名前付きエクスポート、最適化キャッシュへの CACHEDIR.TAG 付与、WASM に対するソースフェーズインポートの推奨（.wasm?init は非推奨化）も入っている。",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.5.0-beta.0",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "Vite v8.4.6 公開 アセットURLのキャッシュやWindowsのCSS URL再ベースなどを修正",
+      "summary": "Viteは同じ12月24日に安定版の v8.4.6 も公開した。新機能はなく、アセットURLのキャッシュとエントリアセットのインライン化、バンドル済み開発モードの更新タイミング、preview.allowedHosts のマージ、WindowsでのCSS URL再ベース、開発時の require() 注入、標準デコレータ、WASMの予約語エクスポート名といった不具合の修正が中心となっている。",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "UnoCSS v66.15.0 公開 preset-wind4 に3D変形・論理スクロール・新バリアントなどを大量追加",
+      "summary": "UnoCSSが12月23日に v66.15.0 を公開し、preset-wind4 を中心に大幅な機能追加を行った。3D変形ユーティリティ、font-features、論理スクロールのエイリアス、数値指定のflex、パーセント指定のfont-stretch、perspective-none、mask-circle / mask-ellipse、duration-initial / ease-initial に加え、not-aria-* や not-supports-*、min-<breakpoint> といったバリアントが入った。ブレークポイント順やシャドウ色、divide の oklab 出力など Tailwind との挙動差も揃えられ、preset-web-fonts には providers オプションが追加されている。",
+      "url": "https://github.com/unocss/unocss/releases/tag/v66.15.0",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "Dart Sass 2.3.0 公開 空白なしで隣接する複合セレクタの記述をエラー化",
+      "summary": "Dart Sassが12月22日に 2.3.0 を公開し、[class]a のように空白を挟まず複合セレクタを並べて書く記述をエラーにした。これは Dart Sass 2.0.0 でエラー化すると告知されていたものの、見落としで警告のまま残っていた挙動を本来の仕様に揃えたもの。直前の 2.2.0 では、HSLの彩度・明度やHWBの白色度・黒色度に単位なしの値を許容するCSS準拠の緩和が入っている。",
+      "url": "https://github.com/sass/dart-sass/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "Safari Technology Preview 259 公開 CSSの stretch() / fit-content() や fetchLater() に対応",
+      "summary": "AppleがSafari Technology Preview 259 を12月17日に公開した。CSSではサイズ指定関数の stretch() と fit-content()、d プロパティ、accent-color ベースの AccentColor に対応し、グリッドレーンやフロート、line-clamp まわりのレイアウト修正が多数入っている。WebAPIでは fetchLater() をサポートし、WebCodecs の VideoFrame が10bitや4:2:2/4:4:4を扱えるようになったほか、audio / video の遅延読み込みやWebGPUのWGSL拡張、Web Inspectorの複数ノード操作も追加された。",
+      "url": "https://webkit.org/blog/17869/release-notes-for-safari-technology-preview-259/",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    }
+  ]
+}

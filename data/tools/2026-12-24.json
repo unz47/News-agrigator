@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Claude Code 2.1.358 公開 Windowsのauto modeでGit Bashのrmを追加判定",
+      "summary": "Claude Code 2.1.358 が12月24日に公開された。Windows環境で、`cd out && rm -rf *` のように削除対象がコマンド上に書き出されない Git Bash の rm について、auto mode が確認や拒否で止めずに内容を判定して扱うようになった。21日の 2.1.354 で Opus 5.6 / Sonnet 5.6 を既定モデルに切り替えて以降、355〜357と連日の安定化リリースが続いている。",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "Kiro、Claude Sonnet 5.6 を IDE・CLI・Crew・Web で実験的に利用可能に",
+      "summary": "Kiroは12月24日、Claude Sonnet 5.6 を IDE・CLI・Crew・Web の全面で実験的サポートとして追加した。コンテキストウィンドウは100万トークンで、クレジット倍率は1.3倍となる。22日の IDE 1.7.76 では「Approve for me」の確認頻度の調整や自動圧縮のしきい値設定 kiroAgent.compaction.autoCompactionThreshold の追加も行われている。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "OpenAI Codex CLI 0.180.0 安定版公開 codex exec / review の --effort 指定とMCP長時間タスクの追跡に対応",
+      "summary": "OpenAIは12月23日、Codex CLI の安定版 0.180.0 を公開した。codex exec と codex review で --effort による推論エフォート指定ができるようになり、条件を満たす workspace-write セッションは自動承認レビューが既定となる。長時間動作するMCPタスクを完了まで追跡でき、チャットからファイルリンクを分割ビューで開けるほか、/export が部分読み込みの履歴でメッセージを落とす不具合や、Windowsの外部エディタでのEnter/Backspaceの挙動も修正された。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "OpenAI Codex CLI、12月24日だけで 0.181.0-alpha.14〜19 の6本を投入",
+      "summary": "Codex CLI は安定版 0.180.0 の公開翌日にあたる12月24日、0.181.0-alpha.14 から alpha.19 まで6本のプレリリースを立て続けに公開した。各リリースページには個別の変更内容が記載されておらず、タグとコミットハッシュ、196個のビルド成果物だけが並ぶ。22日に10本超、23日にも alpha.4〜13 の10本を出しており、0.181.0系のアルファが高頻度で更新され続けている。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.130-7 / -8 公開 起動高速化とAssisted Permissionsのクレジット節約",
+      "summary": "GitHub Copilot CLI は12月24日に 1.0.130-7 と 1.0.130-8 を公開した。-7 ではパッケージキャッシュが空のときのCLI起動が速くなり、長時間セッションでの自動レビューに Assisted Permissions が使うAIクレジットを削減した。修正面では、ポリシー未キャッシュ時でも copilot mcp list / get がエンタープライズ管理プラグインのサーバーを見つけられるようにしたほか、copilot login --with-token のプロンプト入力がシグナル終了時にシェルへ漏れる問題、プロバイダーの「too many messages」エラーからの圧縮＋リトライによる復帰などに対応している。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-24T23:18:18Z"
+    }
+  ]
+}
