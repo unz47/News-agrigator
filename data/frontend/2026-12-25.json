@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Vue 3.6.0-rc.21 公開 Vaporモードのトランジションやハイドレーション周りを集中的に修正",
+      "summary": "Vue が12月25日に 3.6.0-rc.21 を公開した。runtime-vapor のバグ修正が中心で、TransitionGroup 内の vdom スロット行のアニメーション、スロットルートを持つコンポーネント離脱時のクラッシュ、v-bind/attrs からの select 値のハイドレーション、空値での disabled プレースホルダ選択などを直している。機能面ではスロットアウトレットと for フラグメントの述語を公開したほか、サーバーバンドル向けに Vapor を含まないランタイムビルドを追加した。",
+      "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.21",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "webpack 5.114.4 公開 JS最小化を1パス化しウォッチ再ビルドを高速化",
+      "summary": "webpack が12月25日に 5.114.4 を公開した。パッチのみのリリースだが性能改善が厚く、JavaScript の最小化をループ脱出・switchのbreak・インライン化まで含めて1パスで行うようにし、インポートサイクルが届かないモジュールの関数へ定数をインライン展開、ウォッチ再ビルドのモジュールグラフ再利用で速度とメモリを改善した。修正面ではCSSモジュールのクラス名が推移的な composes 変更で古くなる問題や、__webpack_public_path__ 再代入時にESM出力が解析不能になる問題などを直している。",
+      "url": "https://github.com/webpack/webpack/releases/tag/v5.114.4",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.35 公開 ルーターサーバーのプリフェッチ事前インデックス化など性能改善",
+      "summary": "Next.js が12月25日に v16.6.0-canary.35 を公開した。ルーターサーバーで不変な App Page の .rsc とセグメントのプリフェッチを事前インデックス化し、リクエストのAsyncLocalStorageとクラスベースストアを統合、Web Response/Request の遅延ファストパスとストリーム配信のまとめ処理を追加するなど、サーバー性能まわりの改善が並ぶ。Go製サーバー「Switchyard」のコード整理も進み、ハンドラ選択と route.go ワーカーへの転送を分離した。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "Chart.js 4.6.4 公開 プラグインが独自の更新モードを追加できるように",
+      "summary": "Chart.js が12月24日に 4.6.4 を公開した。プラグインやチャートタイプが独自の更新モードを登録できるようになり、型定義が複数行の凡例タイトルを受け付けるようになった。性能面ではスタック更新時に可視データセットのメタデータを再利用し、線分が多い場合に塗りつぶし境界の探索が二次関数的に遅くなる問題を解消している。アニメーション、目盛り、塗りつぶし、ツールチップ、凡例など広範囲のバグ修正も含む。",
+      "url": "https://github.com/chartjs/Chart.js/releases/tag/v4.6.4",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    }
+  ]
+}

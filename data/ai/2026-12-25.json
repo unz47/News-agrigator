@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "vLLM v0.36.0 公開 Anthropic互換 /v1/messages エンドポイントやFP8 KVキャッシュ対応を投入",
+      "summary": "LLM推論エンジン vLLM が12月25日に v0.36.0 を公開した。427名のコントリビューターによる約1055コミットを含む大型リリースで、Anthropic互換の /v1/messages エンドポイント、Hopper(SM90)でのFlashAttention 4によるFP8 KVキャッシュ、NVFP4 KVキャッシュ、新しいCAKEアテンションバックエンド、Intel XPUバックエンドなどを追加した。性能面ではGLM-5.3-Flashのデコードが約11.8〜12%、Humming WNA16線形層が最大3.4倍のスループット向上、Tritonのtop-k/top-pサンプラが約3倍高速化している。",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "LiteLLM v1.115.1 公開 Claude 5.6系のthinkingブロック起因の400エラーを修正",
+      "summary": "LLMゲートウェイの LiteLLM が12月25日に v1.115.1 を公開し、16件のPRを取り込んだ。Anthropic/AWS Bedrock で Claude がテキスト後に再度推論してツールを呼ぶ際に発生していた「Invalid signature in thinking block」400エラーや、Responses API での Claude 5.6 系マルチステップツール呼び出しの同種エラーを修正している。あわせて azure_storage ログのチーム/キー別フォルダ分け、Entra SCIM の重複エントリ回避の属性マッピング、PgBouncer 1.26.2 への更新(空パスワード拒否に注意)が入った。",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "Claude Platform、途中で止まった応答を再開できる Resumable Messages をベータ提供",
+      "summary": "Anthropic は12月22日付のAPIリリースノートで、max_tokens到達・サーバータイムアウト・pause_turn で停止した応答に対し「resumption token」を返し、ブロック一式とトークンを送り返すことで続きから再開できる Resumable Messages(ベータ)を公開した。利用には resumption-2026-10-08 ベータヘッダが必要。同日付では Claude Tag Bundle のサービス認証情報やドメイン許可/拒否をAPIから管理できる機能(Enterpriseベータ)、Enterprise利用・コストレポートで model/product/context_window が null になり得る変更も告知された。",
+      "url": "https://platform.claude.com/docs/en/release-notes/api",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "Anthropic Python SDK v2.25.0 公開 自動再開ミドルウェアとスレッドのターン再開に対応",
+      "summary": "Anthropic の Python SDK が v2.25.0 を公開し、Resumable Messages に対応した BetaAutoResumeMiddleware と、スレッドでトークンからターンを再開する機能を追加した。サーバー側の作業時間を指定する server_timeout_minutes、structured outputs 用の stop_details への schema_enforcement_failed 追加、打ち切られたブロックを表す BetaIncompleteContentBlock のストリーミング対応も入っている。beta型では stop_details が union になったため、refusal を読む前に型判定が必要になる点が注意事項として挙げられている。",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "OpenAI Python SDK v3.76.0 / v3.76.1 公開 プロジェクトのレートリミット継承状況を可視化",
+      "summary": "OpenAI の Python SDK が12月23日に v3.76.0 と v3.76.1 を公開した。v3.76.0 ではプロジェクトのレートリミットのうちどれが組織のデフォルトを継承しているかを示せるようになり、v3.76.1 ではプロジェクトのレートリミットから source フィールドを削除する修正が入った。直前の v3.75.0 ではモデルファミリー/APIソース別のコストフィルタ、保存済みリクエストIDや画像参照による画像編集、サーバー指示の429リトライに対する期限設定などが追加されている。",
+      "url": "https://github.com/openai/openai-python/releases",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    }
+  ]
+}

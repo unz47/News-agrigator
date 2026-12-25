@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "GitHub Copilot CLI 1.0.130-9 / -10 / -11 公開 起動と大規模セッション再開を高速化",
+      "summary": "GitHub Copilot CLI が12月25日だけで 1.0.130-9、-10、-11 の3本を公開した。-11 は起動後の初回応答と Windows での大規模セッション再開を高速化し、AHPホスト上のセッションがランタイム終了中に削除された場合でも /restart が後継CLIを起動するよう修正した。-10 は組み込みGitHub MCPサーバーをCopilotのリクエストとは別に認証できる COPILOT_GITHUB_MCP_TOKEN を追加し、短いWAV/MP3添付時に会話履歴をより多く保持、スキーム直後のスラッシュが1つのURLでもdenyルールが意図したホストに効くよう直している。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "OpenAI Codex CLI、0.181.0-alpha.20〜22 を12月24〜25日に投入",
+      "summary": "OpenAI の Codex CLI は12月24日深夜から25日朝にかけて 0.181.0-alpha.20、.21、.22 の3本のプレリリースを公開した。いずれもリリースページ上は「Release 0.181.0-alpha.X」とコミットへのリンクのみで個別の変更点は記載されていない。安定版は12月23日の 0.180.0 が最新で、codex exec / codex review の --effort 指定、MCPの長時間タスク追跡、Windows・Linuxのサンドボックス修正が入っている。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "Kiro Crew 0.17.0 公開 承認カードの刷新とバックグラウンドタスク一覧を追加",
+      "summary": "Kiro が12月24日に Crew 0.17.0 を公開した。承認カードはコマンド全文を1枚に表示し、Reject / Trust / Allow once に加えて信頼を保持する期間を選べるようになった。Kiro Agent チャットの長時間ツール呼び出しはバックグラウンドタスク一覧に入り、追跡や停止が可能になる。チャットごとに独立したブラウザウィンドウが割り当てられ、ファイルビューアはノートブック・CSV・PDF・Officeファイルの比較に対応、LinuxのComputer Useは追加ダウンロード不要の内蔵ドライバに切り替わった。アップグレード前に再サインインが必要になる場合があり、既定の拒否コマンドルールは標準で無効、YOLOは Settings → Security に移動している。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    },
+    {
+      "title": "pnpm 12.31.0 公開 permissions check コマンドや outdated の Age 列を追加",
+      "summary": "pnpm が12月25日に 12.31.0 を公開した。承認待ちのパーミッションを持つ依存があると失敗する pnpm permissions check を新設し、patchedDependencies.unused と permissions.unused に prune を指定して不要なパッチや古い設定を削除できるようにした。pnpm outdated --long は最新公開バージョンの Age 列を表示し、--json --long には publishedAt が加わる。セキュリティ修正としてレジストリURL内の認証情報が平文HTTPの別ホストへ送られない変更や、シェル解釈される文字を含むbinシバンをshimへコピーしない修正が入っている。",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.31.0",
+      "collectedAt": "2026-12-25T23:30:00Z"
+    }
+  ]
+}
