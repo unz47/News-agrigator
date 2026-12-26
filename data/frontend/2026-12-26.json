@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-26",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Hono v5.0.6 公開 validator()のReDoS脆弱性を修正しセキュリティ強化",
+      "summary": "軽量Webフレームワークのhonoがv5.0.6をリリースし、細工されたContent-Typeヘッダーでvalidator()の処理が二次関数的に遅くなる脆弱性(GHSA-fp85-3h2p-83r3)を修正した。あわせてmethodOverride()がHEAD/OPTIONSを書き換えないようにし、署名付きCookieはHono自身が生成する署名形式のみ受け付けるよう厳格化、SuspenseとErrorBoundaryが出力するscriptNonceもエスケープされるようになった。client・JSX・proxy・etag・aws-lambdaなど広範囲のバグ修正も含まれる。",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.6",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "Next.js v16.6.0-canary.36 公開 agentFeedback設定オプションが安定化",
+      "summary": "Next.jsのcanaryビルドv16.6.0-canary.36が公開され、agentFeedback設定オプションが安定版に昇格した。ブラウザがページを翻訳した後のルートアナウンスの不具合修正や、app routeの実行経路をprepareImplBodyへ統合するサーバー側リファクタリングも入っている。Cache Componentsやconnection()/no-storeの使い分け、use cacheの失敗キャッシュなどドキュメント更新も多数含まれる。",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "Radix UI 1.10.0 公開 FocusScope用フックやPopover.ContentのloopFocusを追加",
+      "summary": "ヘッドレスUIライブラリのRadix UIが1.10.0をリリースし、FocusScope向けのuseFocusScopeTabBoundaryフック、Popover.ContentのloopFocusプロパティ、onInertElementsAddedハンドラを持つunstable_DismissableLayer.Providerを追加した。非制御のフォームコンポーネントはフォームリセット時に現在のデフォルト値へ戻るようになり、disabledなfieldset内のコンポーネントも無効として扱われる。破壊的変更として、OneTimePasswordField.RootがautoFocusを自身の要素へ転送するようになったため、フィールドへフォーカスしたい場合は最初のInputに指定する必要がある。",
+      "url": "https://github.com/radix-ui/primitives/discussions/2479",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "tsdown v0.23.13 公開 css.neverBundleで@importを外部化できるように",
+      "summary": "Rolldownベースのライブラリ用バンドラtsdownがv0.23.13を公開し、@importを外部参照のまま残すcss.neverBundleオプションを追加した。CSS分割を無効にした場合のインポート順でのスタイル結合や、CSSチャンクのソースマップ・コンテンツハッシュの整合性修正、Vue SFCでの外部composes解決などCSS周りの修正が中心となる。tsupからの移行時にファイル名や依存オプションを維持する改善、型定義ファイルからESMシムのバナーを除去する修正も入っている。",
+      "url": "https://github.com/rolldown/tsdown/releases/tag/v0.23.13",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "TanStack Query 5.108.10 公開 useQueriesがローディングのまま止まる不具合を修正",
+      "summary": "TanStack Queryの5.108.10がリリースされ、query-core側でQueriesObserverがコンストラクタで渡されたcombine関数を即座に使うようになり、結合結果が変わらない場合はリスナーへ通知しないよう改善された。すべてのリクエストが完了してもuseQueriesがローディング状態のままになる不具合も修正されている。Vueではクエリキー変更直後のrefetchが以前のクエリを取得してしまう問題も解消された。",
+      "url": "https://github.com/TanStack/query/releases/tag/%40tanstack/react-query%405.108.10",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    }
+  ]
+}

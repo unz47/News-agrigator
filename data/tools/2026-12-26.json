@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "MCP Inspector 2.21.0 公開 Server Card対応とセキュリティ修正3件を投入",
+      "summary": "MCPサーバーのデバッグツールMCP Inspectorが2.21.0をリリースし、MCPアプリがInspectorからキーボードフォーカスを奪えないようにする修正、ブロック対象アドレス判定をより多くのIPv6表記に拡張する修正、専用オリジンのアプリのページ消失時にダウンロードプロンプトを閉じる修正というセキュリティ3件を適用した。機能面ではServer Cardのディスカバリ、カードURLやAI Catalogからのインポート、ホスティング確認、Webhookのアイデンティティ報告に対応。接続のアイドルタイムアウト追加、WebクライアントのHono 5移行、MCP TypeScript SDKの2.6.0への更新も行われた。",
+      "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/2.21.0",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.130-12 公開 Windowsの性能回帰とセッション再開の安定化を継続",
+      "summary": "GitHub Copilot CLIが日本時間12月26日未明にプレリリース1.0.130-12を公開した。公式リリースノートは「Fixes and changes」とのみ記載されており、macOS・Linux(glibc/musl)・Windows(x64/arm64)・npm向けのパッケージとSHA256SUMS.txtが配布されている。直前の-11では、Windowsでの初回応答の高速化と大規模セッションの再開高速化、シャットダウン中に/restartが誤って新しいCLIを起動する不具合の修正が行われていた。",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-12",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "OpenAI Codex CLI、0.181.0-alpha.23 を公開 年末も連日のアルファ更新が続く",
+      "summary": "OpenAI Codex CLIがアルファ版0.181.0-alpha.23を12月26日に公開した。リリースページにはnpmパッケージの成果物とチェックサムのみが並び、変更内容を説明するノートは付いていない。安定版は0.180.0のままで、0.181.0系は12月22日以降ほぼ毎日アルファ版が積み上がる状態が続いている。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "Turborepo 2.11.18-canary.5 / canary.6 公開 SCMのglob処理とWindowsパス変換を改善",
+      "summary": "モノレポ向けビルドツールTurborepoが12月25日にcanary.5、26日にcanary.6をnpmへ公開した。canary.5ではturbo queryのファイルトレースを共通インポートモデルへ寄せるリファクタリングや、PackageManager列挙型の削除、turborepo-queryのthiserror依存の復元が行われている。2.11.18系はSCMのglob処理やWindowsでのパス変換、watchモードの入力変更検知といった内部改善が中心で、利用者から見える挙動変更はcanary.3でタスクログの出力先が.turbo/task-logs配下へ移った点が大きい。",
+      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.18-canary.5",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    }
+  ]
+}

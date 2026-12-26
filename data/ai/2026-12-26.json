@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-26",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "CrewAI 1.15.55 公開 SSRF・RCEなど4件のCVEを修正する緊急セキュリティリリース",
+      "summary": "マルチエージェントフレームワークのCrewAIが、SeleniumScrapingToolのSSRF(CVE-2026-112308)、from_repositoryツールのRCE(CVE-2026-92206)、NL2SQLの読み取り専用モード回避(CVE-2026-37009)、FileUrl/スプレッドシートのSSRF(CVE-2026-142180)という4件の脆弱性を修正した。あわせてツールやMCPのキーをチェックポイントに残さず、認証情報をトレースに含めない対策も入った。NL2SQLがnextval()やSELECT ... FOR UPDATEを拒否するなど挙動変更もあるため、エージェントを本番運用している場合は影響確認が必要。",
+      "url": "https://github.com/crewAIInc/crewAI/pull/11548",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "LangChain core 1.9.7 公開 propertiesを持たないMCPツールでのKeyErrorを修正",
+      "summary": "LangChainのコアパッケージ1.9.7がリリースされ、入力スキーマにpropertiesを含まないMCPツールを読み込むとBaseTool.argsの参照時にKeyErrorになる不具合が修正された。依存バージョンの変更はない小さなパッチだが、MCPサーバーを組み合わせてエージェントを組んでいる環境では実害が出やすい箇所の修正となる。",
+      "url": "https://github.com/langchain-ai/langchain/pull/42663",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "日本語特化モデル「GPT-OSS Swallow 20B RL v0.2」公開 ツール利用とエージェント性能を強化",
+      "summary": "Science Tokyo(岡崎・横田研究室)と産業技術総合研究所のチームが、OpenAIのgpt-oss-20bをベースにした日本語特化モデル「GPT-OSS Swallow 20B RL v0.2」を公開した。コンテキスト長を12万8000トークンへ倍増させ、機械翻訳・STEM問題解決・指示追従を改善し、日英7タスクのエージェント評価すべてでベースのgpt-oss-20bを上回ったとしている。Apache 2.0ライセンスで商用利用も可能で、RL版・SFT版・継続事前学習版の3種類が提供される。",
+      "url": "https://gigazine.net/gsc_news/en/20261225-gptoss-swallow-v02-japanese-ai/",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "OpenAI、ChatGPTとCodexのプロジェクトに音の生成機能を追加",
+      "summary": "OpenAIはChatGPTの「Work」とCodexのプロジェクトで、テキストプロンプトから効果音・環境音・インストゥルメンタル音楽・音声を生成して重ねられる機能を追加した。「シーン全体に静かな雨音を入れ、ドアが開くときにきしむ音を足して」といった指示で既存プロジェクトに音を付けられる。Web・デスクトップの有料プラン向けにグローバル展開中で、ChatGPT側では高い推論設定が必要、APIからはまだ利用できない。",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    },
+    {
+      "title": "推論エンジンSGLang、Ant Group系inclusionAIの「Ling-3.3-flash」に対応",
+      "summary": "高速推論エンジンSGLangに、Ant Group傘下のinclusionAIが公開したマルチモーダルMoEモデル「Ling-3.3-flash」のサポートが追加された。ハイブリッドKDA+CSA構造やビジョン対応、HiCache、Prefill/Decode分離に対応し、ネイティブで約104万トークンのコンテキストを扱えるとしている。あわせてデプロイ手順とCLIレシピのクックブックも追加されたが、8×B200/8×H200(TP8)構成のレシピは実機未検証と注記されている。",
+      "url": "https://github.com/sgl-project/sglang/pull/61523",
+      "collectedAt": "2026-12-26T23:30:00Z"
+    }
+  ]
+}
