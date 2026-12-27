@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-27",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Ark UI 6.0.0-next.1 公開 FieldをZagのマシンで作り直し、多くのパーツをspanレンダリングに変更",
+      "summary": "ヘッドレスUIライブラリ Ark UI がメジャー更新の先行版 6.0.0-next.1 を公開した。Field / Fieldset を @zag-js/field・@zag-js/fieldset マシン上に作り直し、ネイティブ検証と validate によるバリデーション、validationMode による表示制御、サーバー側 errors の受け取り、touched / dirty / filled の追跡に対応している。button や label の内部に置かれる Indicator・Control 系パーツを div から span に変更（ブロック要素前提のスタイルには明示的な display が必要）、Listbox の highlightOnHover を Root 側へ移して既定で有効化、Toast に GhostBefore / GhostAfter を追加するなど破壊的変更が多い。内部の zag は 2.0.0-next.4 に更新され、Steps は items / value ベースへ、NumberInput の値は number 型（空は null）へと変わった。",
+      "url": "https://github.com/chakra-ui/ark/blob/v6/packages/react/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "TanStack Query 5.108.11 / 5.109.0 公開 selectエラーの保持とresetQueriesのGC期限を修正",
+      "summary": "TanStack Query が 5.108.11 と 5.109.0 を公開した。5.108.11 では、initialData や placeholderData があり取得中でない場合に select のエラーを初回レンダリング時にエラーバウンダリーへ投げるよう変更し、select オプションを外したときに QueryObserver に残るエラーをクリアするようにした。あわせて resetQueries がアイドル状態の未使用クエリをリセットしても元のガベージコレクション期限を維持するようになり、永続化では setQueryData による手動更新を保存前に上書きしないよう挙動を変えている（手動更新の保存には persistQueryByKey を呼ぶ）。",
+      "url": "https://github.com/TanStack/query/blob/main/packages/query-core/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "@hookform/resolvers、12月27日だけで 7.0.30〜7.0.35 の6本を公開 各バリデータのエラーパスを一斉修正",
+      "summary": "React Hook Form のバリデーションリゾルバ集 @hookform/resolvers が、12月27日に 7.0.30 から 7.0.35 までの6リリースを連続公開した。数字で始まるフィールド名の親にオブジェクトエラーを保持する修正を皮切りに、Joi と Effect-TS で他のオプション指定時に全エラーを報告するよう修正、io-ts の strict / branded 型でフィールド名を維持、Nope と Yup でオブジェクト階層・パスなしのエラーを空パスに報告するよう統一した。最後の 7.0.35 では Joi アダプタが schemaOptions.context を undefined のフォームコンテキストで上書きしないようになっている。",
+      "url": "https://github.com/react-hook-form/resolvers/releases",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "KaTeX 0.19.4 公開 MathML出力で単独のテキスト演算子をmrowで包むよう修正",
+      "summary": "数式組版ライブラリ KaTeX が 0.19.4 を公開し、MathML 出力で単独のテキスト演算子を mrow で包むよう修正した。前日の 0.19.3 では \\includegraphics の toMarkup() によるレンダリング経路の不具合を、12月25日の 0.19.2 ではマクロ引数展開の最適化を行っており、年末にかけて小刻みな修正リリースが続いている。",
+      "url": "https://github.com/KaTeX/KaTeX/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "Radix UI 1.5.1 系パッチ公開 Popoverなどが依存パッケージ群を一斉更新",
+      "summary": "Radix UI の Popover が 1.5.1 を公開し、react-focus-scope 1.4.1・react-dismissable-layer 1.3.1・react-popper 1.5.3・react-portal 1.3.3 など13以上の依存パッケージを一斉に更新した。直前の 1.5.0 では Popover.Content に loopFocus プロパティが追加され、非モーダルなポップオーバーで Tab がポップオーバー内を循環するか外へ抜けるかを選べるようになっており、今回はその後続の整備リリースにあたる。",
+      "url": "https://github.com/radix-ui/primitives/blob/main/packages/react/popover/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    }
+  ]
+}

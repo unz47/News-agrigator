@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-27",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Vercel AI SDK 7.1.21 公開 動的ツールの入力ストリーミング再開を修正、Gateway 4.0.181 も同時更新",
+      "summary": "Vercel AI SDK の中核パッケージ ai が v7.1.21 を公開し、新しい動的ツールパーツで生の入力を保持して入力ストリーミングを再開できるよう修正した。静的ツールと動的ツールのパーツ更新処理を共通化してバンドルサイズも削減している。同時に更新された @ai-sdk/gateway 4.0.181 では、vercel/auto のようなルーターモデルについて「プロバイダー固有オプションを持たない」とモデルカタログで明示するようになった。",
+      "url": "https://github.com/vercel/ai/blob/main/packages/ai/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "@ai-sdk/anthropic 4.0.129 公開 MCPコネクタのバージョン指定とツール一覧の保持を修正",
+      "summary": "Vercel AI SDK の Anthropic プロバイダーが v4.0.129 を公開し、明示的に指定した MCP コネクタのバージョンを尊重するようになり、ツール結果に含まれる画像ブロックも保持されるようになった。さらに、生成・ストリーミング・バッチの各レスポンスで Anthropic の MCP ツール一覧を保持し、Claude が次のターンでも同じツール定義を再利用できるようにしている。",
+      "url": "https://github.com/vercel/ai/blob/main/packages/anthropic/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "@ai-sdk/openai 4.0.145 公開 Meta向け内部オプションを削除しAPIを整理",
+      "summary": "Vercel AI SDK の OpenAI プロバイダーが v4.0.145 を公開し、OpenAIConfig から Meta 固有の内部オプション（providerOptionsName と supportsEncryptedReasoningWithPreviousResponseId）を削除した。直前の 4.0.144 では webSearch ツールでの画像結果対応や、store が false のときに Code Interpreter の呼び出し結果を後続リクエストで保持する修正が入っている。",
+      "url": "https://github.com/vercel/ai/blob/main/packages/openai/CHANGELOG.md",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "CrewAI 1.15.56 公開 デプロイ時のNumPy上書き防止とスキーマ由来の脆弱性対策",
+      "summary": "エージェントオーケストレーション基盤の CrewAI が 1.15.56 を公開し、デプロイ検査時にプロジェクトのファイルが NumPy などのライブラリを上書きしてしまう問題を修正した。create_model_from_schema を信頼できないスキーマに対して堅牢化し、SeleniumScrapingTool のクッキーを同一サイトに限定するなどセキュリティ面の強化も続けている。前日の 1.15.55 でSSRF・RCE系4件のCVEを修正したのに続く対応で、LLM一覧へのモデルノート追加などの機能改善も含む。",
+      "url": "https://github.com/crewAIInc/crewAI/releases",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "国立情報学研究所、日本語LLM「llm-jp-4.2-8b-thinking」を公開 前世代の33Bモデルを上回る",
+      "summary": "国立情報学研究所（NII）の大規模言語モデル研究開発センターが、LLM-jp-4.2 シリーズ第1弾として約86億パラメータの推論型モデル「llm-jp-4.2-8b-thinking」を公開した。5分野平均で67.14点と、前世代 LLM-jp-4.1 の33Bモデル（65.16点）を上回っている。Apache License 2.0 で、本体のほかFP8版、PC向けGGUF版（Q4_K_M で約5.5GB）、投機的デコーディング用のEAGLE-3版が用意されている。",
+      "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    }
+  ]
+}

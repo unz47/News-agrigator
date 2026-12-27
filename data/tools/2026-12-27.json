@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-27",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "OpenAI Codex CLI、12月27日だけで 0.181.0-alpha.24〜32 の9本を投入",
+      "summary": "OpenAI Codex CLI が 12月27日の1日で 0.181.0-alpha.24 から alpha.32 まで9本のプレリリースを公開した。深夜1時台から21時前まで約2時間おきに更新が続き、年末も連日のアルファ更新ペースが落ちていない。GitHub のリリースノートは各ビルドともバージョン名とコミットハッシュのみで、未公開の変更としては unified exec がプロセスを作成できない場合にコマンドのライフサイクルイベントが欠落する不具合の修正が挙がっている。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "knip 6.59.0 公開 約40件のプラグイン改善、Next.jsのclient-only/server-onlyを無視対象に",
+      "summary": "未使用のファイル・依存・エクスポートを検出する knip が 6.59.0 を公開し、約40件の変更の大半をプラグイン改善が占めた。Next.js プラグインが client-only / server-only のインポートを無視するようになり、複数のビルドツールで --config の指定を解釈できるようになった。pnpm の change / deprecate / dist-tag / undeprecate コマンドへの対応や Docusaurus の Markdown サポートも追加されている。",
+      "url": "https://github.com/webpro-nl/knip/releases",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "Turborepo 2.11.18-canary.7 / canary.8 公開 リモートキャッシュの既定URLを api.vercel.com に変更",
+      "summary": "Turborepo が 12月27日に 2.11.18-canary.7 と canary.8 を公開した。canary.8 では Vercel CI 上でネイティブの Cargo ワークスペースグラフを使うようになり、リモートキャッシュの既定 URL が api.vercel.com に変更されている。canary.7 はセットアップエンジンや認証セッション、クレート名の整理といった内部リファクタリングが中心で、推定された Cargo ワークスペースのテストをバッチ処理するほか、Cargo のテスト入力推定とワークスペースの lint を修正した。",
+      "url": "https://github.com/vercel/turborepo/releases",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "Sourcegraph Amp、12月27日に5本のビルドを公開 約4時間おきの継続デリバリーを継続",
+      "summary": "Sourcegraph のコーディングエージェント Amp が、12月27日だけで 0.0.1798329666 から 0.0.1798401640 まで5本のビルドを npm に公開した。深夜0時台から21時前まで約4時間おきにリリースされており、年末年始も継続的デリバリーのペースを維持している。Amp はバージョン番号にビルド時刻とコミットハッシュを埋め込む方式で、個別の変更点は公式の変更履歴側で告知される。",
+      "url": "https://www.npmjs.com/package/@sourcegraph/amp",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    },
+    {
+      "title": "Qwen Code 0.32.0-nightly.20261227 公開 安定版 0.32.0 後もナイトリー更新が継続",
+      "summary": "Alibaba の CLI コーディングエージェント Qwen Code が 0.32.0-nightly.20261227 を公開した。安定版 0.32.0 のリリース後もナイトリービルドが毎日続いており、26日の nightly.20261226 に続く更新となる。npm 上の dist-tag では引き続き 0.32.0 が latest のまま提供されている。",
+      "url": "https://www.npmjs.com/package/@qwen-code/qwen-code",
+      "collectedAt": "2026-12-27T23:21:40Z"
+    }
+  ]
+}
