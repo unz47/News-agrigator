@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Astro 7.5.4 公開 ハイドレーション時の属性エスケープ漏れと外部リダイレクトの不具合を修正",
+      "summary": "Astro 7.5.4が12月28日に公開された。フレームワークコンポーネントをハイドレートする際、<astro-island>のcomponent-exportやcomponent-urlといった属性がHTMLエスケープされていなかった問題を修正している。外部URLへの動的リダイレクトでルートパラメータが埋め込まれるようになり（ホスト部分のパラメータは書いたまま残してリダイレクト先の改ざんを防ぐ）、NetlifyやCloudflareで自己ループしていた_redirects生成も直された。",
+      "url": "https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "typescript-eslint 8.78.0 / 8.79.0 公開 TypeScript 7.1対応と新ルール7本を追加",
+      "summary": "typescript-eslintが12月28日に8.78.0と8.79.0を相次いで公開した。8.78.0ではTypeScript 7.1のサポートに加え、no-unnecessary-type-annotations、prefer-at、no-unsafe-never、require-types-exports、no-misleading-return-type、restrict-comparison-operands といった新ルールやネイティブルール実装のサポートを追加している。続く8.79.0は実験的なネイティブバックエンドの簡素化と、declaredIndexInfos / getImpliedNodeFormat の挙動をネイティブバックエンドで一致させる修正が中心。",
+      "url": "https://github.com/typescript-eslint/typescript-eslint/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "Storybook 11.1.1 / 11.1.2 公開 a11yアドオンがアニメーション完了を待つように",
+      "summary": "Storybookが12月28日に11.1.1と11.1.2を公開した。11.1.2ではAddon A11yが自動チェック前にアニメーションの完了を待つようになり、Addon Vitestにテスト実行のレポーターオプションと失敗原因の出力が加わった。AngularでのTailwindスタイルが開発時に古いままになる不具合や、sb.mockでモックしたモジュールのenum/型エクスポート対応、ストーリー内のダイアログをEscapeで閉じてもフルスクリーンが解除されない修正なども含まれる。",
+      "url": "https://github.com/storybookjs/storybook/blob/next/CHANGELOG.md",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "oxlint 1.100.0 公開 disableディレクティブ周りの修正を中心に大量のバグフィックス",
+      "summary": "Rust製リンターのoxlintが12月28日にv1.100.0を公開した。no-useless-returnに冗長なreturnを削除する提案を追加したほか、preserve-caught-errorのerrorClassNames、sort-keysのignoreComputedKeys、max-nested-callbacksのcheckConstructorCallCallbacksといったオプションを新設している。修正面ではdisableディレクティブがJavaScriptの行終端文字を正しく扱うようになり、未使用ルール削除時の自動セミコロン挿入の維持やディレクティブ付近でのパニック回避など、オートフィックスの安全性向上が目立つ。",
+      "url": "https://github.com/oxc-project/oxc/blob/main/crates/oxc_linter/CHANGELOG.md",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    }
+  ]
+}

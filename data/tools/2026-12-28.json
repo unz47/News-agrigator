@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "OpenAI Codex CLI、0.181.0-alpha.33 と alpha.34 を12月28日に公開",
+      "summary": "OpenAI Codex CLIは12月28日、0.181.0-alpha.33（07:04 UTC）と0.181.0-alpha.34（18:07 UTC）を公開し、年末も1日複数回のアルファ更新を継続している。各プラットフォーム向けバイナリ（darwin/linux/win32のx64・arm64）と@openai/codex-sdkも同じバージョンで同時に公開された。リポジトリの未リリース項目には、unified execがプロセスを生成できない場合にコマンドのライフサイクルイベントが欠落し、承認拒否やサンドボックス再試行の挙動が壊れる問題の修正が挙がっている。",
+      "url": "https://github.com/openai/codex/releases",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.130-13 / -14 公開 2日ぶりのプレリリース更新",
+      "summary": "GitHub Copilot CLIが12月28日に1.0.130-13（20:05 UTC）と1.0.130-14（22:50 UTC）を公開した。1.0.130-12が12月26日だったため2日ぶりの更新で、1.0.130系のプレリリースは12月22日以降で14本目となる。年末年始も短い間隔でのプレリリース配信が続いている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "Turborepo 2.11.18 安定版を公開 リモートキャッシュとウォッチの不具合を修正",
+      "summary": "Turborepoが12月28日に2.11.18の安定版を公開した。12本のcanaryを経ての正式リリースで、ルート依存関係にある同名ファイルをまとめてしまう問題の修正、リモートキャッシュのダウンロードサイズをスプール前に上限で打ち切る変更、Bunの成果物が変わった際に影響ワークスペースを無効化する修正などが入っている。ファイルイベントの取りこぼし後にturbo watchの再起動が遅くなる不具合も解消された。",
+      "url": "https://github.com/vercel/turborepo/releases",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "Qwen Code 0.33.1 公開 12月24日の0.31.1系から一気にマイナーバージョンが前進",
+      "summary": "Alibaba系のCLIコーディングエージェントQwen Codeが12月28日に安定版0.33.1を公開した。12月24日時点の安定版が0.31.1だったため、わずか4日で2つのマイナーバージョンが進んだことになる。同日深夜には0.32.0-nightly.20261228系のナイトリービルドも配信されており、年末も高頻度のリリースが続いている。",
+      "url": "https://www.npmjs.com/package/@qwen-code/qwen-code",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "Nx 24.3.0-beta.0 公開 次期マイナーのベータ版が登場",
+      "summary": "モノレポ管理ツールのNxが12月28日に24.3.0-beta.0を公開し、次期マイナーリリース24.3のベータ段階に入った。同日は24.2.0系と24.3.0系のcanaryも並行して配信されており、@nx/workspaceなど関連パッケージも同じバージョンで更新されている。",
+      "url": "https://github.com/nrwl/nx/releases",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    }
+  ]
+}

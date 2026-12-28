@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Google DeepMind、Gemini Carbon/Neonに暗号解析セーフガードを導入",
+      "summary": "Google DeepMindは12月27日、広く使われている暗号方式の解読に悪用されるのを防ぐため、Gemini CarbonとGemini Neonに暗号解析（cryptanalysis）セーフガードの展開を始めたと発表した。生成AIの利用禁止ポリシーも更新し、広く使われている暗号の安全性を低下させる用途を明確に禁止した。耐量子暗号への移行支援や暗号ライブラリを使った防御的作業、教科書レベルの学習は引き続き許可され、AnthropicやOpenAIの同種の措置に追随する形となる。",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "OpenAI「Animating worlds」公開 GPT-Adaが3Dツールを操作し編集可能なアニメを制作",
+      "summary": "OpenAIは、最上位モデルを使ってアーティストが「完全に編集可能な」アニメーションを作る研究プレビュー「Animating worlds」を公開した。Voyagerプログラムの第1弾モデルGPT-Adaがコードを書いてプロ向け3Dツールを操作し、キャラクター・背景・カメラワークを構築するため、各要素を独立して編集し制作途中で判断をやり直せる。布の挙動や光の反射、流体といった物理シミュレーションもコードで表現し、同じ3D世界をプレイ可能なゲームに変換したデモも示された。",
+      "url": "https://openai.com/index/animating-worlds/",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "窓の杜、定額契約を維持したまま「秘書役」のClaude CodeだけをAPI従量課金で運用する方法を解説",
+      "summary": "窓の杜の連載「生成AIストリーム」は12月28日、ふだんの開発は定額契約のまま、秘書役のClaude CodeだけをAPIの従量課金に切り分ける手法を紹介した。apiKeyHelper設定だけを書いた設定ファイルを用意し、起動時に--settingsオプションで渡すことで他セッションに影響を与えずに課金を分離できるという。作業フォルダーと鍵を分けておけば秘書役にいくらかかったかを可視化できる一方、対話用には別途購入したクレジットが必要になる点が注意点として挙げられている。",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    },
+    {
+      "title": "CNNIC第58次報告、中国の生成AI利用者が7.11億人に 普及率50.6%",
+      "summary": "中国インターネット情報センター（CNNIC）が12月23日に公表した第58次「中国インターネット発展状況統計報告」によると、2026年9月時点の生成AI利用者は7.11億人、普及率は50.6%に達した。2025年12月比で1.09億人（約18.1%）増え、40歳以上の利用者比率も35.7%と5.4ポイント上昇した。用途はAI検索が最多で、学習補助、AIカスタマーサポート、画像・動画生成が続く。",
+      "url": "https://cn.technode.com/post/2026-12-24/china-generative-ai-users-cnnic/",
+      "collectedAt": "2026-12-28T23:30:00Z"
+    }
+  ]
+}
