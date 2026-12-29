@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-29",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Astro 7.5.5 公開 属性値の `<` をエスケープし noscript/iframe の早期終了を修正",
+      "summary": "Astro 7.5.5 が12月29日に公開された。動的な属性値に `</noscript>` のような閉じタグが入ると、囲っている <noscript> や <iframe> 要素が途中で終了してしまう不具合を修正し、属性値では従来の & と \" に加えて `<` もエスケープするようになった。あわせて experimental.incrementalBuild が、Error.cause に包まれた content entry のエラーでフルビルドへフォールバックせず失敗していた問題も直されている。",
+      "url": "https://github.com/withastro/astro/blob/main/packages/astro/CHANGELOG.md",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "graphql-js、17.2.0 / 16.16.0 / 15.12.0 を同時公開 フラグメント再利用の検証ルールを標準有効化",
+      "summary": "GraphQLの参照実装 graphql-js が12月29日に v17.2.0・v16.16.0・v15.12.0 の3系列を同時リリースした。1オペレーション内でのフラグメント再利用を検証する新ルールが追加され、既定で有効になっている。v16系ではサジェストやエラープレビュー、inspect の出力サイズ・処理量に上限を設ける変更や、フラグメントの循環参照・引数重複に関する検証修正が入り、v15.12.0 はそのバックポートにあたる。",
+      "url": "https://github.com/graphql/graphql-js/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Svelte 5.63.1 公開 bind:group のコンパイルエラー化やハイドレーション周りを多数修正",
+      "summary": "Svelte 5.63.1 が12月29日に公開された。未宣言のターゲットに対する bind:group で例外を投げる代わりに適切なコンパイルエラーを出すようにしたほか、クライアント側の値が空のときにサーバーレンダリング済みHTML領域をハイドレートする修正、class/style ディレクティブの不正な短縮名の拒否などが入った。ARIAでロールが禁止する属性への警告追加や、式を変えないコメント・括弧の走査をスキップする性能改善も含まれる。",
+      "url": "https://github.com/sveltejs/svelte/blob/main/packages/svelte/CHANGELOG.md",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "webpack 5.114.5 公開 エクスポート名のマングリングと最小化まわりを改善",
+      "summary": "webpack 5.114.5 が12月29日に公開された。使用されているエクスポートに対して2文字より先に1文字の名前を割り当てるマングリング改善や、インライン化された定数によって && / || の左辺で到達不能になったimportの削除が入っている。DefinePlugin で任意のキーのアクセサ・メソッドを値として扱えるようにする拡張や、CSSの random() 値の取り違え防止、minify時に対象環境に無いビルトインの typeof ガードを残す修正なども含まれる。",
+      "url": "https://github.com/webpack/webpack/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Mantine 9.9.3 公開 フック群とフォーム系コンポーネントのバグを一斉修正",
+      "summary": "Reactコンポーネントライブラリ Mantine の 9.9.3 が12月29日に公開された。use-local-storage が別タブでキー削除された際に defaultValue へ戻るようになり、use-toggle が undefined を含む選択肢も循環できるなど、フックの不具合が多数直っている。Select/MultiSelect/Autocomplete/TagsInput で外部の aria-labelledby によるリストボックスの名前付けが効くようになったほか、withTime 指定の DateInput が日付選択で時刻を失う問題も修正された。",
+      "url": "https://github.com/mantinedev/mantine/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    }
+  ]
+}

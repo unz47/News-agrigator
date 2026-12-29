@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-29",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "Anthropic、Claude Desktopの未公表の端末情報収集モジュールを削除し経緯を説明",
+      "summary": "Claudeデスクトップアプリに、利用者への事前説明なく端末識別子やハードウェア情報、OS設定、VPN/プロキシ利用状況などを収集できるモジュールが含まれていたことが外部開発者の調査で判明し、Anthropicが12月29日に経緯を公表して謝罪した。同社によると不正利用対策のテストとして12月15日〜27日に個人向け4プランの10%未満を対象に実施したもので、チャットや文書の内容は読み取っていないと説明している。関連コードを削除した安定版（20.3155.2）を公開済みで、テストで取得したデータも法的保持義務分を除き削除するとしている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Hugging Face Diffusers v0.44.0 公開 Ideogram 4.6 dev対応と実験的な diffusers serve を追加",
+      "summary": "画像生成ライブラリDiffusersの v0.44.0 が12月29日に公開され、テキスト画像生成と参照画像つき編集に対応する Ideogram 4.6 dev のパイプラインが追加された。パイプラインをHTTPで公開する実験的CLI「diffusers serve」（既定で127.0.0.1:8000、認証機能なし）や、キャリブレーション不要で線形層を約3.5bit/パラメータまで圧縮する EntroPack 量子化、テンソル並列とコンテキスト並列を単一の ParallelConfig で併用する機能も入った。一方で diffusers-cli エイリアスやMochi・Shap-Eパイプライン、xFormers固有のattentionメソッドは非推奨となった。",
+      "url": "https://github.com/huggingface/diffusers/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Hugging Face TRL v1.21.0 公開 Tree Attentionで長いエージェントrolloutの学習を高速化",
+      "summary": "強化学習ライブラリTRLの v1.21.0 が12月29日に公開され、共通プレフィックスを持つサンプルを1本の木にまとめてattentionを一度だけ計算する Tree Attention が AsyncGRPO に導入された。127ターンのエージェントrolloutで順伝播・逆伝播が48.8msから25.3msへ、ピークメモリが22.8GiBから11.8GiBへ削減されたと報告されている。オンライン学習時のvLLMへの重み同期がチェックポイント名・レイアウト準拠になりGemma 3などの同期失敗が解消したほか、実験的なOnline DPOトレーナーと trl.create_reference_model が削除された。",
+      "url": "https://github.com/huggingface/trl/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Vercel AI SDK、ai 7.1.22 と 6.0.355 を公開 ツール承認リプレイの計算量を改善",
+      "summary": "Vercel AI SDK が12月29日に 7.x 系の 7.1.22 と 6.x 系の 6.0.355 を同時に公開した。いずれも processUIMessageStream でツールパートにインデックスを張り、ツール承認のリプレイ時に発生していた二乗オーダーの探索コストを解消するパッチ。あわせて依存する @ai-sdk/gateway がそれぞれ 4.0.182 / 3.0.260 に更新されている。",
+      "url": "https://github.com/vercel/ai/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "LangChain.js 1.6.15 / 1.6.16 公開 ミドルウェアが状態を二重に書き戻す不具合を修正",
+      "summary": "LangChain.js が12月29日に 1.6.15 と 1.6.16 を相次いで公開した。1.6.15 ではミドルウェアのライフサイクルフックが返したフィールドのみを保存するよう変更され、従来は返り値が状態全体を書き戻してリストが二重に追加される問題があった（streamMode: \"updates\" の表示内容も変わる破壊的挙動変更）。1.6.16 では createAgent がスレッドの保存済み状態を毎回入力として渡し直す不具合を修正し、4回の呼び出しでリストが15件に膨らむ事象が解消された。",
+      "url": "https://github.com/langchain-ai/langchainjs/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    }
+  ]
+}

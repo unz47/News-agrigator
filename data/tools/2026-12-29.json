@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "GitHub Copilot CLI 1.0.130-16 / -17 公開 ダウンロードサイズ縮小とAutopilotの停止条件を修正",
+      "summary": "GitHub Copilot CLI が12月29日にプレリリース -16 と -17 を公開した。-16 では macOS/Windows/Linux のダウンロード・インストールサイズが縮小し、初回送信前のコンテキスト使用量表示の誤りや、セッション切り替え時に前セッションの権限プロンプトが出る問題が直った。-17 では Copilot Fusion が対応GPTモデルへルーティングする際の初回プロンプト処理が高速化し、AIクレジット上限に達した時点で Autopilot が即座に停止するよう修正されている。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Qwen Code 0.34.0 公開 ACPサーバー刷新とManaged Git、デスクトップのトレイタスクセンターを追加",
+      "summary": "Qwen Code の v0.34.0 が12月29日に公開された。ハーネス基盤のACPサーバーがセッションの巻き戻し、ゴール制御、サイドクエスチョン、バックグラウンドfork subagent に対応し、検証済みworktree向けの読み取り専用差分確認とスナップショット連動のパッチ出力を行う独立した Managed Git エンジンが入った。デスクトップ版にはデーモン状態・実行中タスク・最近のセッションを表示するネイティブのトレイタスクセンターが追加され、1ターンあたりのツール呼び出しは既定で1000回に制限された。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "tsx v4.23.17 / v4.23.18 公開 モジュール解決時のスタックトレース整形を廃止しキャッシュ破損も修復",
+      "summary": "TypeScript実行ツール tsx が12月29日に 4.23.17 と 4.23.18 を公開した。4.23.17 ではCJSのモジュール解決のたびにフルスタックトレースを整形していた処理を取りやめ、オーバーヘッドを削減している。4.23.18 ではNodeが同期フックのCJSモジュールを再読み込みする際にクエリの同一性を保つ修正と、書き込み中に強制終了されたプロセスが残した壊れたキャッシュレコードを書き直す修正が入った。",
+      "url": "https://github.com/privatenumber/tsx/releases",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    },
+    {
+      "title": "Sourcegraph Amp、12月29日も4本のビルドを公開 年末も継続デリバリーを維持",
+      "summary": "コーディングエージェント Sourcegraph Amp が12月29日に 0.0.1798502459-gb9954b から 0.0.1798574443-g31ef3f まで4本のビルドをnpmに公開した。約6時間おきのペースで、年末年始も継続的デリバリーを止めていない。バージョン番号にビルドタイムスタンプとコミットハッシュを埋め込む運用が続いている。",
+      "url": "https://www.npmjs.com/package/@sourcegraph/amp",
+      "collectedAt": "2026-12-29T23:40:00Z"
+    }
+  ]
+}
