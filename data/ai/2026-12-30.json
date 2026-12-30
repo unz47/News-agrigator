@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "OpenAI Python SDK v3.77.0 公開 モデル一覧のカーソルページネーションとAgentsセッション拡張",
+      "summary": "OpenAIのPython SDK v3.77.0が12月30日に公開された。models.list() がカーソル方式のページネーションと自動イテレーションに対応し、モデル型に gpt-6.2-cyber が追加された。Agents APIではセッションを user/developer/assistant メッセージや過去の関数呼び出しから開始できるようになり、api_key_spend_limit_exceeded などの新しいセッションエラーと agent.session.async_action_requested Webhookも加わった。",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "OpenAI Node SDK v7.83.0 公開 models.list() の引数が破壊的変更、Node.js 26 LTS対応",
+      "summary": "OpenAIのNode向けSDK v7.83.0が12月30日に公開された。client.models.list() の path / defaultBaseURL は第2引数で渡す必要があり、第1引数に渡すと実行時エラーになる破壊的変更が入った。あわせてモデル一覧のページネーション、Live APIの音声出力ゲイン指定、Node.js 26 LTSのサポートが追加され、Node.js 22のEOLが2027年4月30日と告知されている。",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.83.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "LiteLLM v1.116.0 公開 Assistants APIを削除しGemini LiveやDeepSeek V4.1 Flashなど多数のモデルを追加",
+      "summary": "LLMゲートウェイのLiteLLMがv1.116.0を公開した。gemini-live-1 や GPT-6.3 Astra（Azure/Bedrock/Copilot）、DeepSeek V4.1 Flash、Mistral 5 Flash/Nano、Kimi K3.1 Proなど多数のモデル価格を追加し、Google Cloud上のAnthropicマネージドClaudeをプロバイダーとして利用できるようになった。一方で提供終了となったOpenAI/Azure Assistants APIとSupabaseロギング連携を削除するなど、複数の破壊的変更も含む。",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "Vercel AI SDK、ai 7.1.23 / 6.0.356 を公開 Gatewayプロバイダーを更新",
+      "summary": "Vercel AI SDKが ai パッケージの 7.1.23 と 6.0.356 を公開した。変更点は @ai-sdk/gateway を 4.0.183 に更新するパッチリリースで、年末も安定版・旧系列の両系統に修正が継続して届いている。",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.23",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    }
+  ]
+}

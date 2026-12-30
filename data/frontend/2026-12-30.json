@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Svelte 5.64.0 公開 $derived.deep.by を追加しメディアバインディングやSSRを多数修正",
+      "summary": "Svelte 5.64.0がリリースされ、新しいルーン $derived.deep.by が追加された。bind:paused / bind:seeking / bind:seekable がソースや再生状態の変化で正しく更新されるようになり、{@html} のハイドレーションや SSR での <option> の扱いなども修正された。未使用の state プロキシのツリーシェイクやSSRテンプレートへの属性埋め込みなど、性能改善も多く含む。",
+      "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.64.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "Rspack 2.4.0 公開 チャンク/モジュールIDが既定でハッシュ化、新キャッシュバックエンドが既定に",
+      "summary": "Rspack 2.4.0がリリースされ、チャンクIDとモジュールIDが既定でコンパクトなハッシュ値になる破壊的変更が入った。新しいキャッシュバックエンドが既定となり、cache.maxAge による不要な永続キャッシュの掃除や、シンボリックリンクを辿る followSymlinks オプションも追加された。Module Federationでは共有モジュールをスコープとレイヤーで区別できるようになっている。",
+      "url": "https://github.com/web-infra-dev/rspack/releases/tag/v2.4.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "Hono 5.0.7 公開 JSXシグナルのメモリ使用量を削減しAWS Lambdaのクッキー処理を修正",
+      "summary": "軽量Webフレームワークの Hono 5.0.7 が公開された。JSXのシグナルとcomputedのメモリ使用量が削減され、JSX DOMでサブツリーをアンマウントする際にルートだけをDOMから取り除くよう改善された。AWS Lambdaで非ASCII値のクッキーが読めなくなる不具合や、メソッドオーバーライド時に重複するフォームフィールドが失われる問題も修正されている。",
+      "url": "https://github.com/honojs/hono/releases/tag/v5.0.7",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "Lucide 1.97.0 公開 users-plus などのアイコンを追加しAngular版のクラスバインディングを修正",
+      "summary": "オープンソースのアイコンセット Lucide が 1.97.0 を公開し、users-plus・users-round-plus・trash-rotate-ccw などのアイコンが追加された。@lucide/angular ではクラスバインディングで指定したクラスがアイコンに保持されるよう修正され、上付き・下付き文字アイコンの位置ずれも直っている。検索用タグやカテゴリの整理も進められた。",
+      "url": "https://github.com/lucide-icons/lucide/releases/tag/1.97.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    }
+  ]
+}

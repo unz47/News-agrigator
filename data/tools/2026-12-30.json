@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code 0.35.0 公開 実験的なマルチセッション「Swarm」とSKILL.mdのインストールに対応",
+      "summary": "Qwen Code 0.35.0が公開され、experimental.swarm フラグの裏で複数セッションを束ねるSwarmオーケストレーションとライブパネルが追加された。学習したSKILL.mdのドラフトをワークスペースへインストール・ロールバックできるようになり、Web Shellではコンテキスト圧縮やモデル切り替えをチャット上の区切りで示すようになった。CLIとWorkerのバンドルを最小化し、ダウンロードサイズを約2.8MB削減している。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "pnpm、11.29.2 / 10.34.11 をセキュリティリリース 失効したNode.jsの署名鍵を拒否",
+      "summary": "pnpmが12月30日に 11.29.2 と 10.34.11 をセキュリティリリースとして公開した。失効した鍵で署名されたNode.jsリリースを拒否し、最新のNode.js署名鍵を信頼するよう変更したほか、同梱の tar と minimatch を更新している。11.29.2では大規模ワークスペースのメモリ使用量も改善され、1800プロジェクトの検証でピークヒープが4.2GBから1.9GBに下がった。",
+      "url": "https://github.com/pnpm/pnpm/releases",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "pnpm 13 Alpha 1 公開 npmエイリアス配下にもoverridesが適用されるように",
+      "summary": "次期メジャーの pnpm 13 Alpha 1 が公開された。overrides が npm: エイリアスで導入したパッケージにも適用されるようになり、エイリアス側を別バージョンに保つには個別のoverrideが必要になる。Bunのセキュリティスキャナ API v1 互換の実験的な scanner エクスポートや、Git競合マーカーを含むロックファイルでfrozen installを失敗させる変更、pnpm shim repair コマンドも加わった。",
+      "url": "https://github.com/pnpm/pnpm/releases",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    },
+    {
+      "title": "GitHub Copilot CLI、1.0.130-18 / -19 を公開 年末も連日のプレリリース更新",
+      "summary": "GitHub Copilot CLIが12月30日に 1.0.130-18 と 1.0.130-19 のプレリリースを相次いで公開した。前日の -15〜-17 に続く更新で、1.0.130系の細かな改善が年末も毎日のように積み重ねられている。",
+      "url": "https://www.npmjs.com/package/@github/copilot",
+      "collectedAt": "2026-12-30T23:18:31Z"
+    }
+  ]
+}
