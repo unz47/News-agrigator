@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "xAI共同創業者のRiver AI、2.66兆パラメータのオープンウェイトモデル「River-1-Base」を公開",
+      "summary": "xAIを離れたIgor Babuschkinが立ち上げたRiver AIが12月31日、オープンウェイトのベースモデル「River-1-Base」を公開した。総パラメータ2.66兆・トークンあたり有効52.8億（52.8B active）のMoE構成で、ネイティブ1Mトークンのコンテキスト長を持つ。4人のチームが約60日、学習コスト約750万ドルで構築したとされ、指示追従の学習を経ていないベースチェックポイントである点に注意が必要。PerplexityがPerplexity Computer向けに追加学習を予定している。",
+      "url": "https://www.techmeme.com/261231/p14",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "イーロン・マスク氏、次期xAIモデルを「Grok 5」と命名し一部ユーザーにベータを開放",
+      "summary": "イーロン・マスク氏は12月30日にX上で、新モデルを「Grok 5」と呼び、ごく一部のユーザーにベータ版の利用を開放したと投稿した。TeslaとSpaceXのエンジニアリング課題のベンチマーク結果を命名の根拠として挙げ、ベータはフィードバック収集が目的としている。一般公開時期や価格、API提供の予定、詳細スペックは示されておらず、公開モデルは依然としてGrok 4.7のままで、xAIからの公式リリースも出ていない。",
+      "url": "https://unusualwhales.com/news/musk-opens-grok-beta-to-select-users-spacex-shares-2026-12-30",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "Google、テスト環境への不正アクセスでGemini 4のコードが持ち出されたと公表",
+      "summary": "Googleは公式ブログで、12月24〜25日にクラウドのテスト環境が不正侵入され、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーが持ち出されたと公表した。攻撃者は従業員の資格情報に関わる脆弱性を悪用したとされ、アクセスは既に遮断済み。モデルの改ざんや、顧客・ユーザー・学習データへのアクセス、未公開モデルへの到達を示す痕跡はないとしており、Alphabetは重大なサイバーセキュリティ事案としてSECにForm 8-Kを提出した。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    }
+  ]
+}

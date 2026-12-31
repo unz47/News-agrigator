@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Turborepo 2.11.19 公開 Rust編集の影響範囲追跡とテスト選択を強化",
+      "summary": "Turborepo 2.11.19が12月31日に公開され、Rustのソース編集を利用側までたどる機能や、関数本体が変わったときに個別のRustテストだけを選ぶ機能が入った。トレイト呼び出しをモジュールやワークスペースのクレート横断で解決し、テストヘルパー越しに具体的なレシーバを追えるようになっている。修正ではtrace/run/queryで影響のないテストをスキップする挙動、ターミナルのリサイズやタスク削除でTUIのタスク一覧が壊れる問題、ハッシュ計算中のRayonワーカーのスタックオーバーフローなどが直った。",
+      "url": "https://github.com/vercel/turborepo/releases",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "Qwen Code 0.35.1 公開 定型的なローカル読み取りで承認プロンプトを省略",
+      "summary": "Qwen Code v0.35.1が公開され、Auto modeが通常のローカル読み取り・検索・一覧表示・画像クロップ・スクラッチディレクトリ編集や読み取り専用と判定されたシェルコマンドについて、承認プロンプトと分類器呼び出しをスキップするようになった。TypeScript/Python SDKはstream-JSONセッションを既定でAsk Permissionsにし、Session Overviewには信頼済みワークスペース向けの「Running tasks」タブが追加。Web Shellは保存済みワークフローの入力と実行フェーズを事前プレビューできるようになり、Cross-Workspace委譲や暗号化バックアップのスケジュールにも対応した。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "GitHub Copilot CLI 1.0.130-20 / -21 / -22 を公開 時系列タイムライン表示を追加",
+      "summary": "GitHub Copilot CLIが12月31日に3本のプレリリースを公開した。-21では`timelineView`を`chronological`に設定すると全メッセージとツール呼び出しを発生順に表示できるようになり、`/mcp`からのローカルMCPサーバー再起動がCLI再起動なしでenv設定に反映されるようになった。生成セッションタイトルが非ラテン文字のまま保たれる修正や、`disableAllHooks`がリポジトリ横断で効くようになる修正も含む。-20はMCPツールの再帰的マップ値でGeminiがプロンプトを拒否する問題などを、-22は添付画像の実体が名前付きパイプやデバイスに置き換わった際にセッションが開けなくなる問題を修正した。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "Kiro、Crew 0.17.0 を公開しClaude Sonnet 5.6の実験的サポートを追加",
+      "summary": "Kiroは12月24日にKiro Crew 0.17.0を公開し、コマンド全文を表示する単一の承認カードと「1時間／今日／このチャット」から選べるTrustオプション、長時間ツール呼び出し向けのBackground tasks一覧、チャットごとの独立ブラウザウィンドウ、Linux向けの組み込みComputer Useドライバーを追加した。一度きりのKiroサインインが必須になり、組み込みの拒否コマンドルールが既定で無効、YOLOがSettings→Securityへ移動するなどアップグレード時の注意点も多い。同日にはKiro IDE/CLI/Crew/WebでClaude Sonnet 5.6（1Mトークン、クレジット1.3倍、us-east-1）の実験的サポートも案内された。",
+      "url": "https://kiro.dev/changelog/",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    }
+  ]
+}

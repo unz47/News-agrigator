@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Astro 7.5.6 / 7.5.7 / 7.5.8 を同日公開 スロットラッパー起因のHTML改変を修正",
+      "summary": "Astroが12月31日に7.5.6から7.5.8までを立て続けに公開した。7.5.6では`<Code />`の属性値に含まれる`<`をエスケープして`<noscript>`や`<iframe>`が早期終了する問題を修正したほか、`experimental.incrementalBuild`でViteプラグインがモジュールをデータとして扱えるようになり再レンダリング範囲が縮小した。7.5.7はミドルウェアの`next()`によるリライトでアクションやエンドポイントが書き換え後のルートを使うよう修正し、7.5.8は`client:*`なしのUIフレームワークコンポーネントが`<astro-slot>`に似たテキストを壊す不具合を直した。",
+      "url": "https://github.com/withastro/astro/releases",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "SvelteKit 3.7.1 公開 paths.base のセグメント単位一致やプリレンダリングを多数修正",
+      "summary": "@sveltejs/kit 3.7.1はパッチのみのリリースで、`paths.base`がパスセグメント全体にのみ一致するようになり、`appDir`名で始まるルート（`/_application`など）も正しく配信されるようになった。プリレンダリングではリンク検出がブラウザの挙動に揃い、同じ欠損ファイルを取得する全ページが対象になる。マニフェストのデータ変更時にimmutableファイルをリネームして古いキャッシュの再利用を防ぐ修正や、サーバー専用モジュールをimportするWeb Workerをビルドエラーにする変更も入った。",
+      "url": "https://github.com/sveltejs/kit/releases",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "Motion（framer-motion）15.1.0 公開 useTransform の inputRange が省略可能に",
+      "summary": "アニメーションライブラリMotionの15.1.0が公開され、`mapValue`/`useTransform`の`inputRange`が省略可能になり、省略時は0〜1の等間隔キーフレームが既定で使われるようになった。修正面では`animateLayout`で先祖要素が長くアニメーションする際に入れ子の子要素のtransformが古いままになる問題や、共有レイアウトアニメーションでアクセラレーテッドtransformをメインスレッドへ移す処理、`AnimatePresence`の退場要素が正しくアンマウントされない問題などが直った。",
+      "url": "https://github.com/motiondivision/motion/blob/main/CHANGELOG.md",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    },
+    {
+      "title": "Lucide 1.98.0 公開 warehouse 系や clothes-iron などのアイコンを追加",
+      "summary": "アイコンライブラリLucideの1.98.0が12月31日に公開され、`text-margins`、`smartphone-music`、`folder-off`、`clothes-iron`、`warehouse-arrow-down`/`warehouse-arrow-up`/`warehouse-lock`など十数点の新規アイコンが追加された。公式サイト側では検索でアイコン名の完全一致が上位に来るよう改善し、古いタブが別デプロイのコンテンツと混ざる問題やクリップボード拒否時の挙動も修正。Vue/Preact/React Nativeの`LucideIcon`ドキュメント例の誤りも訂正された。",
+      "url": "https://github.com/lucide-icons/lucide/releases",
+      "collectedAt": "2026-12-31T23:17:47Z"
+    }
+  ]
+}
