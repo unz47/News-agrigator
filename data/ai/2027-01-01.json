@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "category": "ai",
+  "articles": [
+    {
+      "title": "llama.cpp、元日に b13882〜b13895 を連続公開 CUDAのMoE向けMMQカーネルを追加",
+      "summary": "llama.cppは1月1日だけで10本以上のビルドを公開した。CUDA向けにQ4_K/Q5_KのMoEエキスパート用MMQカーネルを追加し、MXFP4のアライン済み32bitロードやMMAを持たないGPUでのQ8_1タイルスケールのFP32演算など量子化まわりの精度・速度を改善。Jinjaテンプレート処理も文字単位での長さ・スライス計算に修正された。",
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "Vercel AI SDK、@ai-sdk/deepgram 3.1.74 / 2.1.3 を公開 完全な音声名の指定に対応",
+      "summary": "Deepgramプロバイダーが `aura-2-thalia-en` のような完全な音声名を `voice` にそのまま渡せるようになった。あわせて aura / aura-2 / flux の各モデルで `voice` 省略時の既定英語音声が設定され、音声合成の設定が簡単になっている。",
+      "url": "https://github.com/vercel/ai/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "@ai-sdk/harness-opencode 2.0.18 公開 コンパクション・リトライ後の出力保持を修正",
+      "summary": "Vercel AI SDKのopencodeハーネスで、コンテキスト圧縮（コンパクション）やリトライの後に再開したとき出力が失われる不具合が修正された。長時間のエージェント実行で途中結果が消えるのを防ぐ変更となる。",
+      "url": "https://github.com/vercel/ai/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "LiteLLM v1.117.0-rc.1 公開 1,016本のPRを取り込みMCPカタログを62サーバーに拡大",
+      "summary": "LiteLLMの次期リリース候補が公開された。LDAP同期の設定が `ldap_sync.interval_minutes` からcronの `schedule` 指定に変わる破壊的変更が入り、一部インストール向けに `litellm-runtime` パッケージが追加された。エージェントの変更リクエスト機能、MCPカタログの62サーバーへの拡大、S3/GCS設定バケットのライブリロード既定有効化も含まれる。",
+      "url": "https://github.com/BerriAI/litellm/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "Pydantic AI v2.85.0 公開 Logfireのトレースから過去の実行を検索できる履歴ソースを追加",
+      "summary": "Pydantic AI 2.85.0では、Logfireのトレースを検索して過去のエージェント実行を参照できる `LogfireHistorySource` が追加された。あわせてPax向けの `agent37` プロバイダー、MCPサーバーのスキルを遅延capabilityとして扱う仕組み、Paxの `/rename`・`/copy` コマンドが入り、多数のバグ修正も行われている。",
+      "url": "https://github.com/pydantic/pydantic-ai/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    }
+  ]
+}

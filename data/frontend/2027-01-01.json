@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "category": "frontend",
+  "articles": [
+    {
+      "title": "Vue 3.5.49 公開 23件のバグ修正と13件のパフォーマンス改善",
+      "summary": "元日に公開されたVue 3.5.49は新機能なしのメンテナンスリリースで、props分割代入でのスコープ取り違え、TypeScript 7.1での型インポート解決、ハイドレーション時のselect値適用、teleport/Suspenseのアンカー位置などを修正した。コンパイラのソースマップ生成、リアクティビティのプロキシ hot path、mergeProps やSSRのレンダリングなど幅広い高速化も入っている。",
+      "url": "https://github.com/vuejs/core/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "Hono v5.0.8 公開 BunとCloudflare WorkersのWebSocket周りを修正",
+      "summary": "1月1日公開のHono 5.0.8では、BunでWebSocketアップグレード時にステータス101を返すよう修正され、`logger()` などのミドルウェアが200と誤認する問題が解消された。Cloudflare Workersではクライアントが要求したサブプロトコルを返すようになり、イミュータブルなヘッダを持つレスポンスにもヘッダを設定できる。SSGで正規表現パラメータが重なるルートのファイルも生成されるようになった。",
+      "url": "https://github.com/honojs/hono/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "Next.js 16.6.0-canary.42 公開 Module Federationの互換性とturbo-persistenceのmacOS不具合を修正",
+      "summary": "12月31日公開のcanary.42では、React 18環境でのwebpack Module Federationと、クラシックTurbopackのModule Federation互換性が修正された。あわせてturbo-persistenceのmacOSでのメモリアライメント不具合を直し、SSTファイル書き込みを並列化している。",
+      "url": "https://github.com/vercel/next.js/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "TanStack Query 5.109.0 公開 新ESLintルール no-unfiltered-cache-subscribe を追加",
+      "summary": "query-core / react-query 5.109.0、vue-query 5.109.0、svelte-query 6.4.15などが公開され、eslint-plugin-queryに `no-unfiltered-cache-subscribe` ルールが追加された。Broadcastクライアントが別タブの同一クエリ追加で重複リクエストを出す問題、Persistクライアントが復元時に新しいキャッシュを上書きする問題なども修正されている。",
+      "url": "https://github.com/TanStack/query/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    }
+  ]
+}

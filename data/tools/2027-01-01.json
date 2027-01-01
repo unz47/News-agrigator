@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "category": "tools",
+  "articles": [
+    {
+      "title": "Qwen Code v0.36.0 公開 ワークスペース外の読み取りコマンドに承認を必須化",
+      "summary": "元日公開のv0.36.0では、マネージドセッションでワークスペースのマウント待ちを示すインジケータが追加され、Web ShellのReloadが既存セッションにも設定を反映するようになった。未知のオプションを伴う、あるいはワークスペース外を参照する読み取り専用シェルコマンドには承認が必要となり、マネージドセッションでreasoning effortを制御できるようになっている。External Workersでは背景ShellとMonitorが既定で有効化された。",
+      "url": "https://github.com/QwenLM/qwen-code/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "GitHub Copilot CLI、1.0.130-23 / -24 / -25 を元日に公開 配布サイズを削減",
+      "summary": "macOS・Windows・Linuxでのダウンロードとインストールのサイズが縮小され、`/chronicle reindex` のメモリ使用量も削減された。構文チェック中に環境変数を設定したりコードを実行したりするシェルコマンドはレビュー必須となり、ターン途中のモデル切り替えは次のリクエストから適用されるよう変更。コンパクション後も完了済みのツール呼び出しが表示され続ける。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "opencode-native 0.1.0-preview.12 公開 4単語コードによる実験的デバイスペアリングを追加",
+      "summary": "1月1日公開のプレビュー12では、4単語のコードで端末同士をペアリングする実験的な `device` 機能が追加された。サインインが利用上限の再読み込みを待たなくなり、OpenTelemetry関連の環境変数サポートも拡充された。内包するopencodeは2.7.0。",
+      "url": "https://github.com/sst/opencode/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "Turborepo v2.11.20-canary.1 公開 ロックファイル解析とデーモンログを高速化",
+      "summary": "元日公開のcanaryでは、ロックファイル解析とデーモンのログ出力、CLIバイナリサイズに対する最適化が入った。モジュールやワークスペースのクレートをまたぐRustのトレイト呼び出し解決に対応し、ハッシュ計算中にRayonのワーカーでスタックオーバーフローが起きる不具合も修正されている。",
+      "url": "https://github.com/vercel/turborepo/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    },
+    {
+      "title": "Gemini CLI、v0.76.0ナイトリーでワークスペース信頼とサブエージェント実行を厳格化",
+      "summary": "12月31日から元日にかけて公開されたv0.76.0系のナイトリービルドでは、IDE／ワークスペースの信頼判定が強化され、サブエージェントの実行がより安全に扱われるようになった。ワークスペース外のファイルをシェル経由で読む際は確認が必須となり、ヘッドレスのプランモード終了がYOLOモードに昇格してしまう問題も防止されている。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases",
+      "collectedAt": "2027-01-01T23:20:00Z"
+    }
+  ]
+}
